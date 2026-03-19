@@ -1,0 +1,2 @@
+# Los PDFs no se versionan por tamaño.
+# Ejecutá download_pdfs.py para descargarlos, o colocá PDFs aquí y ejecutá renombrar_pdfs.py.

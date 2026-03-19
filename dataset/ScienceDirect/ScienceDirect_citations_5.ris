@@ -1,0 +1,2314 @@
+TY  - JOUR
+T1  - DroidNative: Automating and optimizing detection of Android native code malware variants
+AU  - Alam, Shahid
+AU  - Qu, Zhengyang
+AU  - Riley, Ryan
+AU  - Chen, Yan
+AU  - Rastogi, Vaibhav
+JO  - Computers & Security
+VL  - 65
+SP  - 230
+EP  - 246
+PY  - 2017
+DA  - 2017/03/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2016.11.011
+UR  - https://www.sciencedirect.com/science/article/pii/S016740481630164X
+KW  - Android native code
+KW  - Malware analysis
+KW  - Malware variant detection
+KW  - Control flow analysis
+KW  - Data mining
+AB  - According to the Symantec and F-Secure threat reports, mobile malware development in 2013 and 2014 has continued to focus almost exclusively (~99%) on the Android platform. Malware writers are applying stealthy mutations (obfuscations) to create malware variants, thwarting detection by signature-based detectors. In addition, the plethora of more sophisticated detectors making use of static analysis techniques to detect such variants operate only at the bytecode level, meaning that malware embedded in native code goes undetected. A recent study shows that 86% of the most popular Android applications contain native code, making native code malware a plausible threat vector. This paper proposes DroidNative, an Android malware detector that uses specific control flow patterns to reduce the effect of obfuscations and provides automation. As far as we know, DroidNative is the first system that builds cross-platform (x86 and ARM) semantic-based signatures at the Android native code level, allowing the system to detect malware embedded in either bytecode or native code. When tested with a dataset of 5490 samples, DroidNative achieves a detection rate (DR) of 93.57% and a false positive rate of 2.7%. When tested with traditional malware variants, it achieves a DR of 99.48%, compared to the DRs of academic and commercial tools that range from 8.33% to 93.22%.
+ER  - 
+
+TY  - JOUR
+T1  - A search-based file recommendation approach for infrastructure-as-code evolution
+AU  - Bessghaier, Narjes
+AU  - Ouni, Ali
+AU  - Sayagh, Mohammed
+AU  - Mkaouer, Mohamed Wiem
+JO  - Journal of Systems and Software
+VL  - 234
+SP  - 112746
+PY  - 2026
+DA  - 2026/04/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2025.112746
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121225004157
+KW  - Infrastructure-as-code
+KW  - Genetic algorithm
+KW  - File recommendation
+KW  - Search-based software engineering (SBSE)
+AB  - Infrastructure-as-Code (IaC) is increasingly adopted in modern software projects to automate the setup of infrastructure components like servers and networking through code-based files. However, as configurations grow in size, complexity, and coupling with other artifacts (e.g., test files), it becomes challenging for development teams to identify the right files to change. Therefore, we propose an automated approach to recommend files likely to co-change with a given IaC file. Our approach uses a mono-objective genetic algorithm (GA) with a combination of two heuristics: file similarity and change history. Then, GA searches for the optimal solution and generates a ranked list of files from the most to the least likely files to co-change with the given IaC file. We evaluated our approach on 20 open-source Ansible and Puppet projects. Results show that our approach correctly recommended files in 86 % of commits within the top 10 recommendations. Using Instance Space Analysis (ISA), we found that our approach performs better for IaC files relying heavily on external modules and maintained by dedicated developers. However, GA struggles with highly customized Ansible files. In Puppet projects, high path similarity did not consistently predict co-changing files, while higher content similarity improved the similarity heuristic.
+ER  - 
+
+TY  - JOUR
+T1  - A systematic literature review on Android-specific smells
+AU  - Wu, Zhiqiang
+AU  - Chen, Xin
+AU  - Lee, Scott Uk-Jin
+JO  - Journal of Systems and Software
+VL  - 201
+SP  - 111677
+PY  - 2023
+DA  - 2023/07/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2023.111677
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121223000729
+KW  - Android
+KW  - Code smell
+KW  - Systematic literature review
+AB  - Context:
+Code smells are well-known concepts in Object-Oriented (OO) programs as symptoms that negatively impact software quality and cause long-term issues. However, the domain-specific smells in Android have not yet been investigated well. Android smells often refer to the misuse of mobile SDK and causes of performance, accessibility, and efficiency issues that end-users can perceive.
+Objective:
+This study aims to provide a clear overview of state-of-the-art techniques for addressing Android-specific code smells to understand existing methods and open challenges, which help the community understand the significance of Android smells and the current status of research.
+Methods:
+We conducted a Systematic Literature Review of 4,820 distinct papers published until 2021, following a consolidated methodology applied in software engineering. 35 primary studies were selected.
+Results:
+The known Android smells cannot be treated equally in the proposed approaches, as they mainly focus on detecting performance-related smells. The proposed approaches capture various features to detect smell instances using different analysis techniques in Android applications. In addition, the Android community continuously identifies new types of smells to improve apps’ quality.
+Conclusion:
+The research community still encounters several challenges. Thus, this paper outlines various directions for the necessary investigation as future work.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter Six - Mutation Testing Advances: An Analysis and Survey
+AU  - Papadakis, Mike
+AU  - Kintis, Marinos
+AU  - Zhang, Jie
+AU  - Jia, Yue
+AU  - Traon, Yves Le
+AU  - Harman, Mark
+A2  - Memon, Atif M.
+BT  - Advances in Computers
+PB  - Elsevier
+VL  - 112
+SP  - 275
+EP  - 378
+PY  - 2019
+DA  - 2019/01/01/
+SN  - 0065-2458
+DO  - https://doi.org/10.1016/bs.adcom.2018.03.015
+UR  - https://www.sciencedirect.com/science/article/pii/S0065245818300305
+KW  - Mutation testing
+KW  - Software testing
+KW  - Survey
+KW  - Seeded faults
+AB  - Mutation testing realizes the idea of using artificial defects to support testing activities. Mutation is typically used as a way to evaluate the adequacy of test suites, to guide the generation of test cases, and to support experimentation. Mutation has reached a maturity phase and gradually gains popularity both in academia and in industry. This chapter presents a survey of recent advances, over the past decade, related to the fundamental problems of mutation testing and sets out the challenges and open problems for the future development of the method. It also collects advices on best practices related to the use of mutation in empirical studies of software testing. Thus, giving the reader a “mini-handbook”-style roadmap for the application of mutation testing as experimental methodology.
+ER  - 
+
+TY  - JOUR
+T1  - Android security assessment: A review, taxonomy and research gap study
+AU  - Garg, Shivi
+AU  - Baliyan, Niyati
+JO  - Computers & Security
+VL  - 100
+SP  - 102087
+PY  - 2021
+DA  - 2021/01/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2020.102087
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404820303606
+KW  - Android
+KW  - Dynamic analysis
+KW  - Hybrid analysis
+KW  - Machine learning
+KW  - Security
+KW  - Static analysis
+KW  - Systematic literature review
+AB  - Security threats are escalating exponentially posing a serious challenge to mobile platforms, specifically Android. In recent years the number of attacks has not only increased but each attack has become more damaging to the platform. Therefore, it is important to develop more stringent counter-measures to defend the mobile systems. Although in the last few years significant research progress is seen in the field of the detection and mitigation of Android security, yet numerous challenges and gaps still exist. This paper presents a comprehensive and sound taxonomy to review the state-of-the-art approaches used in Android security. We have highlighted the trends and patterns of different analysis approaches, identified the key aspects in terms of objectives, analysis techniques, code representations, tools and frameworks used, etc. and enumerated the research areas for future work. To carry out this study, the proper systematic literature review process is followed and the results of nearly 200 research publications have been comprehended based on different security aspects.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter Three - Effectiveness of state-of-the-art dynamic analysis techniques in identifying diverse Android malware and future enhancements
+AU  - Gajrani, Jyoti
+AU  - Laxmi, Vijay
+AU  - Tripathi, Meenakshi
+AU  - Gaur, Manoj Singh
+AU  - Zemmari, Akka
+AU  - Mosbah, Mohamed
+AU  - Conti, Mauro
+A2  - Hurson, Ali R.
+BT  - Advances in Computers
+PB  - Elsevier
+VL  - 119
+SP  - 73
+EP  - 120
+PY  - 2020
+DA  - 2020/01/01/
+SN  - 0065-2458
+DO  - https://doi.org/10.1016/bs.adcom.2020.03.002
+UR  - https://www.sciencedirect.com/science/article/pii/S0065245820300413
+KW  - Dynamic analysis
+KW  - Malware
+KW  - Leak
+KW  - Android
+KW  - Antidetection
+KW  - Survey
+AB  - Since its launch in 2007, Google's open source mobile operating system Android has become the most prominent OS for smartphones. Availability of 3 million Android apps on official repository, Google Play Store, and a not too tightly controlled environment for app developers have added to the popularity of Android and growth of Android devices. This, however, has also provided an opportunity for malware writers to create inroads into Android devices through malicious apps on App stores including Google Play. These malicious apps may access and leak sensitive information such as details of calls, SMS, emails, pictures, contacts, location, password, etc. Loss of this personal data may lead to fraud, financial loss, threatening, etc. Various solutions based on static, dynamic, or hybrid analysis are proposed by state-of-the-art in the last decade. However, malware writers have also come up with ingenious ways of circumventing detection tools. Recent malware deploy threats like obfuscated and encrypted code, dynamic code loading, and reflection, etc. which fail static analysis approaches employing bytecode for analysis. Dynamic analysis is robust against these evasive methods because it executes the application in the controlled environment. In this chapter, we review dynamic analysis techniques for Android and evaluate these experimentally. We discuss various antidetection methods used by recent Android malware to circumvent even dynamic analysis. We compare the effectiveness of various state-of-the-art dynamic analysis techniques against antidetection techniques. With this chapter, we try to highlight issues and challenges concerned to Android malware analysis techniques that require the attention of research community to avoid loss of end user.
+ER  - 
+
+TY  - JOUR
+T1  - A systematic literature review of blockchain and smart contract development: Techniques, tools, and open challenges
+AU  - Vacca, Anna
+AU  - Di Sorbo, Andrea
+AU  - Visaggio, Corrado A.
+AU  - Canfora, Gerardo
+JO  - Journal of Systems and Software
+VL  - 174
+SP  - 110891
+PY  - 2021
+DA  - 2021/04/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2020.110891
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121220302818
+KW  - Software engineering for blockchain technologies
+KW  - Software quality
+KW  - Software metrics
+KW  - Empirical study
+KW  - Ethereum
+KW  - Smart contract
+AB  - Blockchain platforms and languages for writing smart contracts are becoming increasingly popular. However, smart contracts and blockchain applications are developed through non-standard software life-cycles, in which, for instance, delivered applications can hardly be updated or bugs resolved by releasing a new version of the software. Therefore, this systematic literature review oriented to software engineering aims at highlighting current problems and possible solutions concerning smart contracts and blockchain applications development. In this paper, we analyze 96 articles (written from 2016 to 2020) presenting solutions to tackle software engineering-specific challenges related to the development, test, and security assessment of blockchain-oriented software. In particular, we review papers (that appeared in international journals and conferences) relating to six specific topics: smart contract testing, smart contract code analysis, smart contract metrics, smart contract security, Dapp performance, and blockchain applications. Beyond the systematic review of the techniques, tools, and approaches that have been proposed in the literature to address the issues posed by the development of blockchain-based software, for each of the six aforementioned topics, we identify open challenges that require further research.
+ER  - 
+
+TY  - JOUR
+T1  - Visualization of aggregated information to support class-level software evolution
+AU  - Rahimi, Mona
+AU  - Vierhauser, Michael
+JO  - Journal of Systems and Software
+VL  - 192
+SP  - 111421
+PY  - 2022
+DA  - 2022/10/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2022.111421
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121222001297
+KW  - Code changes
+KW  - Change visualization
+KW  - Software evolution
+AB  - Context:
+Software is inherently prone to constant change, especially in the source code, making it difficult for developers to keep track of changes performed over time and to fully understand their implications.
+Objective:
+To this end, we present an Eclipse plug-in for visualizing heterogeneous information, collected from multiple sources, at different levels of granularity. This visualization provides a single graphical representation of a system’s change histories over multiple versions, allowing developers to identify the previous and present dependencies in the system, while adding new or removing and modifying the current functionalities of a software. Summarizing and associating the relevant changes in a single graph, further supports developers, not familiar with the overall system, to conduct a self-study and explore the systems design and changes of its functionality over time.
+Method:
+Our tool, DejaVu, initially infers and further visualizes change scenarios that have been applied to a given class in source code, across multiple versions of a software. DejaVu additionally augments the change information with prior commits from GitHub repositories, as well as associated issues from Jira issue tracking system.
+Evaluation:
+As part of the evaluation, we conducted a controlled experiment, recruiting participants with research or industrial programming experiences. The participants were asked to investigate and assess a set of change stories with and without the use of the DejaVu. As such, we empirically evaluated the impact of DejaVu in alleviating developers’ understanding of code class-level changes across multiple versions.
+Results:
+Our results showed an average of 52% reduction in completion time and a 51% increase in correctness of several change-comprehension tasks once, users adopted DejaVu in comparison to the manual completion of the same tasks. A student’s t-test verified the significant improvement in time and correctness of the tasks with p-values of 0.01 and 0.002.
+Conclusion:
+Visualizing aggregated information from multiple sources provides developers with a more comprehensive intuition of the change and its rationale, facilitating software maintenance tasks.
+ER  - 
+
+TY  - JOUR
+T1  - Cost-effective evolution of research prototypes into end-user tools: The MACH case study
+AU  - Störrle, Harald
+JO  - Science of Computer Programming
+VL  - 134
+SP  - 47
+EP  - 60
+PY  - 2017
+DA  - 2017/02/01/
+T2  - 6th issue of Experimental Software and Toolkits (EST-6)
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2015.07.010
+UR  - https://www.sciencedirect.com/science/article/pii/S016764231500146X
+KW  - Architectural design process
+KW  - Design decisions
+KW  - Software tool research prototype
+KW  - Architectural choice points
+KW  - UML model analysis and checking
+AB  - Much of Software Engineering research needs to provide an implementation as proof-of-concept. Often such implementations are created as exploratory prototypes without polished user interfaces, making it difficult to (1) run user studies to validate the tool's contribution, (2) validate the author's claim by fellow scientists, and (3) demonstrate the utility and value of the research contribution to any interested parties. However, turning an exploratory prototype into a “proper” tool for end-users often entails great effort. Heavyweight mainstream frameworks such as Eclipse do not address this issue; their steep learning curves constitute substantial entry barriers to such ecosystems. In this paper, we present the Model Analyzer/Checker (MACH), a stand-alone tool with a command-line interpreter. MACH integrates a set of research prototypes for analyzing UML models. By choosing a simple command line interpreter rather than (costly) graphical user interface, we achieved the core goal of quickly deploying research results to a broader audience while keeping the required effort to an absolute minimum. We analyze MACH as a case study of how requirements and constraints in an academic environment influence design decisions in software tool development. We argue that our approach while perhaps unconventional, serves its purpose with a remarkable cost-benefit ratio.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 21 - Scalable Parallelization of Specification Mining Using Distributed Computing
+AU  - Wang, Shaowei
+AU  - Lo, David
+AU  - Jiang, Lingxiao
+AU  - Maoz, Shahar
+AU  - Budi, Aditya
+A2  - Bird, Christian
+A2  - Menzies, Tim
+A2  - Zimmermann, Thomas
+BT  - The Art and Science of Analyzing Software Data
+PB  - Morgan Kaufmann
+CY  - Boston
+SP  - 623
+EP  - 648
+PY  - 2015
+DA  - 2015/01/01/
+SN  - 978-0-12-411519-4
+DO  - https://doi.org/10.1016/B978-0-12-411519-4.00021-5
+UR  - https://www.sciencedirect.com/science/article/pii/B9780124115194000215
+KW  - Dynamic analysis
+KW  - Execution profiles
+KW  - Hadoop
+KW  - MapReduce
+KW  - Parallelization
+KW  - Scalability
+KW  - Specification mining
+AB  - Mining specifications from logs of execution traces has attracted much research effort in recent years since the mined specifications, such as program invariants, temporal rules, association patterns, or various behavioral models, may be used to improve program documentation, comprehension, and verification. At the same time, a major challenge faced by most specification mining algorithms is related to their scalability, specifically when dealing with many large execution traces. To address this challenge, we present a general, distributed specification mining algorithm that can parallelize and distribute repetitive specification mining tasks across multiple computers to achieve speedup proportional to the number of machines used. This general algorithm is designed on the basis of our observation that most specification mining algorithms are data and memory intensive while computationally repetitive. To validate the general algorithm, we instantiate it with five existing sequential specification mining algorithms (CLIPPER, Daikon, k-tails, LM, and Perracotta) on a particular distributed computing model (MapReduce) and one of its implementations (Hadoop) to create five parallelized specification mining algorithms, and demonstrate the much improved scalability of the algorithms over many large traces ranging from 41 MB to 157 GB collected from seven DaCapo benchmark programs. Our evaluation shows that our parallelized Perracotta running on four machines (using up to eight CPU cores in total) speeds up the original sequential one by 3-18 times; The other four sequential algorithms are unable to complete analyzing the large traces, while our parallelized versions can complete the analysis and gain performance improvement by using more machines and cores. We believe that our general, distributed algorithm fits many specification mining algorithms well, and can be instantiated with them to gain more performance improvement and scalability improvement.
+ER  - 
+
+TY  - JOUR
+T1  - SPAPE: A semantic-preserving amorphous procedure extraction method for near-miss clones
+AU  - Bian, Yixin
+AU  - Koru, Gunes
+AU  - Su, Xiaohong
+AU  - Ma, Peijun
+JO  - Journal of Systems and Software
+VL  - 86
+IS  - 8
+SP  - 2077
+EP  - 2093
+PY  - 2013
+DA  - 2013/08/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2013.03.061
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121213000733
+KW  - Near-miss clones
+KW  - Amorphous procedure extraction
+KW  - Refactoring
+AB  - Cloned code, also known as duplicated code, is among the bad “code smells”. Procedure extraction can be used to remove clones and to make a software system more maintainable. While the existing procedure extraction techniques can handle automatic extraction of exact clones effectively, they fail to do so for near-miss clones, which are the code fragments that are similar but not the same. To address this gap, we developed SPAPE, a novel semantic-preserving amorphous procedure extraction method to extract near-miss clones. SPAPE relaxes the constraint of having the same syntax and uses the structural semantic information. We evaluated the performance, effectiveness, and benefits of SPAPE. Our results show that SPAPE can extract more near-miss clones than the best applicable method for ten open-source-software products in an efficient and effective fashion. We conclude that SPAPE can be a useful contribution to the toolsets of software managers and developers, and it can help them improve code structure and reduce software maintenance and overall project costs.
+ER  - 
+
+TY  - JOUR
+T1  - Where is my feature and what is it about? A case study on recovering feature facets
+AU  - Krüger, Jacob
+AU  - Mukelabai, Mukelabai
+AU  - Gu, Wanzi
+AU  - Shen, Hui
+AU  - Hebig, Regina
+AU  - Berger, Thorsten
+JO  - Journal of Systems and Software
+VL  - 152
+SP  - 239
+EP  - 253
+PY  - 2019
+DA  - 2019/06/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2019.01.057
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121219300184
+KW  - Feature location
+KW  - Marlin
+KW  - Bitcoin-wallet
+KW  - Case study
+KW  - Feature facets
+KW  - Software product line
+AB  - Developers commonly use features to define, manage, and communicate functionalities of a system. Unfortunately, the locations of features in code and other characteristics (feature facets), relevant for evolution and maintenance, are often poorly documented. Since developers change, and knowledge fades with time, such information often needs to be recovered. Modern projects boast a richness of information sources, such as pull requests, release logs, and otherwise specified domain knowledge. However, it is largely unknown from what sources the features, their locations, and their facets can be recovered. We present an exploratory study on identifying such information in two popular, variant-rich, and long-living systems: The 3D-printer firmware Marlin and the Android application Bitcoin-wallet. Besides the available information sources, we also investigated the projects’ communities, communications, and development cultures. Our results show that a multitude of information sources (e.g., commit messages and pull requests) is helpful to recover features, locations, and facets to different extents. Pull requests were the most valuable source to recover facets, followed by commit messages and the issue tracker. As many of the studied information sources are, so far, rarely exploited in techniques for recovering features and their facets, we hope to inspire researchers and tool builders with our results.
+ER  - 
+
+TY  - JOUR
+T1  - Security for 4G and 5G cellular networks: A survey of existing authentication and privacy-preserving schemes
+AU  - Ferrag, Mohamed Amine
+AU  - Maglaras, Leandros
+AU  - Argyriou, Antonios
+AU  - Kosmanos, Dimitrios
+AU  - Janicke, Helge
+JO  - Journal of Network and Computer Applications
+VL  - 101
+SP  - 55
+EP  - 82
+PY  - 2018
+DA  - 2018/01/01/
+SN  - 1084-8045
+DO  - https://doi.org/10.1016/j.jnca.2017.10.017
+UR  - https://www.sciencedirect.com/science/article/pii/S1084804517303521
+KW  - Security
+KW  - Privacy
+KW  - Authentication
+KW  - 5G mobile communication
+KW  - Cryptography
+AB  - This paper presents a comprehensive survey of existing authentication and privacy-preserving schemes for 4G and 5G cellular networks. We start by providing an overview of existing surveys that deal with 4G and 5G cellular networks. Then, we give a classification of threat models in 4G and 5G cellular networks in four categories, including, attacks against privacy, attacks against integrity, attacks against availability, and attacks against authentication. We also provide a classification of countermeasures into three types of categories, including, cryptography methods, humans factors, and intrusion detection methods. The countermeasures and informal and formal security analysis techniques used by the authentication and privacy preserving schemes are summarized in form of tables. Based on the categorization of the authentication and privacy models, we classify these schemes in seven types, including, handover authentication with privacy, mutual authentication with privacy, RFID authentication with privacy, deniable authentication with privacy, authentication with mutual anonymity, authentication and key agreement with privacy, and three-factor authentication with privacy. In addition, we provide a taxonomy and comparison of authentication and privacy-preserving schemes for 4G and 5G cellular networks in form of tables. Based on the current survey, several recommendations for further research are discussed at the end of this paper.
+ER  - 
+
+TY  - JOUR
+T1  - Code smells and refactoring: A tertiary systematic review of challenges and observations
+AU  - Lacerda, Guilherme
+AU  - Petrillo, Fabio
+AU  - Pimenta, Marcelo
+AU  - Guéhéneuc, Yann Gaël
+JO  - Journal of Systems and Software
+VL  - 167
+SP  - 110610
+PY  - 2020
+DA  - 2020/09/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2020.110610
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121220300881
+KW  - Code smells
+KW  - Refactoring
+KW  - Tertiary systematic review
+AB  - Refactoring and smells have been well researched by the software-engineering research community these past decades. Several secondary studies have been published on code smells, discussing their implications on software quality, their impact on maintenance and evolution, and existing tools for their detection. Other secondary studies addressed refactoring, discussing refactoring techniques, opportunities for refactoring, impact on quality, and tools support. In this paper, we present a tertiary systematic literature review of previous surveys, secondary systematic literature reviews, and systematic mappings. We identify the main observations (what we know) and challenges (what we do not know) on code smells and refactoring. We perform this tertiary review using eight scientific databases, based on a set of five research questions, identifying 40 secondary studies between 1992 and 2018. We organize the main observations and challenges about code smell and their refactoring into: smells definitions, most common code-smell detection approaches, code-smell detection tools, most common refactoring, and refactoring tools. We show that code smells and refactoring have a strong relationship with quality attributes, i.e., with understandability, maintainability, testability, complexity, functionality, and reusability. We argue that code smells and refactoring could be considered as the two faces of a same coin. Besides, we identify how refactoring affects quality attributes, more than code smells. We also discuss the implications of this work for practitioners, researchers, and instructors. We identify 13 open issues that could guide future research work. Thus, we want to highlight the gap between code smells and refactoring in the current state of software-engineering research. We wish that this work could help the software-engineering research community in collaborating on future work on code smells and refactoring.
+ER  - 
+
+TY  - JOUR
+T1  - Reusability of open source software across domains: A case study
+AU  - Paschali, Maria-Eleni
+AU  - Ampatzoglou, Apostolos
+AU  - Bibi, Stamatia
+AU  - Chatzigeorgiou, Alexander
+AU  - Stamelos, Ioannis
+JO  - Journal of Systems and Software
+VL  - 134
+SP  - 211
+EP  - 227
+PY  - 2017
+DA  - 2017/12/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2017.09.009
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121217301991
+KW  - Reusability
+KW  - Open source
+KW  - Application domains
+AB  - Exploiting the enormous amount of open source software (OSS) as a vehicle for reuse is a promising opportunity for software engineers. However, this task is far from trivial, since such projects are sometimes not easy to understand and adapt to target systems, whereas at the same time the reusable assets are not obvious to identify. In this study, we assess open source software projects, with respect to their reusability, i.e., the easiness to adapt them in a new system. By taking into account that domain-specific reuse is more beneficial than domain-agnostic; we focus this study on identifying the application domains that contain the most reusable software projects. To achieve this goal, we compared the reusability of approximately 600 OSS projects from ten application domains through a case study. The results of the study suggested that in every aspect of reusability, there are different dominant application domains. However, Science and Engineering Applications and Software Development Tools, have proven to be the ones that are the most reuse-friendly. Based on this observation, we suggest software engineers, who are focusing on the specific application domains, to consider reusing assets from open source software projects.
+ER  - 
+
+TY  - JOUR
+T1  - A systematic mapping study on software product line evolution: From legacy system reengineering to product line refactoring
+AU  - Laguna, Miguel A.
+AU  - Crespo, Yania
+JO  - Science of Computer Programming
+VL  - 78
+IS  - 8
+SP  - 1010
+EP  - 1034
+PY  - 2013
+DA  - 2013/08/01/
+T2  - Special section on software evolution, adaptability, and maintenance & Special section on the Brazilian Symposium on Programming Languages
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2012.05.003
+UR  - https://www.sciencedirect.com/science/article/pii/S0167642312000895
+KW  - Software product line
+KW  - Evolution
+KW  - Reengineering
+KW  - Legacy system
+KW  - Refactoring
+AB  - Software product lines (SPLs) are used in industry to develop families of similar software systems. Legacy systems, either highly configurable or with a story of versions and local variations, are potential candidates for reconfiguration as SPLs using reengineering techniques. Existing SPLs can also be restructured using specific refactorings to improve their internal quality. Although many contributions (including industrial experiences) can be found in the literature, we lack a global vision covering the whole life cycle of an evolving product line. This study aims to survey existing research on the reengineering of legacy systems into SPLs and the refactoring of existing SPLs in order to identify proven approaches and pending challenges for future research in both subfields. We launched a systematic mapping study to find as much literature as possible, covering the diverse terms involved in the search string (restructuring, refactoring, reengineering, etc. always connected with SPLs) and filtering the papers using relevance criteria. The 74 papers selected were classified with respect to several dimensions: main focus, research and contribution type, academic or industrial validation if included, etc. We classified the research approaches and analyzed their feasibility for use in industry. The results of the study indicate that the initial works focused on the adaptation of generic reengineering processes to SPL extraction. Starting from that foundation, several trends have been detected in recent research: the integrated or guided reengineering of (typically object-oriented) legacy code and requirements; specific aspect-oriented or feature-oriented refactoring into SPLs, and more recently, refactoring for the evolution of existing product lines. A majority of papers include academic or industrial case studies, though only a few are based on quantitative data. The degree of maturity of both subfields is different: Industry examples for the reengineering of the legacy system subfield are abundant, although more evaluation research is needed to provide better evidence for adoption in industry. Product line evolution through refactoring is an emerging topic with some pending challenges. Although it has recently received some attention, the theoretical foundation is rather limited in this subfield and should be addressed in the near future. To sum up, the main contributions of this work are the classification of research approaches as well as the analysis of remaining challenges, open issues, and research opportunities.
+ER  - 
+
+TY  - JOUR
+T1  - An Effective and Adaptable K-means Algorithm for Big Data Cluster Analysis
+AU  - Hu, Haize
+AU  - Liu, Jianxun
+AU  - Zhang, Xiangping
+AU  - Fang, Mengge
+JO  - Pattern Recognition
+VL  - 139
+SP  - 109404
+PY  - 2023
+DA  - 2023/07/01/
+SN  - 0031-3203
+DO  - https://doi.org/10.1016/j.patcog.2023.109404
+UR  - https://www.sciencedirect.com/science/article/pii/S003132032300105X
+KW  - -means algorithm
+KW  - Local optimization
+KW  - Lévy flight
+KW  - Global search
+KW  - Clustering centroids
+AB  - Tradition K-means clustering algorithm is easy to fall into local optimum, poor clustering effect on large capacity data and uneven distribution of clustering centroids. To solve these problems, a novel k-means clustering algorithm based on Lévy flight trajectory (Lk-means) is proposed in the paper. In the iterative process of LK-means algorithm, Lévy flight is used to search new positions to avoid premature convergence in clustering. It is also applied to increase the diversity of the cluster, strengthen the global search ability of K-means algorithm, and avoid falling into the local optimal value too early. Nevertheless, the complexity of hybrid algorithm is not increased in the process of Lévy flight optimization. To verify the data clustering effect of LK-means algorithm, experiments are conducted to compare it with the k-means algorithm, XK-means algorithm, DDKmeans algorithm and Canopyk-means algorithm on 10 open source data sets. The results show that LK-means algorithm has better search results and more evenly distributed cluster centroids, which greatly improves the global search ability, big data processing ability and uneven distribution centroids of cluster of K-means algorithm.
+ER  - 
+
+TY  - JOUR
+T1  - Taxonomy of machine learning algorithms in software fault prediction using object oriented metrics
+AU  - Singh, Ajmer
+AU  - Bhatia, Rajesh
+AU  - Singhrova, Anita
+JO  - Procedia Computer Science
+VL  - 132
+SP  - 993
+EP  - 1001
+PY  - 2018
+DA  - 2018/01/01/
+T2  - International Conference on Computational Intelligence and Data Science
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2018.05.115
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050918308470
+KW  - Software fault prediction
+KW  - Object Oriented Testing
+KW  - Object Oriented Coupling
+KW  - software faults prediction
+KW  - machine learning
+AB  - Prediction of Fault proneness of a software component is the compelling field of investigations in software testing arena. Software coupling plays a vital role in assessing the software quality through fault prediction and complexity measures. Various fault prediction models, have used the object oriented metrics for the predicting and localizing the faults. Many of these metrics have direct influence on the quality of software. More over prior knowledge of the fault proneness of a component may significantly reduce the testing effort and time. The measures of object oriented features like inheritance, polymorphism and encapsulation etc may be used to estimate fault proneness. Many researchers have investigated the usage of object oriented metrics in the software fault prediction. In this study we present taxonomy of usage these metrics in the fault prediction. We also present the analysis of machine learning techniques in fault prediction.
+ER  - 
+
+TY  - JOUR
+T1  - An aspect-oriented, model-driven approach to functional hardware verification
+AU  - Linehan, Eamonn
+AU  - Clarke, Siobhán
+JO  - Journal of Systems Architecture
+VL  - 58
+IS  - 5
+SP  - 195
+EP  - 208
+PY  - 2012
+DA  - 2012/04/01/
+T2  - Model Based Engineering for Embedded Systems Design
+SN  - 1383-7621
+DO  - https://doi.org/10.1016/j.sysarc.2011.02.001
+UR  - https://www.sciencedirect.com/science/article/pii/S138376211100018X
+KW  - Model-based software engineering
+KW  - Aspect-oriented programming
+KW  - Theme/UML
+KW  - Code generation
+KW  - MARTE
+KW  - DSML
+KW  - Hardware verification
+AB  - The cost of correcting errors in the design of an embedded system’s hardware components can be higher than for its software components, making it important to test as early as possible. Testing hardware components before they are implemented involves verifying the design through either formal or more commonly, simulation-based functional verification. Performing functional verification of a hardware design requires software-based simulators and verification testbenches. However, the increasing complexity of embedded systems is contributing to testbenches that are progressively more difficult to understand, maintain, extend and reuse across projects. This paper presents an aspect-oriented domain-specific modelling language for the e hardware verification language that can be used as part of a model-based software engineering process. The modelling language is designed to produce well modularised models from which e code can be generated, thereby improving engineers ability to develop testbenches that can be more easily maintained, adapted and reused. We demonstrate the suitability of the modelling language through its application to a representative testbench from the automotive semiconductor industry.
+ER  - 
+
+TY  - JOUR
+T1  - A Performance Comparative on Most Popular Internet Web Browsers
+AU  - Mohamed, Azza
+AU  - Ismail, Ibrahim
+JO  - Procedia Computer Science
+VL  - 215
+SP  - 589
+EP  - 597
+PY  - 2022
+DA  - 2022/01/01/
+T2  - 4th International Conference on Innovative Data Communication Technology and Application
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2022.12.061
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050922021329
+KW  - World Wide Web
+KW  - Web Browsers
+KW  - Web Performance
+KW  - Internet Browser
+AB  - Our reliance on the internet increases daily as it depends on the number of services implemented on the internet. With the growth of internet usage dramatically increasing, more users feel the need to explore and utilize it to the fullest. The only way the typical user would be able to access the WWW by using a web browser; hence, the creation of numerous web browsers in the past decade. However, websites are significantly slowed down and websites frequently take a few seconds to fully load.. This is worrisome because slow performance can cause users to leave a loading page, lower search engine rankings, and other negative effects. The purpose of this paper is to compare and evaluate the performance of five commonly used browsers, which are Google Chrome, Mozilla Firefox, Microsoft Edge, Opera, and Brave. The comparison will include CPU, RAM, and GPU usage using Speedometer and MotionMark benchmark tools, which come with the high-performing browsers. The results of this study reveal that Chrome utilizes more CPU and Memory but economically utilizes GPU power. In contrast, Microsoft Edge utilizes CPU and RAM memory economically but uses the GPU more freely.
+ER  - 
+
+TY  - JOUR
+T1  - Flexible control flow graph alignment for delivering data-driven feedback to novice programming learners
+AU  - Chowdhury, Md Towhidul Absar
+AU  - Contractor, Maheen Riaz
+AU  - Rivero, Carlos R.
+JO  - Journal of Systems and Software
+VL  - 210
+SP  - 111960
+PY  - 2024
+DA  - 2024/04/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2024.111960
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121224000037
+KW  - Automated program repair
+KW  - Control flow graph
+KW  - Approximate graph alignment
+KW  - Data-driven feedback
+AB  - Supporting learners in introductory programming assignments at scale is a necessity. This support includes automated feedback on what learners did incorrectly. Existing approaches cast the problem as automatically repairing learners’ incorrect programs extrapolating the data from an existing correct program from other learners. However, such approaches are limited because they only compare programs with similar control flow and order of statements. A potentially valuable set of repair feedback from flexible comparisons is thus missing. In this paper, we present several modifications to CLARA, a data-driven automated repair approach that is open source, to deal with real-world introductory programs. We extend CLARA’s abstract syntax tree processor to handle common introductory programming constructs. Additionally, we propose a flexible alignment algorithm over control flow graphs where we enrich nodes with semantic annotations extracted from programs using operations and calls. Using this alignment, we modify an incorrect program’s control flow graph to match correct programs to apply CLARA’s original repair process. We evaluate our approach against a baseline on the twenty most popular programming problems in Codeforces. Our results indicate that flexible alignment has a significantly higher percentage of successful repairs at 46% compared to 5% for baseline CLARA. Our implementation is available at https://github.com/towhidabsar/clara.
+ER  - 
+
+TY  - JOUR
+T1  - Flexible software protection
+AU  - Van den Broeck, Jens
+AU  - Coppens, Bart
+AU  - De Sutter, Bjorn
+JO  - Computers & Security
+VL  - 116
+SP  - 102636
+PY  - 2022
+DA  - 2022/05/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2022.102636
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404822000359
+KW  - Man-at-the-end attacks
+KW  - Obfuscation
+KW  - Code reuse
+KW  - Software protection
+KW  - Flexibility
+KW  - Stealth
+KW  - Resilience
+KW  - Opaque predicates
+AB  - To counter software reverse engineering or tampering, software obfuscation tools can be used. However, such tools to a large degree hard-code how the obfuscations are deployed. They hence lack resilience and stealth in the face of many attacks. To counter this problem, we propose the novel concept of flexible obfuscators, which implement protections in terms of data structures and APIs already present in the application to be protected. The protections are hence tailored to the application in which they are deployed, making them less learnable and less distinguishable. In our research, we concretized the flexible protection concept for opaque predicates. We designed an interface to enable the reuse of existing data structures and APIs in injected opaque predicates, we analyzed their resilience and stealth, we implemented a proof-of-concept flexible obfuscator, and we evaluated it on a number of real-world use cases. This paper presents an in-depth motivation for our work, the design of the interface, an in-depth security analysis, and a feasibility report based on our experimental evaluation. The findings are that flexible opaque predicates indeed provide strong resilience and improved stealth, but also that their deployment is costly, and that they should hence be used sparsely to protect only the most security-sensitive code fragments that do not dominate performance. Flexible obfuscation therefor delivers an expensive but also more durable new weapon in the ever ongoing software protection arms race.
+ER  - 
+
+TY  - JOUR
+T1  - Temporal tree representation for similarity computation between medical patients
+AU  - Pokharel, Suresh
+AU  - Zuccon, Guido
+AU  - Li, Xue
+AU  - Utomo, Chandra Prasetyo
+AU  - Li, Yu
+JO  - Artificial Intelligence in Medicine
+VL  - 108
+SP  - 101900
+PY  - 2020
+DA  - 2020/08/01/
+SN  - 0933-3657
+DO  - https://doi.org/10.1016/j.artmed.2020.101900
+UR  - https://www.sciencedirect.com/science/article/pii/S0933365719309558
+KW  - Patient similarity
+KW  - Temporal Tree
+AB  - Objective
+The aim of this study is to compute similarities between patient records in an electronic health record (EHR). This is an important problem because the availability of effective methods for the computation of patient similarity would allow for assistance with and automation of tasks such as patients stratification, medical prognosis and cohort selection, and for unlocking the potential of medical analytics methods for healthcare intelligence. However, health data in EHRs presents many challenges that make the automatic computation of patient similarity difficult; these include: temporal aspects, multivariate, heterogeneous and irregular data, and data sparsity.
+Materials and methods
+We propose a new method for EHR data representation called Temporal Tree: a temporal hierarchical representation which, based on temporal co-occurrence, preserves the compound information found at different levels in health data. In addition, this representation is augmented using the doc2vec embedding technique which here is exploited for patient similarity computation. We empirically investigate our proposed method, along with several state-of-the-art benchmarks, on a dataset of real world Intensive Care Unit (ICU) EHRs, for the task of identifying patients with a specific target diagnosis.
+Results
+Our empirical results show that the Temporal Trees representation is significantly better than other traditional and state-of-the-art methods for representing patients and computing their similarities.
+Conclusion
+Temporal trees capture the temporal relationships between medical, hierarchical data: this enables to effectively model the rich information provided within EHRs and thus the identification of similar patients.
+ER  - 
+
+TY  - JOUR
+T1  - ARist: An effective API argument recommendation approach
+AU  - Nguyen, Son
+AU  - Manh, Cuong Tran
+AU  - Tran, Kien T.
+AU  - Nguyen, Tan M.
+AU  - Nguyen, Thu-Trang
+AU  - Ngo, Kien-Tuan
+AU  - Vo, Hieu Dinh
+JO  - Journal of Systems and Software
+VL  - 204
+SP  - 111786
+PY  - 2023
+DA  - 2023/10/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2023.111786
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121223001814
+KW  - Effective argument recommendation
+KW  - Code completion
+KW  - Program analysis
+KW  - Statistical language model
+AB  - Learning and remembering to use APIs are difficult. Several techniques have been proposed to assist developers in using APIs. Most existing techniques focus on recommending the right API methods to call, but very few techniques focus on recommending API arguments. In this paper, we propose ARist, a novel automated argument recommendation approach which suggests arguments by predicting developers’ expectations when they define and use API methods. To implement this idea in the recommendation process, ARist combines program analysis (PA), language models (LMs), and several features specialized for the recommendation task which consider the functionality of formal parameters and the positional information of code elements (e.g., variables or method calls) in the given context. In ARist, the LMs and the recommending features are used to suggest the promising candidates identified by PA. Meanwhile, PA navigates the LMs and the features working on the set of the valid candidates which satisfy syntax, accessibility, and type-compatibility constraints defined by the programming language in use. Our evaluation on a large dataset of real-world projects shows that ARist improves the state-of-the-art approach by 19% and 18% in top-1 precision and recall for recommending arguments of frequently-used libraries. For general argument recommendation task, i.e., recommending arguments for every method call, ARist outperforms the baseline approaches by up to 125% top-1 accuracy. Moreover, for newly-encountered projects, ARist achieves more than 60% top-3 accuracy when evaluating on a larger dataset. For working/maintaining projects, with a personalized LM to capture developers’ coding practice, ARist can productively rank the expected arguments at the top-1 position in 7/10 requests.
+ER  - 
+
+TY  - JOUR
+T1  - Application of Data Mining Techniques for Software Reuse Process
+AU  - Prakash, B.V. Ajay
+AU  - Ashoka, D.V.
+AU  - Aradhya, V.N. Manjunath
+JO  - Procedia Technology
+VL  - 4
+SP  - 384
+EP  - 389
+PY  - 2012
+DA  - 2012/01/01/
+T2  - 2nd International Conference on Computer, Communication, Control and Information Technology( C3IT-2012) on February 25 - 26, 2012
+SN  - 2212-0173
+DO  - https://doi.org/10.1016/j.protcy.2012.05.059
+UR  - https://www.sciencedirect.com/science/article/pii/S2212017312003386
+KW  - Software reuse
+KW  - Software Metrics
+KW  - Decision Tress
+KW  - Clustering and Classification
+AB  - Nowadays’ most of the software products are developed by using existing versions or features in order to reduce the delivery time of software product, to improve the productivity and quality and to reduce the development effort. Software reuse has been a solution factor to acquire the existing knowledge from software repository. To extract existing knowledge from software repository data mining can be used. Data mining is the process of extracting useful patterns and analyzing enormous data sets from large data. This paper gives the description of software reuse process, knowledge discovery process and software metrics for object oriented programming language are identified. Software metrics are used as quantitative measure to determine, assess, evaluating the software components. Mapping is done, for different data mining techniques which can be used for software reusability process using different software metrics. We have prepared 167 instances data sets from open source projects. Data mining techniques is used for evaluating the software components. There is gap between the need of useful data from software repository to software project management practices. To bridge this gap we are applying data mining techniques efficiently and effectively to extract useful knowledge from software repository using different software metrics. Finally, this knowledge can be used by project managers for better management of the software projects.
+ER  - 
+
+TY  - JOUR
+T1  - The Threat of Offensive AI to Organizations
+AU  - Mirsky, Yisroel
+AU  - Demontis, Ambra
+AU  - Kotak, Jaidip
+AU  - Shankar, Ram
+AU  - Gelei, Deng
+AU  - Yang, Liu
+AU  - Zhang, Xiangyu
+AU  - Pintor, Maura
+AU  - Lee, Wenke
+AU  - Elovici, Yuval
+AU  - Biggio, Battista
+JO  - Computers & Security
+VL  - 124
+SP  - 103006
+PY  - 2023
+DA  - 2023/01/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2022.103006
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404822003984
+KW  - Offensive AI
+KW  - APT
+KW  - Cyber security
+KW  - Organization security
+KW  - Adversarial machine learning
+KW  - Deepfake
+KW  - AI-Capable adversary
+AB  - AI has provided us with the ability to automate tasks, extract information from vast amounts of data, and synthesize media that is nearly indistinguishable from the real thing. However, positive tools can also be used for negative purposes. In particular, cyber adversaries can use AI to enhance their attacks and expand their campaigns. Although offensive AI has been discussed in the past, there is a need to analyze and understand the threat in the context of organizations. For example, how does an AI-capable adversary impact the cyber kill chain? Does AI benefit the attacker more than the defender? What are the most significant AI threats facing organizations today and what will be their impact on the future? In this study, we explore the threat of offensive AI on organizations. First, we present the background and discuss how AI changes the adversary’s methods, strategies, goals, and overall attack model. Then, through a literature review, we identify 32 offensive AI capabilities which adversaries can use to enhance their attacks. Finally, through a panel survey spanning industry, government and academia, we rank the AI threats and provide insights on the adversaries.
+ER  - 
+
+TY  - JOUR
+T1  - Discrete online cross-modal hashing with consistency preservation
+AU  - Kang, Xiao
+AU  - Liu, Xingbo
+AU  - Xue, Wen
+AU  - Zhang, Xuening
+AU  - Nie, Xiushan
+AU  - Yin, Yilong
+JO  - Pattern Recognition
+VL  - 155
+SP  - 110688
+PY  - 2024
+DA  - 2024/11/01/
+SN  - 0031-3203
+DO  - https://doi.org/10.1016/j.patcog.2024.110688
+UR  - https://www.sciencedirect.com/science/article/pii/S0031320324004394
+KW  - Cross-modal retrieval
+KW  - Supervised online hashing
+KW  - Continuous semantic embedding
+KW  - Fine-grained similarity preserving
+KW  - Modality deviation calibration
+AB  - Online cross-modal hashing has attracted widespread attention with the rapid expansion of large-scale streaming data, which can reduce storage requirements and enhance efficiency for online cross-modal retrieval. However, despite promising progress, existing methods still suffer from defective accuracy in a way, primarily attributed to two issues: insufficient semantic information exploitation and mismatched training-retrieval process. To address these challenges, we propose a novel supervised hashing method with dual consistency preservation, called Discrete Online Cross-Modal Hashing (DOCMH). On the one hand, we design more informative continuous semantic labels and fine-grained similarity graphs to preserve semantic consistency across different streaming data chunks and modality representations. On the other hand, we propose an effective modality deviation calibration mechanism for preserving learning process consistency between the training and retrieval phases. Extensive experiments on three widely used benchmark datasets demonstrate the superior performance of the proposed DOCMH under various scenarios.
+ER  - 
+
+TY  - JOUR
+T1  - The effect of automatic concern mapping strategies on conceptual cohesion measurement
+AU  - Silva, Bruno
+AU  - Sant’Anna, Claudio
+AU  - Rocha, Neylor
+AU  - Chavez, Christina
+JO  - Information and Software Technology
+VL  - 75
+SP  - 56
+EP  - 70
+PY  - 2016
+DA  - 2016/07/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2016.03.006
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584916300520
+KW  - Module cohesion
+KW  - Cohesion metrics
+KW  - Concern mapping
+KW  - Comparative empirical study
+AB  - Context: Cohesion has been recognized as an important quality attribute of software design across decades. It can be defined as the degree to which a module is focused on a single concern of software. A concern is any concept, feature, requirement or property of the problem or solution domain. Conceptual cohesion is an alternative way of cohesion measurement based on what concerns each module addresses. Therefore, adopting a strategy to map concerns to source code elements is challenging but necessary. Objective: We aim at providing empirical evidence about whether automatic concern mapping strategies are already ready to be used effectively for conceptual cohesion measurement. Method: We carried out an empirical study to assess the ability of conceptual cohesion measurement using different automatic concern mapping strategies in selecting the least cohesive modules. Results: Conceptual cohesion measurements over the two analyzed mapping strategies performed weakly in the ability of selecting the least cohesive modules. We then provide a discussion to explain the reasons. Conclusion: Concern mapping strategies should be carefully chosen for conceptual cohesion measurement, specially if automatic mapping is under consideration. Manual mapping is still the most reliable way for computing conceptual cohesion. We pointed out limitations in automatic mapping strategies that go beyond conceptual cohesion measurement purposes and which should be considered in future research or applications in industry.
+ER  - 
+
+TY  - JOUR
+T1  - Generating reusable, searchable and executable “architecture constraints as services”
+AU  - Kallel, Sahar
+AU  - Tramoni, Bastien
+AU  - Tibermacine, Chouki
+AU  - Dony, Christophe
+AU  - Kacem, Ahmed Hadj
+JO  - Journal of Systems and Software
+VL  - 127
+SP  - 91
+EP  - 108
+PY  - 2017
+DA  - 2017/05/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2017.01.032
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121217300213
+KW  - Architecture constraint
+KW  - OCL
+KW  - Constraint-component
+KW  - Constraint-service
+KW  - Automatic translation
+KW  - Introspection
+KW  - OSGi
+AB  - Architecture constraints are components of design documentation. They enable designers to enforce rules that architecture descriptions should respect. Many systems make it possible to associate constraints to models at design stage but very few enable their association to code at implementation stage. When possible, this is done manually, which is a tedious, error prone and time consuming task. Therefore, we propose in this work a process to automatically generate executable constraints associated to programs’ code from model-based constraints. First, the process translates the constraints specified at design-time into constraint-components described with an ADL, called CLACS. Then, it creates constraint-services which can be registered and later invoked to check their embedded constraints on component- and service-based applications. We chose to target components and services in order to make architecture constraints reusable, searchable in registries, customizable and checkable at the implementation stage. The generated constraint-services use the standard reflective (meta) layer provided by the programing language to introspect elements of the architecture. We experimented our work on a set of 15 architecture constraints and on a real-world system in order to evaluate the effectiveness of the process.
+ER  - 
+
+TY  - JOUR
+T1  - Test case specification techniques and system testing tools in the automotive industry: A review
+AU  - Zyberaj, Denesa
+AU  - Hirmer, Pascal
+AU  - Aiello, Marco
+AU  - Wagner, Stefan
+JO  - Journal of Systems and Software
+VL  - 235
+SP  - 112764
+PY  - 2026
+DA  - 2026/05/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2025.112764
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121225004339
+KW  - Testing
+KW  - Automotive
+KW  - Testing tools
+KW  - Requirements
+KW  - Specification
+KW  - Literature review
+AB  - The automotive domain is shifting to software-centric development to meet regulation, market pressure, and feature velocity. This shift increases embedded systems’ complexity and strains testing capacity. Despite relevant standards, a coherent system-testing methodology that spans heterogeneous, legacy-constrained toolchains remains elusive, and practice often depends on individual expertise rather than a systematic strategy. We derive challenges and requirements from a systematic literature review (SLR), complemented by industry experience and practice. We map them to test case specification techniques and testing tools, evaluating their suitability for automotive testing using PRISMA. Our contribution is a curated catalog that supports technique/tool selection and can inform future testing frameworks and improvements. We synthesize nine recurring challenge areas across the life cycle, such as requirements quality and traceability, variability management, and toolchain fragmentation. We then provide a prioritized criteria catalog that recommends model-based planning, interoperable and traceable toolchains, requirements uplift, pragmatic automation and virtualization, targeted AI and formal methods, actionable metrics, and lightweight organizational practices.
+ER  - 
+
+TY  - JOUR
+T1  - Learning to rank developers for bug report assignment
+AU  - Alkhazi, Bader
+AU  - DiStasi, Andrew
+AU  - Aljedaani, Wajdi
+AU  - Alrubaye, Hussein
+AU  - Ye, Xin
+AU  - Mkaouer, Mohamed Wiem
+JO  - Applied Soft Computing
+VL  - 95
+SP  - 106667
+PY  - 2020
+DA  - 2020/10/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2020.106667
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494620306050
+KW  - Bug report
+KW  - Bug assignment
+KW  - Learning to rank
+KW  - Software quality
+KW  - Mining software repositories
+AB  - Bug assignment is a burden for projects receiving many bug reports. To automate the process of assigning bug reports to the appropriate developers, several studies have relied on combining natural language processing and information retrieval techniques to extract two categories of features. One of these categories targets developers who have fixed similar bugs before, and the other determines developers working on source files similar to the description of the bug. Commit messages represent another rich source for profiling developer expertise as the language used in commit messages is closer to that used in bug reports. In this work, we propose a more enhanced profiling of developers through their commits, which are captured in a new set of features that we combine with features used in previous studies. More precisely, we propose an adaptive ranking approach that takes as input a given bug report and ranks the top developers who are most suitable to fix it. This approach learns from the history of previously fixed bugs to profile developers in terms of their expertise. With respect to a given bug report, the ranking score of each developer is computed as a weighted combination of an array of features encoding domain knowledge, where the weights are trained automatically on previously solved bug reports using a learning-to-rank technique. Our model was evaluated using around 22,000 bug reports, exported from four large scale open-source Java projects. Results show that our model significantly outperformed two recent state-of-the-art methods in recommending the suitable developer to handle a certain bug report. Specifically, the percentage of recommending a developer within the top 5 ranked developers correctly was over 80% for both the Eclipse UI Platform and Birt projects.
+ER  - 
+
+TY  - JOUR
+T1  - An insight into license tools for open source software systems
+AU  - Kapitsaki, Georgia M.
+AU  - Tselikas, Nikolaos D.
+AU  - Foukarakis, Ioannis E.
+JO  - Journal of Systems and Software
+VL  - 102
+SP  - 72
+EP  - 87
+PY  - 2015
+DA  - 2015/04/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2014.12.050
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121214002945
+KW  - Free/Libre/Open Source Software
+KW  - License identification
+KW  - License compatibility
+AB  - Free/Libre/Open Source Software (FLOSS) has gained a lot of attention lately allowing organizations to incorporate third party source code into their implementations. When open source software libraries are used, software resources may be linked directly or indirectly with multiple open source licenses giving rise to potential license incompatibilities. Adequate support in license use is vital in order to avoid such violations and address how diverse licenses should be handled. In the current work we investigate software licensing giving a critical and comparative overview of existing assistive approaches and tools. These approaches are centered on three main categories: license information identification from source code and binaries, software metadata stored in code repositories, and license modeling and associated reasoning actions. We also give a formalization of the license compatibility problem and demonstrate the role of existing approaches in license use decisions.
+ER  - 
+
+TY  - JOUR
+T1  - Unsupervised deep hashing through learning soft pseudo label for remote sensing image retrieval
+AU  - Sun, Yuxi
+AU  - Ye, Yunming
+AU  - Li, Xutao
+AU  - Feng, Shanshan
+AU  - Zhang, Bowen
+AU  - Kang, Jian
+AU  - Dai, Kuai
+JO  - Knowledge-Based Systems
+VL  - 239
+SP  - 107807
+PY  - 2022
+DA  - 2022/03/05/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2021.107807
+UR  - https://www.sciencedirect.com/science/article/pii/S095070512101008X
+KW  - Remote sensing
+KW  - Content-based image retrieval
+KW  - Unsupervised deep hashing
+KW  - Soft pseudo label
+KW  - Learning to hash
+AB  - Unsupervised hashing is an important approach for large-scale content-based remote sensing (RS) image retrieval. Existing unsupervised hashing methods usually utilize data clustering to generate pseudo labels as supervised signals. In the RS domain, images of each class cannot be accurately grouped into individual clusters because image features are not well characterized by the pre-trained models learned on a nature image dataset. As a result, to preserve the similarity of images sharing at least one class, intra-cluster and inter-cluster similarities need to be carefully learned. However, existing pseudo-labels are hard pseudo-labels represented by scalar values, which cannot well reflect the semantic distance between inter-cluster images or the semantic distance between intra-cluster images. To address these problems, this paper proposes a soft-pseudo-label-based unsupervised deep hashing method for content-based RS image retrieval, called SPL-UDH. Soft pseudo-labels can accurately describe the global similarity between inter-cluster images by binarized vectors. Specifically, we design a deep auto-encoder network to learn soft pseudo-labels automatically and meanwhile to generate a local similarity matrix representing the proximity between intra-cluster images. Based on soft pseudo-labels and local similarity matrix, we propose a deep hashing network to simultaneously learn the inter-cluster similarity and the intra-cluster similarity between RS images. Moreover, we design a new objective function based on Bayesian theory so that the deep hashing network can be trained by jointly learning the soft pseudo-labels and the local similarity matrix. Extensive experiments on public RS image retrieval datasets demonstrate that SPL-UDH outperforms various state-of-the-art unsupervised hashing methods.
+ER  - 
+
+TY  - JOUR
+T1  - Evolution of software in automated production systems: Challenges and research directions
+AU  - Vogel-Heuser, Birgit
+AU  - Fay, Alexander
+AU  - Schaefer, Ina
+AU  - Tichy, Matthias
+JO  - Journal of Systems and Software
+VL  - 110
+SP  - 54
+EP  - 84
+PY  - 2015
+DA  - 2015/12/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2015.08.026
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121215001818
+KW  - Evolution
+KW  - Automation
+KW  - Automated production systems
+KW  - Software engineering
+AB  - Abstract
+
+Coping with evolution in automated production systems implies a cross-disciplinary challenge along the system's life-cycle for variant-rich systems of high complexity. The authors from computer science and automation provide an interdisciplinary survey on challenges and state of the art in evolution of automated production systems. Selected challenges are illustrated on the case of a simple pick and place unit. In the first part of the paper, we discuss the development process of automated production systems as well as the different type of evolutions during the system's life-cycle on the case of a pick and place unit. In the second part, we survey the challenges associated with evolution in the different development phases and a couple of cross-cutting areas and review existing approaches addressing the challenges. We close with summarizing future research directions to address the challenges of evolution in automated production systems.
+ER  - 
+
+TY  - JOUR
+T1  - A bibliometric assessment of software engineering scholars and institutions (2010–2017)
+AU  - Karanatsiou, Dimitra
+AU  - Li, Yihao
+AU  - Arvanitou, Elvira-Maria
+AU  - Misirlis, Nikolaos
+AU  - Wong, W. Eric
+JO  - Journal of Systems and Software
+VL  - 147
+SP  - 246
+EP  - 261
+PY  - 2019
+DA  - 2019/01/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2018.10.029
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121218302334
+KW  - Top institutions
+KW  - Top scholars
+KW  - Software engineering
+KW  - Publications
+AB  - This paper presents the findings of a bibliometric study, targeting an eight-year period (2010–2017), with the aim of identifying: (a) emerging research directions, (b) the top-20 institutions, and (c) top-20 early stage, consolidated, and experienced scholars in the field of software engineering. To perform this goal, we performed a bibliometric study, by applying the mapping study technique on top-quality software engineering venues, and developed a dataset of 14,456 primary studies. As the ranking metric for institutions, we used the count of papers in which authors affiliated with this institute have been identified in the obtained dataset, whereas regarding scholars we computed the corresponding rankings based on the number of published papers and the average number of citations. Finally, we identified the top-20 rising scholars in the SE research community, based on their recent publication record (between 2015 and 2017) and their research age.
+ER  - 
+
+TY  - JOUR
+T1  - A Novel Copy-Move Forgery Detection Algorithm via Feature Label Matching and Hierarchical Segmentation Filtering
+AU  - Gan, Yanfen
+AU  - Zhong, Junliu
+AU  - Vong, Chiman
+JO  - Information Processing & Management
+VL  - 59
+IS  - 1
+SP  - 102783
+PY  - 2022
+DA  - 2022/01/01/
+SN  - 0306-4573
+DO  - https://doi.org/10.1016/j.ipm.2021.102783
+UR  - https://www.sciencedirect.com/science/article/pii/S0306457321002624
+KW  - Copy-move forgery detection (CMFD)
+KW  - Improved SIFT structure
+KW  - Feature Label Matching
+KW  - Hierarchical Segmentation Filtering
+AB  - Recently, some copy-move forgeries have made use of homogeneous region(s) in an image with the large-scaling attack(s) to highlight or cover the target objects, which is easy to implement but difficult to detect. Unfortunately, existing Copy-Move Forgery Detection (CMFD) methods fail to detect such kinds of forgeries because they are incapable of extracting a sufficient number of effective keypoints in the homogeneous region(s), leading to inaccuracy and inefficiency in detection. In this work, a new CMFD scheme is proposed: 1) An improved SIFT structure with inherent scaling invariance is designed to enhance the capability of extracting effective keypoints in the homogeneous region. 2). The enhancement of massive keypoints extraction in the homogeneous region incurs a heavy computational burden in feature matching (Note that this is a common issue in all CMFD methods). For this reason, a new Feature Label Matching (FLM) method is proposed to break down the massive keypoints into different small label groups, each of which contains only a small number of keypoints, for significantly improved matching effectiveness and efficiency. 3) Identifying true keypoints for matching is a critical issue for performance. In our work, the Hierarchical Segmentation Filtering (HSF) algorithm is newly proposed to filter out suspicious outliers, based on the statistics on the coarse-to-fine hierarchical segmentations. 4) Finally, the fusion of the coarse-to-fine hierarchical segmentation maps fills the forgery regions precisely. In our experiments, the proposed scheme achieves excellent detection performance under various attacks, especially for the homogeneous region(s) detection under large-scaling attack(s). Extensive experimental results demonstrate that the proposed scheme achieves the best F1 scores and least computational cost in addressing the geometrical attacks on the IMD dataset (a comprehensive dataset), and CMH datasets (most forgery samples under geometric attacks). Compared to existing state-of-the-art methods, the proposed scheme raises at least 20% and 25% in terms of F1 scores under scaling factors of 50%, and 200% in large-scaling sub-datasets of IMD, respectively.
+ER  - 
+
+TY  - JOUR
+T1  - A systematic literature review on automated log abstraction techniques
+AU  - El-Masri, Diana
+AU  - Petrillo, Fabio
+AU  - Guéhéneuc, Yann-Gaël
+AU  - Hamou-Lhadj, Abdelwahab
+AU  - Bouziane, Anas
+JO  - Information and Software Technology
+VL  - 122
+SP  - 106276
+PY  - 2020
+DA  - 2020/06/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2020.106276
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584920300264
+KW  - Log Abstraction Techniques
+KW  - Log Analysis
+KW  - Log Mining
+KW  - Log Parsing
+KW  - Software Analysis
+KW  - Software Log
+KW  - Systematic literature review
+KW  - Systematic survey
+KW  - AIOps
+KW  - Data mining
+KW  - Log Management
+KW  - Quality Model
+AB  - Context: Logs are often the first and only information available to software engineers to understand and debug their systems. Automated log-analysis techniques help software engineers gain insights into large log data. These techniques have several steps, among which log abstraction is the most important because it transforms raw log-data into high-level information. Thus, log abstraction allows software engineers to perform further analyses. Existing log-abstraction techniques vary significantly in their designs and performances. To the best of our knowledge, there is no study that examines the performances of these techniques with respect to the following seven quality aspects concurrently: mode, coverage, delimiter independence, efficiency,scalability, system knowledge independence, and parameter tuning effort. Objectives: We want (1) to build a quality model for evaluating automated log-abstraction techniques and (2) to evaluate and recommend existing automated log-abstraction techniques using this quality model. Method: We perform a systematic literature review (SLR) of automated log-abstraction techniques. We review 89 research papers out of 2,864 initial papers. Results: Through this SLR, we (1) identify 17 automated log-abstraction techniques, (2) build a quality model composed of seven desirable aspects: mode, coverage, delimiter independence, efficiency, scalability, system knowledge independence, and parameter tuning effort, and (3) make recommendations for researchers on future research directions. Conclusion: Our quality model and recommendations help researchers learn about the state-of-the-art automated log-abstraction techniques, identify research gaps to enhance existing techniques, and develop new ones. We also support software engineers in understanding the advantages and limitations of existing techniques and in choosing the suitable technique to their unique use cases.
+ER  - 
+
+TY  - JOUR
+T1  - A tutorial on metamodelling for grammar researchers
+AU  - Paige, Richard F.
+AU  - Kolovos, Dimitrios S.
+AU  - Polack, Fiona A.C.
+JO  - Science of Computer Programming
+VL  - 96
+SP  - 396
+EP  - 416
+PY  - 2014
+DA  - 2014/12/15/
+T2  - Selected Papers from the Fifth International Conference on Software Language Engineering (SLE 2012)
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2014.05.007
+UR  - https://www.sciencedirect.com/science/article/pii/S0167642314002457
+KW  - Metamodelling
+KW  - Models
+KW  - Grammars
+KW  - Bridges
+KW  - Unification
+AB  - A metamodel has been defined as: a model of a model; a definition of a language; a description of abstract syntax; and a description of a domain. Because of these varied definitions, it is difficult to explain why metamodels are constructed, what can be done with them, and how they are built. This tutorial introduces the key concepts, terminology and philosophy behind metamodelling, focusing on its use for language engineering, and expressed in a way that is intended to be accessible to researchers who may be more familiar with the use of traditional context-free grammar techniques. We highlight the main differences between metamodelling and grammar-based approaches, describe how to map metamodelling concepts and techniques to grammar concepts and techniques, and highlight some of the strengths and weaknesses of metamodelling via a set of small, but realistic examples.
+ER  - 
+
+TY  - JOUR
+T1  - Similarity-based analyses on software applications: A systematic literature review
+AU  - Auch, Maximilian
+AU  - Weber, Manuel
+AU  - Mandl, Peter
+AU  - Wolff, Christian
+JO  - Journal of Systems and Software
+VL  - 168
+SP  - 110669
+PY  - 2020
+DA  - 2020/10/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2020.110669
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121220301278
+KW  - Software similarity
+KW  - Secondary study
+KW  - Machine learning
+AB  - In empirical studies on processes, practices, and techniques of software engineering, automation and machine learning are gaining popularity. In order to extract knowledge from existing software projects, a sort of similarity analysis is often performed using different methodologies, data and metadata. This systematic literature review focuses therefore on existing approaches of similarity-, categorization- and relevance-based analysis on software applications. In total, 136 relevant publications and patents were identified between 2002 and 2019 according to the established inclusion and exclusion criteria, which perform a calculation of software similarity in general or to support certain software engineering phases.
+ER  - 
+
+TY  - JOUR
+T1  - Editorial for big data issue
+AU  - Geradts, Zeno J.
+AU  - Franke, Katrin
+JO  - Digital Investigation
+VL  - 15
+SP  - 18
+EP  - 19
+PY  - 2015
+DA  - 2015/12/01/
+T2  - Special Issue: Big Data and Intelligent Data Analysis
+SN  - 1742-2876
+DO  - https://doi.org/10.1016/j.diin.2015.10.003
+UR  - https://www.sciencedirect.com/science/article/pii/S1742287615001073
+ER  - 
+
+TY  - JOUR
+T1  - The Solid* toolset for software visual analytics of program structure and metrics comprehension: From research prototype to product
+AU  - Reniers, Dennie
+AU  - Voinea, Lucian
+AU  - Ersoy, Ozan
+AU  - Telea, Alexandru
+JO  - Science of Computer Programming
+VL  - 79
+SP  - 224
+EP  - 240
+PY  - 2014
+DA  - 2014/01/01/
+T2  - Experimental Software and Toolkits (EST 4): A special issue of the Workshop on Academic Software Development Tools and Techniques (WASDeTT-3 2010)
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2012.05.002
+UR  - https://www.sciencedirect.com/science/article/pii/S016764231200086X
+KW  - Software visualization
+KW  - Static analysis
+KW  - Visual tool design
+AB  - Software visual analytics (SVA) tools combine static program analysis and fact extraction with information visualization to support program comprehension. However, building efficient and effective SVA tools is highly challenging, as it involves extensive software development in program analysis, graphics, information visualization, and interaction. We present a SVA toolset for software maintenance, and detail two of its components which target software structure, metrics and code duplication. We illustrate the toolset’s usage for constructing software visualizations with examples in education, research, and industrial contexts. We discuss the design evolution from research prototypes to integrated, scalable, and easy-to-use products, and present several guidelines for the development of efficient and effective SVA solutions.
+ER  - 
+
+TY  - JOUR
+T1  - Boundary-aware Prototype Augmentation and Dual-level Knowledge Distillation for Non-Exemplar Class-Incremental Hashing
+AU  - Su, Qinghang
+AU  - Wu, Dayan
+AU  - Li, Bo
+JO  - Knowledge-Based Systems
+VL  - 318
+SP  - 113520
+PY  - 2025
+DA  - 2025/06/07/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2025.113520
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705125005660
+KW  - Image retrieval
+KW  - Deep hashing
+KW  - Deep incremental hashing
+KW  - Non-exemplar class-incremental hashing
+AB  - Deep hashing methods are extensively applied in image retrieval for their efficiency and low storage demands. Recently, deep incremental hashing methods have addressed the challenge of adapting to new classes in non-stationary environments, while ensuring compatibility with existing classes. However, most of these methods require old-class samples for joint training to resist catastrophic forgetting, which is not always feasible due to privacy concerns. This constraint underscores the need for Non-Exemplar Class-Incremental Hashing (NECIH) approaches, designed to retain knowledge without storing old-class samples. In NECIH methodologies, hash prototypes are commonly employed to maintain the discriminability of hash codes. However, these prototypes often fail to represent old-class distribution accurately, causing confusion between old and new classes. Furthermore, traditional instance-level knowledge distillation techniques are insufficient for efficiently transferring the structural information inherent in the feature space. To tackle these challenges, we introduce a novel deep incremental hashing approach called Boundary-aware Prototype Augmentation and Dual-level Knowledge Distillation for NECIH (PADIH). PADIH comprises three key components: the Prototype-based Code Learning (PCL) module, the Boundary-aware Prototype Augmentation (BPA) module, and the Dual-level Knowledge Distillation (DKD) module. Specifically, the PCL module learns discriminative hash codes for new classes, while the BPA module augments the old-class prototypes into pseudo codes, with an emphasis on the distribution boundaries. Moreover, the DKD module integrates both instance-level and relation-level knowledge distillation to facilitate the transfer of comprehensive information between models. Extensive experiments conducted on four benchmarks across twelve incremental learning situations demonstrate the superior performance of PADIH.
+ER  - 
+
+TY  - JOUR
+T1  - Osprey: A fast and accurate patch presence test framework for binaries
+AU  - Sun, Peiyuan
+AU  - Yan, Qiben
+AU  - Zhou, Haoyi
+AU  - Li, Jianxin
+JO  - Computer Communications
+VL  - 173
+SP  - 95
+EP  - 106
+PY  - 2021
+DA  - 2021/05/01/
+SN  - 0140-3664
+DO  - https://doi.org/10.1016/j.comcom.2021.03.011
+UR  - https://www.sciencedirect.com/science/article/pii/S0140366421001079
+KW  - Patch presence test
+KW  - Data flow
+KW  - Binary analysis
+KW  - Intermediate Representation
+KW  - Optimization
+AB  - With the rapid development of Internet of Things (IoT), a new paradigm named Mobile Edge Computing (MEC) is proposed to push the cloud computing to the edge devices. However the rapid growth of Internet-of-Things (IoT) and its inadvertent incorporation of vulnerable third-party code have created a massive amount of vulnerable IoT devices. Even worse, the majority of vulnerable devices are left unpatched due to the lack of easy upgrade routine and automated patch management. Thus, it is crucial to test the patch presence in IoT devices rapidly and accurately, for both defenders and attackers. In this paper, we present Osprey, a fast and accurate patch presence test framework for automatically identifying security patches in a firmware. Osprey identifies fine-grain semantic binary changes introduced by the patch in the binary by analyzing data flow slices across the basic blocks. It parses and analyzes these binary changes to extract patch signatures, which incorporate representative operators and the origins of operands. Then, patch presence can be identified by matching patch signatures through lexical comparison. Compared with the state-of-the-art patch presence test approach, Osprey extracts precise patch semantic information from data flow without expensive symbolic execution. We implement and evaluate Osprey against 45 patches and 8 versions of OpenSSL project, and the results show that Osprey is able to perform patch presence test 9.6 times faster than the state-of-the-art approach with high precision that exceeds 90%.
+ER  - 
+
+TY  - JOUR
+T1  - Semantic-rebased cross-modal hashing for scalable unsupervised text-visual retrieval
+AU  - Wang, Weiwei
+AU  - Shen, Yuming
+AU  - Zhang, Haofeng
+AU  - Liu, Li
+JO  - Information Processing & Management
+VL  - 57
+IS  - 6
+SP  - 102374
+PY  - 2020
+DA  - 2020/11/01/
+SN  - 0306-4573
+DO  - https://doi.org/10.1016/j.ipm.2020.102374
+UR  - https://www.sciencedirect.com/science/article/pii/S0306457320308694
+KW  - Sparse graph
+KW  - Semantic rebasing
+KW  - Cross-modal hashing
+KW  - Unsupervised text-visual retrieval
+AB  - Recently, learning-based cross-modal hashing has gained increasing research interests for its low computation complexity and memory requirement. Among existing cross-modal techniques, supervised algorithms can gain better performance. However, due to the cost of acquiring labeled data, unsupervised methods become our choice when faced with large scale unlabeled web images. The label-free nature of unsupervised cross-modal hashing hinders models from exploiting the exact semantic data similarity. Existing research typically simulates the semantics by a heuristic geometric prior in the original feature space with pseudo labels or traditional dense graph structures. However, this introduces heavy bias into the model as the original features are not fully representing the underlying multi-view data relations, and these two structures may face with issues like interference noise or high sensitivity to cluster number. To address the problem above, in this paper, we propose a novel unsupervised sparse-graph based hashing method called Semantic-Rebased Cross-modal Hashing (SRCH). A novel ‘Set-and-Rebase’ process is defined to initialize and update the cross-modal similarity graph of training data. In particular, we set the graph according to the intra-modal feature geometric basis and then alternately rebase it to update the edges within according to the hashing results. We develop an alternating optimization routine to rebase the graph and train the hashing auto-encoders with closed-form solutions so that the overall framework is efficiently trained. Our experimental results on benchmarked datasets demonstrate the superiority of our model against state-of-the-art algorithms.
+ER  - 
+
+TY  - JOUR
+T1  - A blockchain-based code copyright management system
+AU  - Jing, Nan
+AU  - Liu, Qi
+AU  - Sugumaran, Vijayan
+JO  - Information Processing & Management
+VL  - 58
+IS  - 3
+SP  - 102518
+PY  - 2021
+DA  - 2021/05/01/
+SN  - 0306-4573
+DO  - https://doi.org/10.1016/j.ipm.2021.102518
+UR  - https://www.sciencedirect.com/science/article/pii/S0306457321000273
+KW  - Blockchain
+KW  - Copyright management application
+KW  - Node cooperation
+AB  - With the increasing number of open-source software projects, code plagiarism has become one of the threats to the software industry. However, current research on code copyright protection mostly focuses on the approach for code plagiarism detection, failing to fundamentally solve the problem of copyright confirmation and protection. This paper proposes a blockchain-based code copyright management system. Firstly, an Abstract Syntax Tree-based code originality verification model is constructed. The originality of the uploaded code is determined through its similarity to other original codes. Secondly, the Peer-to-Peer blockchain network is designed to store the copyright information of the original code. The nodes in the blockchain network can verify the originality of the code based on the code originality verification model. Then, through the construction of blocks and legitimacy validation and linking of blocks, the blockchain-based code copyright management structure is built. The whole process guarantees that the copyright information is traceable and will not be tampered with. According to the experiments, the accuracy and processing time of the code originality verification model are shown to meet code originality verification requirements. The experiment also shows that the best storage type of the code copyright information is the code fingerprint which is a 256bits hash value converted from code eigenvalues. It performs better in both response speed and storage efficiency. Moreover, because of the uniqueness and irreversibility of the result from the SHA256 algorithm, the code fingerprint storage yields a better level of storage security. In summary, this paper proposes a blockchain-based code copyright management system which provides better response speed and storage efficiency.
+ER  - 
+
+TY  - JOUR
+T1  - Specifying and identifying widely used crosscutting concerns
+AU  - Mongiovì, Misael
+AU  - Pappalardo, Giuseppe
+AU  - Tramontana, Emiliano
+JO  - Knowledge-Based Systems
+VL  - 126
+SP  - 20
+EP  - 32
+PY  - 2017
+DA  - 2017/06/15/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2017.04.003
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705117301703
+KW  - Aspect mining
+KW  - Design patterns
+KW  - Refactoring
+KW  - Graph pattern matching
+AB  - To ensure quality of code in large software systems, refactoring operations are the norm. With this goal in mind, it is helpful to direct preventive maintenance of large object-oriented legacy systems towards the more advanced aspect-oriented paradigm. However, manually identifying crosscutting concerns, candidate to be rendered as aspects, in large legacy systems can be an overwhelming task. We propose an approach and provide a tool to identify crosscutting concerns embedded in an object-oriented system. Our approach analyses the implementation of classes and their relationships and looks for specific user-defined schemata. We discuss how to build schemata and provide some general ones, devised in accordance with current aspect-oriented programming practices. Compared to existing approaches, our solution is flexible and achieves higher precision in detecting crosscutting concerns. Moreover, it provides the developer with an accurate identification of snippets of code which can be removed from classes and embedded into aspects. The proposed solution has been validated by applying it to a case study, i.e., a large extant software system, suitably selected to assess the quality attained by the aspect-oriented version produced with the assistance of our tool, in comparison with a design performed by expert human developers.
+ER  - 
+
+TY  - JOUR
+T1  - Java decompiler diversity and its application to meta-decompilation
+AU  - Harrand, Nicolas
+AU  - Soto-Valero, César
+AU  - Monperrus, Martin
+AU  - Baudry, Benoit
+JO  - Journal of Systems and Software
+VL  - 168
+SP  - 110645
+PY  - 2020
+DA  - 2020/10/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2020.110645
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121220301151
+KW  - Java bytecode
+KW  - Decompilation
+KW  - Reverse engineering
+KW  - Source code analysis
+AB  - During compilation from Java source code to bytecode, some information is irreversibly lost. In other words, compilation and decompilation of Java code is not symmetric. Consequently, decompilation, which aims at producing source code from bytecode, relies on strategies to reconstruct the information that has been lost. Different Java decompilers use distinct strategies to achieve proper decompilation. In this work, we hypothesize that the diverse ways in which bytecode can be decompiled has a direct impact on the quality of the source code produced by decompilers. In this paper, we assess the strategies of eight Java decompilers with respect to three quality indicators: syntactic correctness, syntactic distortion and semantic equivalence modulo inputs. Our results show that no single modern decompiler is able to correctly handle the variety of bytecode structures coming from real-world programs. The highest ranking decompiler in this study produces syntactically correct, and semantically equivalent code output for 84%, respectively 78%, of the classes in our dataset. Our results demonstrate that each decompiler correctly handles a different set of bytecode classes. We propose a new decompiler called Arlecchino that leverages the diversity of existing decompilers. To do so, we merge partial decompilation into a new one based on compilation errors. Arlecchino handles 37.6% of bytecode classes that were previously handled by no decompiler. We publish the sources of this new bytecode decompiler.
+ER  - 
+
+TY  - JOUR
+T1  - Automating the correctness assessment of AI-generated code for security contexts
+AU  - Cotroneo, Domenico
+AU  - Foggia, Alessio
+AU  - Improta, Cristina
+AU  - Liguori, Pietro
+AU  - Natella, Roberto
+JO  - Journal of Systems and Software
+VL  - 216
+SP  - 112113
+PY  - 2024
+DA  - 2024/10/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2024.112113
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121224001584
+KW  - Code correctness
+KW  - AI code generators
+KW  - Assembly
+KW  - Offensive security
+KW  - Symbolic execution
+AB  - Evaluating the correctness of code generated by AI is a challenging open problem. In this paper, we propose a fully automated method, named ACCA, to evaluate the correctness of AI-generated code for security purposes. The method uses symbolic execution to assess whether the AI-generated code behaves as a reference implementation. We use ACCA to assess four state-of-the-art models trained to generate security-oriented assembly code and compare the results of the evaluation with different baseline solutions, including output similarity metrics, widely used in the field, and the well-known ChatGPT, the AI-powered language model developed by OpenAI. Our experiments show that our method outperforms the baseline solutions and assesses the correctness of the AI-generated code similar to the human-based evaluation, which is considered the ground truth for the assessment in the field. Moreover, ACCA has a very strong correlation with the human evaluation (Pearson’s correlation coefficient r=0.84 on average). Finally, since it is a full y automated solution that does not require any human intervention, the proposed method performs the assessment of every code snippet in ∼0.17 s on average, which is definitely lower than the average time required by human analysts to manually inspect the code, based on our experience.
+ER  - 
+
+TY  - JOUR
+T1  - Diversity-driven unit test generation
+AU  - Kessel, Marcus
+AU  - Atkinson, Colin
+JO  - Journal of Systems and Software
+VL  - 193
+SP  - 111442
+PY  - 2022
+DA  - 2022/11/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2022.111442
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121222001406
+KW  - Diversity
+KW  - Test generation
+KW  - Test amplification
+KW  - Automation
+KW  - Behavior
+KW  - Experiment
+KW  - Evaluation
+KW  - Test quality
+AB  - The goal of automated unit test generation tools is to create a set of test cases for the software under test that achieve the highest possible coverage for the selected test quality criteria. The most effective approaches for achieving this goal at the present time use meta-heuristic optimization algorithms to search for new test cases using fitness functions defined on existing sets of test cases and the system under test. Regardless of how their search algorithms are controlled, however, all existing approaches focus on the analysis of exactly one implementation, the software under test, to drive their search processes, which is a limitation on the information they have available. In this paper we investigate whether the practical effectiveness of white box unit test generation tools can be increased by giving them access to multiple, diverse implementations of the functionality under test harvested from widely available Open Source software repositories. After presenting a basic implementation of such an approach, DivGen (Diversity-driven Generation), on top of the leading test generation tool for Java (EvoSuite), we assess the performance of DivGen compared to EvoSuite when applied in its traditional, mono-implementation oriented mode (MonoGen). The results show that while DivGen outperforms MonoGen in 33% of the sampled classes for mutation coverage (+16% higher on average), MonoGen outperforms DivGen in 12.4% of the classes for branch coverage (+10% higher average).
+ER  - 
+
+TY  - JOUR
+T1  - ModelSet: A labelled dataset of software models for machine learning
+AU  - López, José Antonio Hernández
+AU  - Cánovas Izquierdo, Javier Luis
+AU  - Cuadrado, Jesús Sánchez
+JO  - Science of Computer Programming
+VL  - 231
+SP  - 103009
+PY  - 2024
+DA  - 2024/01/01/
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2023.103009
+UR  - https://www.sciencedirect.com/science/article/pii/S0167642323000916
+KW  - Dataset
+KW  - Software models
+KW  - Model-driven engineering
+KW  - Machine learning
+AB  - Curated collections of models are essential for the success of Machine Learning (ML) and Data Analytics in Model-Driven Engineering (MDE). However, current datasets are either too small or not properly curated. In this paper, we present ModelSet, a dataset composed of 5,466 Ecore models and 5,120 UML models which have been manually labelled to support ML tasks. We describe the structure of the dataset and explain how to use the associated library to develop ML applications in Python. Finally, we present some applications which can be addressed using ModelSet. Tool Website: https://github.com/modelset
+ER  - 
+
+TY  - JOUR
+T1  - Detection of Evasive Android Malware Using EigenGCN
+AU  - John, Teenu S.
+AU  - Thomas, Tony
+AU  - Emmanuel, Sabu
+JO  - Journal of Information Security and Applications
+VL  - 86
+SP  - 103880
+PY  - 2024
+DA  - 2024/11/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2024.103880
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212624001820
+KW  - Android malware
+KW  - Mimicry attacks
+KW  - Graph convolutional networks
+KW  - Adversarial malware
+KW  - System calls
+AB  - Recently there is an upsurge in Android malware that use obfuscation and repackaging techniques for evasion. Malware may also combine both these techniques to create stealthy adversarial mimicry samples to launch mimicry attacks. In mimicry attacks, the adversary makes sure that the static and dynamic features present in the crafted malware mimics the features present in the legitimate applications. In such cases, the existing detection mechanisms may become less effective. We found that the malicious nature of Android applications can be determined by identifying certain subgraphs that appear in their system call graphs. These subgraphs can be determined with the help of spectral clustering mechanism present in EigenGCN. With this, the system call graph G will be partitioned into two subgraphs G1 and G2, in which the malicious functionality if any will be present in the subgraph G1. The graph Fourier transform based pooling technique in EigenGCN then computes the features of the subgraphs in the form of graph signals. This graph signals serve as a robust signature to detect malware. The proposed mechanism gave an accuracy of 98.7% on common malware, 97.3% on obfuscated malware, 97.8% on repackaged malware, and 90% on adversarial mimicry malware datasets. As far as we know, this is the first work that proposes a malware detection mechanism, that can detect common as well as obfuscated, repackaged, and mimicry malware in Android.
+ER  - 
+
+TY  - JOUR
+T1  - A variable window multi-interval rescheduling optimization algorithm for dynamic flexible job shop problem
+AU  - Guo, Zeyin
+AU  - Wei, Lixin
+AU  - Li, Xin
+AU  - Yang, Shengxiang
+AU  - Zhang, Jinlu
+JO  - Applied Soft Computing
+VL  - 176
+SP  - 113157
+PY  - 2025
+DA  - 2025/05/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2025.113157
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494625004685
+KW  - Dynamic flexible job shop scheduling
+KW  - Multi-objective optimization
+KW  - Window multi interval scheduling
+KW  - Adaptive cross mutation probability
+KW  - Neighborhood structure search
+AB  - The dynamic flexible workshop scheduling problem (DFJSP) requires the generation of new scheduling plans after being subjected to dynamic disturbances. Due to the reconfigurability of chromosomal gene, scheduling schemes have a large search space, which poses challenges for solving scheduling schemes. Therefore, a variable window multi-interval optimization (VWMI) rescheduling algorithm is proposed to solve the DFJSP. A nonlinear adaptive crossover probability and mutation probability function is proposed to address the issue of combinatorial optimization easily getting stuck in local optima. Based on the mapping relationship between individual space and objective space, a spatial joint selection method is proposed to select diverse individuals. Compared with other algorithms in dynamic workshop test cases, the rescheduling strategy achieved 7 optimal performance values in 15 test cases, with a maximum time efficiency improvement of 30.2%. In addition, the VWMI achieved 11 good performances in test cases, outperforming other optimization methods.
+ER  - 
+
+TY  - JOUR
+T1  - Learning to recommend third-party library migration opportunities at the API level
+AU  - Alrubaye, Hussein
+AU  - Mkaouer, Mohamed Wiem
+AU  - Khokhlov, Igor
+AU  - Reznik, Leon
+AU  - Ouni, Ali
+AU  - Mcgoff, Jason
+JO  - Applied Soft Computing
+VL  - 90
+SP  - 106140
+PY  - 2020
+DA  - 2020/05/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2020.106140
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494620300806
+KW  - Application programming interface
+KW  - Library migration
+KW  - Machine learning
+KW  - Software quality
+KW  - Mining software repositories
+AB  - The manual migration between different third-party libraries represents a challenge for software developers. Developers typically need to explore both libraries Application Programming Interfaces, along with reading their documentation, in order to locate the suitable mappings between replacing and replaced methods. In this paper, we introduce RAPIM, a machine learning model that recommends mappings between methods from two different libraries. Our model learns from previous migrations, manually performed in mined software systems, and extracts a set of features related to the similarity between method signatures and method textual documentations. We evaluate our model using 8 popular migrations, collected from 57,447 open-source Java projects. Results show that RAPIM is able to recommend relevant library API mappings with an average accuracy score of 87%. Finally, we provide the community with an API recommendation web service that could be used to support the migration process.
+ER  - 
+
+TY  - JOUR
+T1  - RecMaL: Rectify the malware family label via hybrid analysis
+AU  - Yang, Wang
+AU  - Gao, Mingzhe
+AU  - Chen, Ligeng
+AU  - Liu, Zhengxuan
+AU  - Ying, Lingyun
+JO  - Computers & Security
+VL  - 128
+SP  - 103177
+PY  - 2023
+DA  - 2023/05/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2023.103177
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404823000871
+KW  - Malware family
+KW  - Hybrid analysis
+KW  - AV labels
+KW  - Behavioral semantics
+KW  - Label rectification
+AB  - Intelligent applications can be significantly impacted by incorrectly categorized data. Recently, artificial intelligence technology has been deployed in an increasing number of security-related scenarios, but the issue of data mislabeling has received little attention. We concentrate on the problem of malware mislabeling in this paper. Unfortunately, in the security field, the mislabeling issue of malware is not taken seriously. Existing work attempts to aggregate the AV labels to alleviate malware mislabeling. This will mislead the security analyst and pass the error to subsequent data-driven applications. Therefore, we conduct an in-depth analysis to explore the severity of the malware mislabel issue, and try to rectify the description of malware generated from anti-virus engines. We first propose a malware label correction tool called RecMaL. It employs hybrid analyses for malware label rectifying. According to the thorough exploratory analysis, we figure out the core reasons for mislabeling issues and summarize them into 3 types. To verify the effectiveness and how RecMaL benefits the downstream applications (e.g., malware classification), we evaluate RecMaL through a series of experiments and show that the main components of RecMaL improve the performance, which proves our method effectively alleviates the mislabeling issue.
+ER  - 
+
+TY  - JOUR
+T1  - On the value of a prioritization scheme for resolving Self-admitted technical debt
+AU  - Mensah, Solomon
+AU  - Keung, Jacky
+AU  - Svajlenko, Jeffery
+AU  - Bennin, Kwabena Ebo
+AU  - Mi, Qing
+JO  - Journal of Systems and Software
+VL  - 135
+SP  - 37
+EP  - 54
+PY  - 2018
+DA  - 2018/01/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2017.09.026
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121217302133
+KW  - Self-admitted technical debt
+KW  - Prioritization scheme
+KW  - Textual indicators
+KW  - Source code comment
+KW  - Open source projects
+AB  - Programmers tend to leave incomplete, temporary workarounds and buggy codes that require rework in software development and such pitfall is referred to as Self-admitted Technical Debt (SATD). Previous studies have shown that SATD negatively affects software project and incurs high maintenance overheads. In this study, we introduce a prioritization scheme comprising mainly of identification, examination and rework effort estimation of prioritized tasks in order to make a final decision prior to software release. Using the proposed prioritization scheme, we perform an exploratory analysis on four open source projects to investigate how SATD can be minimized. Four prominent causes of SATD are identified, namely code smells (23.2%), complicated and complex tasks (22.0%), inadequate code testing (21.2%) and unexpected code performance (17.4%). Results show that, among all the types of SATD, design debts on average are highly prone to software bugs across the four projects analysed. Our findings show that a rework effort of approximately 10 to 25 commented LOC per SATD source file is needed to address the highly prioritized SATD (vital few) tasks. The proposed prioritization scheme is a novel technique that will aid in decision making prior to software release in an attempt to minimize high maintenance overheads.
+ER  - 
+
+TY  - JOUR
+T1  - Web app performance testing in industrial contexts: Supporting workload generation with E2E-Loader++
+AU  - Di Meglio, Sergio
+AU  - Starace, Luigi Libero Lucio
+AU  - Di Martino, Sergio
+JO  - Journal of Systems and Software
+VL  - 232
+SP  - 112684
+PY  - 2026
+DA  - 2026/02/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2025.112684
+UR  - https://www.sciencedirect.com/science/article/pii/S016412122500353X
+KW  - Performance testing
+KW  - Web applications
+KW  - Software engineering
+KW  - E2E testing
+KW  - Test generation
+KW  - Industrial software engineering
+KW  - Empirical study
+KW  - Usability
+AB  - Performance testing is essential for ensuring that web applications remain responsive and reliable under varying workloads. Defining meaningful workloads remains a key challenge in performance testing, with existing solutions requiring deployed systems to collect real user behaviors, offering limited support for automated data dependency management, and lacking support for emerging protocols like WebSocket. Our previous work introduced E2E-Loader, a novel approach that supports the definition of performance testing workloads by exploiting existing End-to-End functional test cases, enabling workload creation even before system deployment. While initial results demonstrated technical feasibility, the practical utility and industrial readiness of automated workload generation remained unvalidated in real-world software engineering contexts. In this paper, we present E2E-Load-er++, an enhanced version of our original tool, with significant improvements to dependency detection capabilities, and provide the first rigorous industrial evaluation of our semi-automated performance testing workload generation approach. The comprehensive empirical assessment we conducted involved controlled experiments with professional software engineers working on proprietary industrial applications, aimed at measuring both technical effectiveness and practical impact of E2E-Loader++ on performance testing workflows. Results demonstrate substantial productivity gains: compared to manual approaches, E2E-Loader++ achieved a 62 % reduction rate in workload creation time and a 37 % reduction rate in the number of required user interactions per minute, while preserving comparable workload quality. Moreover, the tool received strong usability ratings and practitioner acceptance, confirming its potential for real-world adoption in industrial performance testing workflows.
+ER  - 
+
+TY  - JOUR
+T1  - JavaNeighbors: Improving ChuckyJava’s neighborhood discovery algorithm
+AU  - Ouairy, Léopold
+AU  - Bouder, Hélène Le
+AU  - Lanet, Jean-Louis
+JO  - Procedia Computer Science
+VL  - 160
+SP  - 70
+EP  - 76
+PY  - 2019
+DA  - 2019/01/01/
+T2  - The 10th International Conference on Emerging Ubiquitous Systems and Pervasive Networks (EUSPN-2019) / The 9th International Conference on Current and Future Trends of Information and Communication Technologies in Healthcare (ICTH-2019) / Affiliated Workshops
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2019.09.445
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050919316606
+KW  - fuzzing attacks
+KW  - security
+KW  - machine learning
+KW  - neighborhood discovery
+AB  - In this paper, a study to protect Java Card source codes against fuzzing attacks is presented. This work is based on the tool ChuckyJava. This tool aims at automatically detecting anomalies in Java source codes in a Machine Learning way, without the knowledge of their specification. First, we propose a definition of neighbor methods. Based on this same definition, this study focuses on the improvement of the neighborhood discovery step for the tool ChuckyJava. To achieve this task, we have created a new Machine Learning tool: JavaNeighbors. It is based on different Natural Language Processing techniques: both local and global weighting schemes adjustement for term extraction and Latent Semantic Analysis to mitigate the curse of dimensionality. As a result, JavaNeighbors solves four limitations of ChuckyJava and it performs faster and with a better accuracy.
+ER  - 
+
+TY  - JOUR
+T1  - API recommendation for event-driven Android application development
+AU  - Yuan, Weizhao
+AU  - Nguyen, Hoang H.
+AU  - Jiang, Lingxiao
+AU  - Chen, Yuting
+AU  - Zhao, Jianjun
+AU  - Yu, Haibo
+JO  - Information and Software Technology
+VL  - 107
+SP  - 30
+EP  - 47
+PY  - 2019
+DA  - 2019/03/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2018.10.010
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584918302222
+KW  - Android programming
+KW  - Event callbacks
+KW  - Code search
+KW  - API recommendation
+KW  - Information retrieval
+AB  - Context
+Software development is increasingly dependent on existing libraries. Developers need help to find suitable library APIs. Although many studies have been proposed to recommend relevant functional APIs that can be invoked for implementing a functionality, few studies have paid attention to an orthogonal need associated with event-driven programming frameworks, such as the Android framework. In addition to invoking functional APIs, Android developers need to know where to place functional code according to various events that may be triggered within the framework.
+Objective
+This paper aims to develop an API recommendation engine for Android application development that can recommend both (1) functional APIs for implementing a functionality and (2) the event callback APIs that are to be overridden to contain the functional code.
+Method
+We carry out an empirical study on actual Android programming questions from StackOverflow to confirm the need of recommending callbacks. Then we build Android-specific API databases to contain the correlations among various functionalities and APIs, based on customized parsing of code snippets and natural language processing of texts in Android tutorials and SDK documents, and then textual and code similarity metrics are adapted for recommending relevant APIs.
+Results
+We have evaluated our prototype recommendation engine, named LibraryGuru, with about 1500 questions on Android programming from StackOverflow, and demonstrated that our top-5 results on recommending callbacks and functional APIs can on estimate achieve up to 43.5% and 50.9% respectively in precision, 24.6% and 32.5% respectively in mean average precision (MAP) scores, and 51.1% and 44.0% respectively in recall.
+Conclusion
+We conclude that it is important and possible to recommend both functional APIs and callbacks for Android application development, and future work is needed to take more data sources into consideration to make more relevant recommendations for developers’ needs.
+ER  - 
+
+TY  - JOUR
+T1  - A survey on the (in)security of trusted execution environments
+AU  - Muñoz, Antonio
+AU  - Ríos, Ruben
+AU  - Román, Rodrigo
+AU  - López, Javier
+JO  - Computers & Security
+VL  - 129
+SP  - 103180
+PY  - 2023
+DA  - 2023/06/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2023.103180
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404823000901
+KW  - Computer security
+KW  - Secure hardware
+KW  - Trusted execution environments
+KW  - Hardware attacks
+KW  - Software attacks
+KW  - Side-channel attacks
+AB  - As the number of security and privacy attacks continue to grow around the world, there is an ever increasing need to protect our personal devices. As a matter of fact, more and more manufactures are relying on Trusted Execution Environments (TEEs) to shield their devices. In particular, ARM TrustZone (TZ) is being widely used in numerous embedded devices, especially smartphones, and this technology is the basis for secure solutions both in industry and academia. However, as shown in this paper, TEE is not bullet-proof and it has been successfully attacked numerous times and in very different ways. To raise awareness among potential stakeholders interested in this technology, this paper provides an extensive analysis and categorization of existing vulnerabilities in TEEs and highlights the design flaws that led to them. The presented vulnerabilities, which are not only extracted from existing literature but also from publicly available exploits and databases, are accompanied by some effective countermeasures to reduce the likelihood of new attacks. The paper ends with some appealing challenges and open issues.
+ER  - 
+
+TY  - JOUR
+T1  - Identifying runtime libraries in statically linked linux binaries
+AU  - Carrillo-Mondéjar, Javier
+AU  - Rodríguez, Ricardo J.
+JO  - Future Generation Computer Systems
+VL  - 164
+SP  - 107602
+PY  - 2025
+DA  - 2025/03/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2024.107602
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X24005661
+KW  - Binary code analysis
+KW  - Statically linked binaries
+KW  - Runtime library identification
+KW  - IoT
+KW  - Malware
+AB  - Vulnerabilities in unpatched applications can originate from third-party dependencies in statically linked applications, as they must be relinked each time to take advantage of libraries that have been updated to fix any vulnerability. Despite this, malware binaries are often statically linked to ensure they run on target platforms and to complicate malware analysis. In this sense, identification of libraries in malware analysis becomes crucial to help filter out those library functions and focus on malware function analysis. In this paper, we introduce MANTILLA, a system for identifying runtime libraries in statically linked Linux-based binaries. Our system is based on radare2 to identify functions and extract their features (independent of the underlying architecture of the binary) through static binary analysis and on the K-nearest neighbors supervised machine learning model and a majority rule to predict final values. MANTILLA is evaluated on a dataset consisting of binaries built for different architectures (MIPSeb, ARMel, Intel x86, and Intel x86-64) and different runtime libraries (uClibc, glibc, and musl), achieving very high accuracy. We also evaluate it in two case studies. First, using a dataset of binary files belonging to the binutils collection and second, using an IoT malware dataset. In both cases, good accuracy results are obtained both in terms of runtime library detection (94.4% and 95.5%, respectively) and architecture identification (100% and 98.6%, respectively).
+ER  - 
+
+TY  - JOUR
+T1  - Systematic review on next-generation web-based software architecture clustering models
+AU  - Yang, Tianfu
+AU  - Jiang, Zhiyong
+AU  - Shang, Yanhong
+AU  - Norouzi, Monire
+JO  - Computer Communications
+VL  - 167
+SP  - 63
+EP  - 74
+PY  - 2021
+DA  - 2021/02/01/
+SN  - 0140-3664
+DO  - https://doi.org/10.1016/j.comcom.2020.12.022
+UR  - https://www.sciencedirect.com/science/article/pii/S0140366420320284
+KW  - Artificial intelligent
+KW  - Next-generation environment
+KW  - Web-based software architecture
+KW  - Clustering method
+AB  - Software architecture is the heart of web-based software systems determining its components and their connections. These days, fast release and quick delivery of next-generation software, which is the primary goal of the software industry, triggers an occurring error in the software development process. Therefore, recovery and metric measurement techniques are essential tools to assess the quality and soundness of web-based software architecture and return the system to the earlier or original stable state. Reusability techniques could be used to decrease the time, effort, and cost of software development as well. Clustering is a commonly used data mining technique employed to achieve these goals. Therefore, this paper as a first survey presents a literature review for web-based software architecture clustering models that are categorized into software architecture recovery, software architecture metric measurement, and software architecture reusability. Most of the papers studied in this literature were published in 2017 and 2018. IEEE publication has the highest published papers. We classified 67 selected research studies in 3 classes where 42% of them were considered as software architecture recovery methods, 39% of them were reported for software architecture metric measurement methods, and 19% of them were considered for software architecture reusability methods.
+ER  - 
+
+TY  - JOUR
+T1  - Analysis of third-party request structures to detect fraudulent websites
+AU  - Gopal, Ram D.
+AU  - Hojati, Afrouz
+AU  - Patterson, Raymond A.
+JO  - Decision Support Systems
+VL  - 154
+SP  - 113698
+PY  - 2022
+DA  - 2022/03/01/
+SN  - 0167-9236
+DO  - https://doi.org/10.1016/j.dss.2021.113698
+UR  - https://www.sciencedirect.com/science/article/pii/S0167923621002086
+KW  - Fraudulent website detection
+KW  - Third-party
+KW  - Prediction
+KW  - Machine learning
+AB  - Third-party websites or applications are the key entities in the web eco-system that enable websites to function and offer services. Almost every organization today uses dozens of websites and sub-domains. Each provides essential functions and typically uses dozens of third-parties to produce its capabilities. With the growing problem of illegitimate websites, such as those peddling fake news and selling counterfeit products, the detection of fraudulent websites becomes more and more crucial. While the conventional method of fraudulent website detection mostly relies on the content-based analysis of websites, the method of this study uses third-party request structure features and attributes of third-parties engaged in the structure to predict legitimate and fraudulent websites. This method can be used on a real-time basis to complement current detection methods. Moreover, our approach is not limited to a specific category of websites. In other words, unlike previous studies, our approach is able to increase the likelihood of detecting all kinds of fake and fraudulent websites. The results of this study are largely robust across different predictive models.
+ER  - 
+
+TY  - JOUR
+T1  - Machine learning techniques for code smell detection: A systematic literature review and meta-analysis
+AU  - Azeem, Muhammad Ilyas
+AU  - Palomba, Fabio
+AU  - Shi, Lin
+AU  - Wang, Qing
+JO  - Information and Software Technology
+VL  - 108
+SP  - 115
+EP  - 138
+PY  - 2019
+DA  - 2019/04/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2018.12.009
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584918302623
+KW  - Code smells
+KW  - Machine learning
+KW  - Systematic literature review
+AB  - Background: Code smells indicate suboptimal design or implementation choices in the source code that often lead it to be more change- and fault-prone. Researchers defined dozens of code smell detectors, which exploit different sources of information to support developers when diagnosing design flaws. Despite their good accuracy, previous work pointed out three important limitations that might preclude the use of code smell detectors in practice: (i) subjectiveness of developers with respect to code smells detected by such tools, (ii) scarce agreement between different detectors, and (iii) difficulties in finding good thresholds to be used for detection. To overcome these limitations, the use of machine learning techniques represents an ever increasing research area. Objective: While the research community carefully studied the methodologies applied by researchers when defining heuristic-based code smell detectors, there is still a noticeable lack of knowledge on how machine learning approaches have been adopted for code smell detection and whether there are points of improvement to allow a better detection of code smells. Our goal is to provide an overview and discuss the usage of machine learning approaches in the field of code smells. Method: This paper presents a Systematic Literature Review (SLR) on Machine Learning Techniques for Code Smell Detection. Our work considers papers published between 2000 and 2017. Starting from an initial set of 2456 papers, we found that 15 of them actually adopted machine learning approaches. We studied them under four different perspectives: (i) code smells considered, (ii) setup of machine learning approaches, (iii) design of the evaluation strategies, and (iv) a meta-analysis on the performance achieved by the models proposed so far. Results: The analyses performed show that God Class, Long Method, Functional Decomposition, and Spaghetti Code have been heavily considered in the literature. Decision Trees and Support Vector Machines are the most commonly used machine learning algorithms for code smell detection. Models based on a large set of independent variables have performed well. JRip and Random Forest are the most effective classifiers in terms of performance. The analyses also reveal the existence of several open issues and challenges that the research community should focus on in the future. Conclusion: Based on our findings, we argue that there is still room for the improvement of machine learning techniques in the context of code smell detection. The open issues emerged in this study can represent the input for researchers interested in developing more powerful techniques.
+ER  - 
+
+TY  - JOUR
+T1  - Transcoding resilient video watermarking scheme based on spatio-temporal HVS and DCT
+AU  - Cedillo-Hernandez, Antonio
+AU  - Cedillo-Hernandez, Manuel
+AU  - Garcia-Vazquez, Mireya
+AU  - Nakano-Miyatake, Mariko
+AU  - Perez-Meana, Hector
+AU  - Ramirez-Acosta, Alejandro
+JO  - Signal Processing
+VL  - 97
+SP  - 40
+EP  - 54
+PY  - 2014
+DA  - 2014/04/01/
+SN  - 0165-1684
+DO  - https://doi.org/10.1016/j.sigpro.2013.08.019
+UR  - https://www.sciencedirect.com/science/article/pii/S0165168413003307
+KW  - Video watermarking
+KW  - Video transcoding
+KW  - Human Visual System
+KW  - Motion distortion threshold
+KW  - Visual attention region
+AB  - Video transcoding is a legitimate operation widely used to modify video format in order to access the video content in the end-user's devices, which may have some limitations in the spatial and temporal resolutions, bit-rate and video coding standards. In many previous watermarking algorithms the embedded watermark is not able to survive video transcoding, because this operation is a combination of some aggressive attacks, especially when lower bit-rate coding is required in the target device. As a consequence of the transcoding operation, the embedded watermark may be lost. This paper proposes a robust video watermarking scheme against video transcoding performed on base-band domain. In order to obtain the watermark robustness against video transcoding, four criteria based on Human Visual System (HVS) are employed to embed a sufficiently robust watermark while preserving its imperceptibility. The quantization index modulation (QIM) algorithm is used to embed and detect the watermark in 2D-Discrete Cosine Transform (2D-DCT) domain. The watermark imperceptibility is evaluated by conventional peak signal to noise ratio (PSNR) and structural similarity index (SSIM), obtaining sufficiently good visual quality. Computer simulation results show the watermark robustness against video transcoding as well as common signal processing operations and intentional attacks for video sequences.
+ER  - 
+
+TY  - JOUR
+T1  - To what extent can maintenance problems be predicted by code smell detection? – An empirical study
+AU  - Yamashita, Aiko
+AU  - Moonen, Leon
+JO  - Information and Software Technology
+VL  - 55
+IS  - 12
+SP  - 2223
+EP  - 2242
+PY  - 2013
+DA  - 2013/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2013.08.002
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584913001614
+KW  - Code smells
+KW  - Maintainability
+KW  - Empirical study
+AB  - Context
+Code smells are indicators of poor coding and design choices that can cause problems during software maintenance and evolution.
+Objective
+This study is aimed at a detailed investigation to which extent problems in maintenance projects can be predicted by the detection of currently known code smells.
+Method
+A multiple case study was conducted, in which the problems faced by six developers working on four different Java systems were registered on a daily basis, for a period up to four weeks. Where applicable, the files associated to the problems were registered. Code smells were detected in the pre-maintenance version of the systems, using the tools Borland Together and InCode. In-depth examination of quantitative and qualitative data was conducted to determine if the observed problems could be explained by the detected smells.
+Results
+From the total set of problems, roughly 30% percent were related to files containing code smells. In addition, interaction effects were observed amongst code smells, and between code smells and other code characteristics, and these effects led to severe problems during maintenance. Code smell interactions were observed between collocated smells (i.e., in the same file), and between coupled smells (i.e., spread over multiple files that were coupled).
+Conclusions
+The role of code smells on the overall system maintainability is relatively minor, thus complementary approaches are needed to achieve more comprehensive assessments of maintainability. Moreover, to improve the explanatory power of code smells, interaction effects amongst collocated smells and coupled smells should be taken into account during analysis.
+ER  - 
+
+TY  - JOUR
+T1  - Table of Contents
+JO  - BenchCouncil Transactions on Benchmarks, Standards and Evaluations
+VL  - 4
+IS  - 2
+SP  - 100179
+PY  - 2024
+DA  - 2024/06/01/
+SN  - 2772-4859
+DO  - https://doi.org/10.1016/S2772-4859(24)00031-0
+UR  - https://www.sciencedirect.com/science/article/pii/S2772485924000310
+ER  - 
+
+TY  - JOUR
+T1  - Modularity and architecture of PLC-based software for automated production Systems: An analysis in industrial companies
+AU  - Vogel-Heuser, Birgit
+AU  - Fischer, Juliane
+AU  - Feldmann, Stefan
+AU  - Ulewicz, Sebastian
+AU  - Rösch, Susanne
+JO  - Journal of Systems and Software
+VL  - 131
+SP  - 35
+EP  - 62
+PY  - 2017
+DA  - 2017/09/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2017.05.051
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121217300985
+KW  - Factory automation
+KW  - Automated production systems
+KW  - Maturity
+KW  - Modularity
+KW  - Control software
+KW  - Programmable logic controller
+AB  - Adaptive and flexible production systems require modular and reusable software especially considering their long-term life cycle of up to 50 years. SWMAT4aPS, an approach to measure Software Maturity for automated Production Systems is introduced. The approach identifies weaknesses and strengths of various companies’ solutions for modularity of software in the design of automated Production Systems (aPS). At first, a self-assessed questionnaire is used to evaluate a large number of companies concerning their software maturity. Secondly, we analyze PLC code, architectural levels, workflows and abilities to configure code automatically out of engineering information in four selected companies. In this paper, the questionnaire results from 16 German world-leading companies in machine and plant manufacturing and four case studies validating the results from the detailed analyses are introduced to prove the applicability of the approach and give a survey of the state of the art in industry.
+ER  - 
+
+TY  - JOUR
+T1  - Genetic Algorithm based Resource Broker for Computational Grid
+AU  - Singh, Susmita
+AU  - Sarkar, Madhulina
+AU  - Roy, Sarbani
+AU  - Mukherjee, Nandini
+JO  - Procedia Technology
+VL  - 10
+SP  - 572
+EP  - 580
+PY  - 2013
+DA  - 2013/01/01/
+T2  - First International Conference on Computational Intelligence: Modeling Techniques and Applications (CIMTA) 2013
+SN  - 2212-0173
+DO  - https://doi.org/10.1016/j.protcy.2013.12.397
+UR  - https://www.sciencedirect.com/science/article/pii/S2212017313005598
+KW  - Grid computing
+KW  - Resource brokering
+KW  - Genetic Algorithms
+AB  - In this paper, we present a resource broker architecture for a computational Grid which uses Genetic Algorithm (GA) for brokering. Resource brokering implies selection of appropriate resource providers for jobs submitted to the Grid. Resource brokering is normally done with the objective of optimizing some performance parameter such as minimizing the total cost of running the jobs or maximizing the utilization of Grid resources. It is a challenging task since the search space for the problem consists of all possible allocations of submitted jobs to available resource providers in a Grid and may be very large. GAs are found to be efficient for such optimization problems. Moreover, the configuration and workload of a Grid is dynamic in nature. Our GA based resource broker tries to address these issues so that jobs are scheduled efficiently.
+ER  - 
+
+TY  - JOUR
+T1  - A Large Scale Analysis of Android — Web Hybridization
+AU  - Tiwari, Abhishek
+AU  - Prakash, Jyoti
+AU  - Groß, Sascha
+AU  - Hammer, Christian
+JO  - Journal of Systems and Software
+VL  - 170
+SP  - 110775
+PY  - 2020
+DA  - 2020/12/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2020.110775
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121220301898
+KW  - Android Hybrid Apps
+KW  - Static Analysis
+KW  - Information Flow Control
+AB  - Many Android applications embed webpages via WebView components and execute JavaScript code within Android. Hybrid applications leverage dedicated APIs to load a resource and render it in a WebView. Furthermore, Android objects can be shared with the JavaScript world. However, bridging the interfaces of the Android and JavaScript world might also incur severe security threats: Potentially untrusted webpages and their JavaScript might interfere with the Android environment and its access to native features. No general analysis is currently available to assess the implications of such hybrid apps bridging the two worlds. To understand the semantics and effects of hybrid apps, we perform a large-scale study on the usage of the hybridization APIs in the wild. We analyze and categorize the parameters to hybridization APIs for 7,500 randomly selected and the 196 most popular applications from the Google Playstore as well as 1000 malware samples. Our results advance the general understanding of hybrid applications, as well as implications for potential program analyses, and the current security situation: We discovered thousands of flows of sensitive data from Android to JavaScript, the vast majority of which could flow to potentially untrustworthy code. Our analysis identified numerous web pages embedding vulnerabilities, which we exemplarily exploited. Additionally, we discovered a multitude of applications in which potentially untrusted JavaScript code may interfere with (trusted) Android objects, both in benign and malign applications.
+ER  - 
+
+TY  - JOUR
+T1  - DopSteg: Program steganography using data-oriented programming
+AU  - Lv, Jianqiang
+AU  - Fu, Cai
+AU  - Chen, Liangheng
+AU  - Liu, Ming
+AU  - He, Shuai
+AU  - Jiang, Shuai
+AU  - Han, Lansheng
+JO  - Science of Computer Programming
+VL  - 245
+SP  - 103311
+PY  - 2025
+DA  - 2025/10/01/
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2025.103311
+UR  - https://www.sciencedirect.com/science/article/pii/S0167642325000504
+KW  - Program steganography
+KW  - Code reuse
+KW  - Semantic execution zone
+KW  - Control flow flattening
+AB  - Many methods have been proposed to utilize software obfuscation techniques to steganographically embed certain code logic within a program, thereby enhancing the protection of software intellectual property. Currently, the protective effect of software obfuscation primarily focuses on safeguarding the native semantics of the target program, with little attention paid to the obfuscation of steganographic semantics. For instance, in the context of software copyright protection, code watermarks need to be embedded into the target program, and the ability to localize the watermark code becomes a critical means for attackers to bypass copyright protection. However, existing watermark code suffers from several shortcomings, such as low integration with the target program, weak resistance to dynamic reverse analysis, poor concealment, and ease of localization. This paper proposes a novel code semantic steganography scheme, DopSteg. The scheme leverages the principles of data-oriented programming, first determining the data-safe zones and semantic execution zones. Based on the semantic execution zones, the intermediate representation of the target software is partitioned. Through control flow flattening, reusable code fragments are encapsulated within the ‘switch’ branches of loop structures, thereby achieving code semantic steganography. A Turing completeness analysis of DopSteg demonstrates its capability to steganographically embed complex semantics. Experimental evaluations show that DopSteg increases instruction entropy by an average of approximately 140%, enabling deeper semantic steganography. Reverse analysis requires additional effort to analyze the steganographic semantic logic, significantly enhancing resistance to dynamic analysis while maintaining stable overhead. DopSteg provides a novel approach to software copyright protection.
+ER  - 
+
+TY  - JOUR
+T1  - Revisiting the impact of common libraries for android-related investigations
+AU  - Li, Li
+AU  - Riom, Timothée
+AU  - Bissyandé, Tegawendé F.
+AU  - Wang, Haoyu
+AU  - Klein, Jacques
+AU  - Yves, Le Traon
+JO  - Journal of Systems and Software
+VL  - 154
+SP  - 157
+EP  - 175
+PY  - 2019
+DA  - 2019/08/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2019.04.065
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121219301001
+AB  - The packaging model of Android apps requires the entire code to be shipped into a single APK file in order to be installed and executed on a device. This model introduces noises to Android app analyses, e.g., detection of repackaged applications, malware classification, as not only the core developer code but also the other assistant code will be visited. Such assistant code is often contributed by common libraries that are used pervasively by all apps. Despite much effort has been put in our community to investigate Android libraries, the momentum of Android research has not yet produced a complete and reliable set of common libraries for supporting thorough analyses of Android apps. In this work, we hence leverage a dataset of about 1.5 million apps from Google Play to identify potential common libraries, including advertisement libraries, and their abstract representations. With several steps of refinements, we finally collect 1113 libraries supporting common functions and 240 libraries for advertisement. For each library, we also collected its various abstract representations that could be leveraged to find new usages, including obfuscated cases. Based on these datasets, we further empirically revisit three popular Android app analyses, namely (1) repackaged app detection, (2) machine learning-based malware detection, and (3) static code analysis, aiming at measuring the impact of common libraries on their analysing performance. Our experimental results demonstrate that common library can indeed impact the performance of Android app analysis approaches. Indeed, common libraries can introduce both false positive and false negative results to repackaged app detection approaches. The existence of common libraries in Android apps may also impact the performance of machine learning-based classifications as well as that of static code analysers. All in all, the aforementioned results suggest that it is essential to harvest a reliable list of common libraries and also important to pay special attention to them when conducting Android-related investigations.
+ER  - 
+
+TY  - JOUR
+T1  - Language impact on productivity for industrial end users: A case study from Programmable Logic Controllers
+AU  - Fronchetti, Felipe
+AU  - Ritschel, Nico
+AU  - Holmes, Reid
+AU  - Li, Linxi
+AU  - Soto, Mauricio
+AU  - Jetley, Raoul
+AU  - Wiese, Igor
+AU  - Shepherd, David
+JO  - Journal of Computer Languages
+VL  - 69
+SP  - 101087
+PY  - 2022
+DA  - 2022/04/01/
+SN  - 2590-1184
+DO  - https://doi.org/10.1016/j.cola.2021.101087
+UR  - https://www.sciencedirect.com/science/article/pii/S2590118421000630
+KW  - Ladder Logic
+KW  - Programmable Logic Controllers
+KW  - Industrial end-user programming
+AB  - Industrial workplaces increasingly require end-users to create programs for embedded systems, but little expert scrutiny has been devoted to studying this domain. As a result, industrial end-user programmers may rely on programming languages and development environments that do not necessarily follow the state-of-the-art of software engineering. Consider Ladder Logic, the most popular language used to program the most widely deployed type of industrial hardware, programmable logic controllers (PLCs). Ladder Logic’s fundamental design is based on electric relay circuits that have long since disappeared from practice. Does Ladder Logic inhibit the productivity of end-user programmers, slowing progress in industrial settings like manufacturing sites and scientific labs where it is widely used? To better understand the usage of domain-specific languages in industrial practices, we conducted a survey with 175 technical employees from an international engineering conglomerate. This survey introduced participants to Ladder Logic and asked them questions that all programmers, including novices, should answer with ease. Nearly 70% failed, including those with previous Ladder Logic experience. We combined end-user performance with answers in an open-ended question, where many employees complained about the programming language. The breadth and depth of these struggles suggest that outdated languages, which industrial end users must increasingly use, could dramatically impact productivity and that further studies on these industrial end user programmers be necessary to better support them in their increasingly complex workplaces.
+ER  - 
+
+TY  - JOUR
+T1  - Forensic analysis and security assessment of IoT camera firmware for smart homes
+AU  - Bhardwaj, Akashdeep
+AU  - Kaushik, Keshav
+AU  - Bharany, Salil
+AU  - Kim, SeongKi
+JO  - Egyptian Informatics Journal
+VL  - 24
+IS  - 4
+SP  - 100409
+PY  - 2023
+DA  - 2023/12/01/
+SN  - 1110-8665
+DO  - https://doi.org/10.1016/j.eij.2023.100409
+UR  - https://www.sciencedirect.com/science/article/pii/S1110866523000658
+KW  - IoT Security
+KW  - IoT Camera
+KW  - IoT Firmware
+KW  - Firmware Analysis
+KW  - Security Assessment
+AB  - Ease of flexibility, convenience, and smartness have made the Internet of Things (IoT) the industry, and user favorite device has recently piqued the industry's interest. With the widespread use of this technology, an unprecedented number of IoT endpoints, including devices in our homes, are now connected to external networks. Firmware of this type is typically heterogeneous and closed source. At the firmware level, it is harder to detect and evaluate security vulnerabilities since their effects are faster and larger. In recent years, several similarity-based firmware security detection techniques and tools have become research hotspots. Security concerns and attacks have risen to the top of the list for IoT security equipment, particularly IoT cameras. Firmware has historically been one of the most neglected areas of device security, leaving it exposed to malicious actors. This research proposes a unique twelve-step process to perform firmware analysis and security assessment of Smart IoT-based Camera devices.
+ER  - 
+
+TY  - JOUR
+T1  - A generic methodology for early identification of non-maintainable source code components through analysis of software releases
+AU  - Papamichail, Michail D.
+AU  - Symeonidis, Andreas L.
+JO  - Information and Software Technology
+VL  - 118
+SP  - 106218
+PY  - 2020
+DA  - 2020/02/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2019.106218
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584919302289
+KW  - Software releases
+KW  - Maintainability evaluation
+KW  - Software quality
+KW  - Static analysis metrics
+KW  - Trend analysis
+AB  - Context
+Contemporary development approaches consider that time-to-market is of utmost importance and assume that software projects are constantly evolving, driven by the continuously changing requirements of end-users. This practically requires an iterative process where software is changing by introducing new or updating existing software/user features, while at the same time continuing to support the stable ones. In order to ensure efficient software evolution, the need to produce maintainable software is evident.
+Objective
+In this work, we argue that non-maintainable software is not the outcome of a single change, but the consequence of a series of changes throughout the development lifecycle. To that end, we define a maintainability evaluation methodology across releases and employ various information residing in software repositories, so as to decide on the maintainability of software.
+Method
+Upon using the dropping of packages as a non-maintainability indicator (accompanied by a series of quality-related criteria), the proposed methodology involves using one-class-classification techniques for evaluating maintainability at a package level, on four different axes each targeting a primary source code property: complexity, cohesion, coupling, and inheritance.
+Results
+Given the qualitative and quantitative evaluation of our methodology, we argue that apart from providing accurate and interpretable maintainability evaluation at package level, we can also identify non-maintainable components at an early stage. This early stage is in many cases around 50% of the software package lifecycle.
+Conclusion
+Based on our findings, we conclude that modeling the trending behavior of certain static analysis metrics enables the effective identification of non-maintainable software components and thus can be a valuable tool for the software engineers.
+ER  - 
+
+TY  - JOUR
+T1  - Decentralizing privacy enforcement for Internet of Things smart objects
+AU  - Sagirlar, Gokhan
+AU  - Carminati, Barbara
+AU  - Ferrari, Elena
+JO  - Computer Networks
+VL  - 143
+SP  - 112
+EP  - 125
+PY  - 2018
+DA  - 2018/10/09/
+SN  - 1389-1286
+DO  - https://doi.org/10.1016/j.comnet.2018.07.019
+UR  - https://www.sciencedirect.com/science/article/pii/S1389128618305322
+KW  - Internet of Things (IoT)
+KW  - Smart objects
+KW  - Privacy
+KW  - Privacy preferences
+KW  - Decentralization
+AB  - Internet of Things (IoT) is now evolving into a loosely coupled, decentralized system of cooperating smart objects, where high-speed data processing, analytics and shorter response times are becoming more necessary than ever. Such decentralization has a great impact on the way personal information generated and consumed by smart objects should be protected, because, without centralized data management, it is more difficult to control how data are combined and used by smart objects. To cope with this issue, in this paper, we propose a framework where users of smart objects can specify their privacy preferences. Compliance check of user individual privacy preferences is performed directly by smart objects. Moreover, acknowledging that embedding the enforcement mechanism into smart objects implies some overhead, we have extensively tested the proposed framework on different scenarios, and the obtained results show the feasibility of our approach.
+ER  - 
+
+TY  - JOUR
+T1  - Bi-directional similarity enhancement and adjustment hashing for unsupervised cross-modal retrieval
+AU  - Yao, Dan
+AU  - Li, Bo
+AU  - Li, Zhixin
+JO  - Neurocomputing
+VL  - 672
+SP  - 132767
+PY  - 2026
+DA  - 2026/04/01/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2026.132767
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231226001645
+KW  - Unsupervised cross-modal hashing
+KW  - Forward enhancement
+KW  - Backward adjustment
+KW  - Similarity fusion
+KW  - Contrastive alignment loss
+AB  - Unsupervised cross-modal hash retrieval methods are recognized for their strong performance in image-text retrieval tasks, catering to a vast array of applications. Existing methods still suffer from a number of problems, including the possibility of reducing the accuracy of similarity information when constructing the relation graph, semantic alignment redundancy due to the influence of redundant sub-similarity information, and the fact that ignoring the global data distribution between modalities may affect the overall retrieval performance. In this paper, Bi-directional Similarity Enhancement and Adjustment Hashing for Unsupervised Cross-modal Retrieval (BSEAH) is proposed. The Bi-directional Enhancement and Adjustment (BEA) module is utilized to perform forward enhancement and backward adjustment of the original semantic similarity. A module for Cross-modal Similarity Fusion (CSF) is proposed to holistically represent cross-modal similarity associations. This module fuses comprehensive cross-modal similarity information to obtain the final cross-modal similarity matrix. In addition, BSEAH uses a two-stage training strategy for similarity alignment and proposes Contrastive Alignment Loss (CAL). BSEAH has been extensively tested on two widely used image-text cross-modal datasets, and the experimental results demonstrate the superiority of BSEAH over existing state-of-the-art baselines.
+ER  - 
+
+TY  - JOUR
+T1  - MULAPI: Improving API method recommendation with API usage location
+AU  - Xu, Congying
+AU  - Sun, Xiaobing
+AU  - Li, Bin
+AU  - Lu, Xintong
+AU  - Guo, Hongjing
+JO  - Journal of Systems and Software
+VL  - 142
+SP  - 195
+EP  - 205
+PY  - 2018
+DA  - 2018/08/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2018.04.060
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121218300840
+KW  - API method recommendation
+KW  - API usage location
+KW  - Feature request
+KW  - Feature location
+AB  - During the evolution of a software system, a large number of feature requests are continuously proposed by users. To implement these feature requests, developers often utilize existing third-party libraries and make use of Application Programming Interfaces (APIs) to accelerate the feature implementation process. However, it is not always obvious which API methods are suitable and where these API methods can be used in the target program. In this paper, we propose an approach, MULAPI (Method Usage and Location for API), to recommend API methods and figure out the API usage location where these API methods would be used. MULAPI employs feature location to identify feature related files as API usage location. Further, these feature related files are taken into account to recommend API methods by exploring the source code repository and API libraries as well. We evaluate MULAPI on more than 1000 feature requests of eight Java projects (Axis/Java, CXF, Hadoop Common, Hbase, Struts2, Hadoop HDFS, Hive and Hadoop Map/Reduce), and recommend API methods from ten third-party libraries. The empirical results show that MULAPI can accurately recommend API methods and usage location, and moreover, MULAPI improves the effectiveness of API method recommendation, compared with the state-of-the-art approach.
+ER  - 
+
+TY  - JOUR
+T1  - Operationalised product quality models and assessment: The Quamoco approach
+AU  - Wagner, Stefan
+AU  - Goeb, Andreas
+AU  - Heinemann, Lars
+AU  - Kläs, Michael
+AU  - Lampasona, Constanza
+AU  - Lochmann, Klaus
+AU  - Mayr, Alois
+AU  - Plösch, Reinhold
+AU  - Seidl, Andreas
+AU  - Streit, Jonathan
+AU  - Trendowicz, Adam
+JO  - Information and Software Technology
+VL  - 62
+SP  - 101
+EP  - 123
+PY  - 2015
+DA  - 2015/06/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2015.02.009
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584915000452
+KW  - Quality model
+KW  - Product quality
+KW  - Quality assessment
+AB  - Context
+Software quality models provide either abstract quality characteristics or concrete quality measurements; there is no seamless integration of these two aspects. Quality assessment approaches are, hence, also very specific or remain abstract. Reasons for this include the complexity of quality and the various quality profiles in different domains which make it difficult to build operationalised quality models.
+Objective
+In the project Quamoco, we developed a comprehensive approach aimed at closing this gap.
+Method
+The project combined constructive research, which involved a broad range of quality experts from academia and industry in workshops, sprint work and reviews, with empirical studies. All deliverables within the project were peer-reviewed by two project members from a different area. Most deliverables were developed in two or three iterations and underwent an evaluation.
+Results
+We contribute a comprehensive quality modelling and assessment approach: (1) A meta quality model defines the structure of operationalised quality models. It includes the concept of a product factor, which bridges the gap between concrete measurements and abstract quality aspects, and allows modularisation to create modules for specific domains. (2) A largely technology-independent base quality model reduces the effort and complexity of building quality models for specific domains. For Java and C# systems, we refined it with about 300 concrete product factors and 500 measures. (3) A concrete and comprehensive quality assessment approach makes use of the concepts in the meta-model. (4) An empirical evaluation of the above results using real-world software systems showed: (a) The assessment results using the base model largely match the expectations of experts for the corresponding systems. (b) The approach and models are well understood by practitioners and considered to be both consistent and well suited for getting an overall view on the quality of a software product. The validity of the base quality model could not be shown conclusively, however. (5) The extensive, open-source tool support is in a mature state. (6) The model for embedded software systems is a proof-of-concept for domain-specific quality models.
+Conclusion
+We provide a broad basis for the development and application of quality models in industrial practice as well as a basis for further extension, validation and comparison with other approaches in research.
+ER  - 
+
+TY  - JOUR
+T1  - Extracting domain behaviors through multi-criteria, polymorphism-inspired variability analysis
+AU  - Reinhartz-Berger, Iris
+AU  - Abbas, Sameh
+JO  - Information Systems
+VL  - 108
+SP  - 101882
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 0306-4379
+DO  - https://doi.org/10.1016/j.is.2021.101882
+UR  - https://www.sciencedirect.com/science/article/pii/S0306437921001034
+KW  - Feature modeling
+KW  - Variability analysis
+KW  - Domain engineering
+KW  - Multi criteria decision making
+KW  - Machine learning
+KW  - Polymorphism
+AB  - Extracting domain knowledge is important for different purposes, including development of new systems and maintenance of existing systems in the domain. Automatically supporting this task is challenging; most existing methods assume high similarity of variants which limits reuse of the generated domain artifacts, or provide very low-level features which hinder domain structure and behavior. In this paper, we propose a holistic method for extracting domain knowledge in the form of feature models that capture mandatory, optional and variant domain behaviors. Particularly, the method gets low-level implementations, applies polymorphism-inspired mechanisms and multi-criteria decision making for generating candidate domain behaviors, utilizes machine learning techniques to classify local, global and irrelevant domain behaviors, and finally analyzes dependencies and presents the outcomes in the form of feature models. The approach is evaluated on two datasets: one of open-source video games, named apo-games, following a clone-and-own scenario; and the other on variants of a monopoly game, simulating a scenario of independent development of similarly behaving components.
+ER  - 
+
+TY  - JOUR
+T1  - The do’s and don’ts of infrastructure code: A systematic gray literature review
+AU  - Kumara, Indika
+AU  - Garriga, Martín
+AU  - Romeu, Angel Urbano
+AU  - Di Nucci, Dario
+AU  - Palomba, Fabio
+AU  - Tamburri, Damian Andrew
+AU  - van den Heuvel, Willem-Jan
+JO  - Information and Software Technology
+VL  - 137
+SP  - 106593
+PY  - 2021
+DA  - 2021/09/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2021.106593
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584921000720
+KW  - Infrastructure-as-code
+KW  - DevOps
+KW  - Gray literature review
+AB  - Context:
+Infrastructure-as-code (IaC) is the DevOps tactic of managing and provisioning software infrastructures through machine-readable definition files, rather than manual hardware configuration or interactive configuration tools.
+Objective:
+From a maintenance and evolution perspective, the topic has picked the interest of practitioners and academics alike, given the relative scarcity of supporting patterns and practices in the academic literature. At the same time, a considerable amount of gray literature exists on IaC. Thus we aim to characterize IaC and compile a catalog of best and bad practices for widely used IaC languages, all using gray literature materials.
+Method:
+In this paper, we systematically analyze the industrial gray literature on IaC, such as blog posts, tutorials, white papers using qualitative analysis techniques.
+Results:
+We proposed a definition for IaC and distilled a broad catalog summarized in a taxonomy consisting of 10 and 4 primary categories for best practices and bad practices, respectively, both language-agnostic and language-specific ones, for three IaC languages, namely Ansible, Puppet, and Chef. The practices reflect implementation issues, design issues, and the violation of/adherence to the essential principles of IaC.
+Conclusion:
+Our findings reveal critical insights concerning the top languages as well as the best practices adopted by practitioners to address (some of) those challenges. We evidence that the field of development and maintenance IaC is in its infancy and deserves further attention.
+ER  - 
+
+TY  - JOUR
+T1  - Characterization of runtime resource usage from analysis of binary executable programs
+AU  - de Souza Pinto, Renê
+AU  - Botazzo Delbem, Alexandre Claudio
+AU  - Monaco, Francisco José
+JO  - Applied Soft Computing
+VL  - 71
+SP  - 1133
+EP  - 1152
+PY  - 2018
+DA  - 2018/10/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2017.12.040
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494617307779
+KW  - Data mining
+KW  - Performance evaluation
+KW  - Computational modeling
+KW  - Runtime profiling
+AB  - This paper introduces a methodology for characterizing the runtime resource demands of a computer program from the analysis of its binary executable file. Categorization of applications according to the kind of resources required during execution – such as CPU and memory usage – is a sough-after piece of knowledge for the aims of computer system design and management. Conventional techniques available for this purpose include white-box static source code analysis and profile matching based on historical execution data. The former tends to be challenging in face of complex software architectures and requires access to the source code; the latter is dependent on the availability of reliable past data and on the selection of features yielding effective correlations with resource usage. The alternative data mining approach proposed in this paper avoids those difficulties by manipulating binary executable files. The method combines techniques from information theory, complex networks and phylogenetics to produce a hierarchical clustering of a set of executable files, which can be used to infer potential similarities in terms of runtime resource usage. The paper introduces the method's rationales and presents results of its application to characterize CPU and IO usages of benchmark applications executed on a standard PC platform. Essays carried out over a set of 80 programs from varying sources yielded numerically significant evidences that the prediction of resource usage similarity obtained by the approach is consistent with experimentally measured runtime profile.
+ER  - 
+
+TY  - JOUR
+T1  - Editorial
+JO  - Future Generation Computer Systems
+VL  - 170
+SP  - 107834
+PY  - 2025
+DA  - 2025/09/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2025.107834
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X25001293
+ER  - 
+
+TY  - JOUR
+T1  - SBCSim:
+AU  - Garg, Ritu
+AU  - Singh, Rakesh Kumar
+JO  - International Journal of Software Innovation
+VL  - 10
+IS  - 1
+PY  - 2022
+DA  - 2022/01/01/
+SN  - 2166-7160
+DO  - https://doi.org/10.4018/IJSI.309111
+UR  - https://www.sciencedirect.com/science/article/pii/S2166716022001266
+KW  - Change
+KW  - Diff and Merge
+KW  - Evolution
+KW  - GIT
+KW  - Maintenance
+KW  - Renaming
+KW  - Shifting
+KW  - Similarity
+KW  - Software
+KW  - Version
+AB  - ABSTRACT
+Change management involves a set of changes within entities that poses a risk to the stability of the entity. Similarity index helps to analyze and prioritize the changes, but it provides inaccurate results due to non-consideration of type of similarity. Existing types of similarities also lack accuracy in comparing the versions due to history slicing in case of renaming or shifting. Thus, the proposed combination of fuzzy and hybrid techniques uses modified similarity index that helps in prioritizing the changes in the entities based on the proposed nominal similarity classifications. It reduces the cost of change management by determining risky entities. Results shows that 15% of files, 19% of classes, and 66% of methods pose risk with decrease of 35.29% and 52.53% unstable/risky entities at file and entity level respectively as compared to understand tool. Moreover, MSI captures similarities between entities where SI fails in GIT repositories, thereby enhancing the process of engineering change order.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 4 - Treatment evaluation and prognosis prediction using radiomics in clinical practice
+AU  - Tian, Jie
+AU  - Dong, Di
+AU  - Liu, Zhenyu
+AU  - Wei, Jingwei
+A2  - Tian, Jie
+A2  - Dong, Di
+A2  - Liu, Zhenyu
+A2  - Wei, Jingwei
+BT  - Radiomics and Its Clinical Application
+PB  - Academic Press
+SP  - 175
+EP  - 264
+PY  - 2021
+DA  - 2021/01/01/
+T2  - The Elsevier and MICCAI Society Book Series
+SN  - 978-0-12-818101-0
+DO  - https://doi.org/10.1016/B978-0-12-818101-0.00002-1
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128181010000021
+KW  - Application
+KW  - Cancer
+KW  - Features
+KW  - Prognosis
+KW  - Radiomics
+KW  - Treatment evaluation
+AB  - Radiomics is useful for the evaluation of treatment and prognosis in cancer patients with different treatments. In this chapter, radiomics and its application in treatment evaluation is discussed. Radiomics-based prognosis analysis is discussed in detail. Prediction of recurrence, metastasis, or suvival with CT imaging, PET/CT imaging, etc., for various cancers such as lung cancer, breast cancer, colorectal cancer, etc., have been discussed.
+ER  - 
+
+TY  - JOUR
+T1  - A bibliography of pixel-based blind image forgery detection techniques
+AU  - Qureshi, Muhammad Ali
+AU  - Deriche, Mohamed
+JO  - Signal Processing: Image Communication
+VL  - 39
+SP  - 46
+EP  - 74
+PY  - 2015
+DA  - 2015/11/01/
+SN  - 0923-5965
+DO  - https://doi.org/10.1016/j.image.2015.08.008
+UR  - https://www.sciencedirect.com/science/article/pii/S0923596515001393
+KW  - Image forensics
+KW  - Copy-move forgery
+KW  - Forgery detection methods
+KW  - Image splicing
+KW  - Image retouching
+KW  - Image tampering detection
+KW  - Image quality
+AB  - With the advent of powerful image editing tools, manipulating images and changing their content is becoming a trivial task. Now, you can add, change or delete significant information from an image, without leaving any visible signs of such tampering. With more than several millions pictures uploaded daily to the net, the move towards paperless workplaces, and the introduction of e-Government services everywhere, it is becoming important to develop robust detection methods to identify image tampering operations and validate the credibility of digital images. This led to major research efforts in image forensics for security applications with focus on image forgery detection and authentication. The study of such detection techniques is the main focus of this paper. In particular, we provide a comprehensive survey of different forgery detection techniques, complementing the limitations of existing reviews in the literature. The survey covers image copy-move forgery, splicing, forgery due to resampling, and the newly introduced class of algorithms, namely image retouching. We particularly discuss in detail the class of pixel-based techniques which are the most commonly used approaches, as these do not require any a priori information about the type of tampering. The paper can be seen as a major attempt to provide an up-to-date overview of the research work carried in this all-important field of multimedia.
+ER  - 
+
+TY  - JOUR
+T1  - Vulnerability detection techniques for smart contracts: A systematic literature review
+AU  - Vidal, Fernando Richter
+AU  - Ivaki, Naghmeh
+AU  - Laranjeiro, Nuno
+JO  - Journal of Systems and Software
+VL  - 217
+SP  - 112160
+PY  - 2024
+DA  - 2024/11/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2024.112160
+UR  - https://www.sciencedirect.com/science/article/pii/S016412122400205X
+KW  - Blockchain
+KW  - Smart contract
+KW  - Smart contract security
+KW  - Vulnerability detection
+KW  - Verification tools
+AB  - The number of applications supported by blockchain smart contracts has been greatly increasing in recent years, with smart contracts now being used across several domains, such as the music industry, finance, and retail, to name a few. Despite being used in business-critical contexts, the number of security vulnerabilities in smart contracts has also been increasing, with many of them being exploited and resulting in huge financial and reputation losses. This is despite the enormous effort that is being placed into the research and development of vulnerability detection tools and techniques, which have also greatly increased in number and type in the last few years. Motivated by the recent increase in both vulnerabilities and vulnerability detection techniques, this paper reviews the latest research in smart contract vulnerability detection, emphasizing the techniques being used, the vulnerabilities targeted, and the characteristics of the dataset used for evaluating the technique. We mapped the vulnerabilities against two common vulnerability classification schemes (DASP and SWC) and performed a consolidated analysis. We identified the current research trends and gaps in each technique and highlighted future research opportunities in the field.
+ER  - 
+
+TY  - JOUR
+T1  - Trace reconstruction in system logs for processing with process mining
+AU  - Jürgensen, Jasper Paul
+JO  - Procedia Computer Science
+VL  - 180
+SP  - 352
+EP  - 357
+PY  - 2021
+DA  - 2021/01/01/
+T2  - Proceedings of the 2nd International Conference on Industry 4.0 and Smart Manufacturing (ISM 2020)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2021.01.173
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050921002131
+KW  - process mining
+KW  - trace reconstruction
+KW  - anomaly detection
+AB  - System logs contain information about the behavior of the system. To perform anomaly detection based on this log data, the normal behavior of the system must be learned. With process discovery a process model can be learned from log data. However, system logs do not fulfill the requirements that process discovery algorithms place on log data. To solve this problem, trace reconstruction is used to extract traces from the log data, which are then used for process discovery in a further step. This research proposal therefore proposes combining different methods for grouping log messages. A short experiment shows that the reconstruction of traces from simple log data is possible in principle.
+ER  - 
+
+TY  - JOUR
+T1  - S3Feature: A static sensitive subgraph-based feature for android malware detection
+AU  - Ou, Fan
+AU  - Xu, Jian
+JO  - Computers & Security
+VL  - 112
+SP  - 102513
+PY  - 2022
+DA  - 2022/01/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2021.102513
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404821003370
+KW  - Malware detection
+KW  - Semantic information
+KW  - Sensitive subgraph
+KW  - Machine learning
+KW  - Feature engineering
+AB  - As the most popular mobile platform, Android has become the major attack target of malware, and thus there is an urgent need to effectively thwart them. Recently, the machine learning-based technique has been a promising solution for malware detection, which highly depends on distinguishing features to separate the malware from the benign apps. Although hundreds of features are available for machine learning-based malware detectors, adversaries can also utilize feature-related knowledge to develop variants of malware to evade detection. Therefore, a key role of the Android security community is to continuously propose new features that can characterize malicious behaviors. In this paper, we propose a novel static sensitive subgraph-based feature for Android malware detection, named S3Featrue. First, to represent Android applications with high-level characteristics, we develop a sensitive function call graph (SFCG) by extending a function call graph (FCG) through tagging sensitive nodes on it. A malicious score is evaluated to identify sensitive nodes. Second, a large number of sensitive subgraphs (SSGs) and their neighbor subgraphs (NSGs) are mined from a SFCG to characterize suspicious behaviors of applications. Finally, after removing repetitive or isomorphic subgraphs, the remaining SSGs and NSGs are encoded into a feature vector to represent each application. For malware detection, S3Featrue achieves 97.04% F1-score, which performs better than other well-studied features. And a combination of S3Featrue and other features achieves 97.71% F1-score, which shows that S3Feature is a good potential feature in improving the performance of malware detection approaches or tools.
+ER  - 
+
+TY  - JOUR
+T1  - Deep multi query image retrieval
+AU  - Vural, Cabir
+AU  - Akbacak, Enver
+JO  - Signal Processing: Image Communication
+VL  - 88
+SP  - 115970
+PY  - 2020
+DA  - 2020/10/01/
+SN  - 0923-5965
+DO  - https://doi.org/10.1016/j.image.2020.115970
+UR  - https://www.sciencedirect.com/science/article/pii/S0923596520301430
+KW  - Hashing
+KW  - Pareto optimization
+KW  - Multi-query image retrieval
+AB  - There exist few studies investigating the multi-query image retrieval problem. Existing methods are not based on hash codes. As a result, they are not efficient and fast. In this study, we develop an efficient and fast multi-query image retrieval method when the queries are related to more than one semantic. Image hash codes are generated by a deep hashing method. Consequently, the method requires lower storage space, and it is faster compared to the existing methods. The retrieval is based on the Pareto front method. Reranking performed on the retrieved images by using non-binary deep-convolutional features increase retrieval accuracy considerably. Unlike previous studies, the method supports an arbitrary number of queries. It outperforms similar multi-query image retrieval studies in terms of retrieval time and retrieval accuracy.
+ER  - 
+
+TY  - JOUR
+T1  - Code smell detection using feature selection and stacking ensemble: An empirical investigation
+AU  - Alazba, Amal
+AU  - Aljamaan, Hamoud
+JO  - Information and Software Technology
+VL  - 138
+SP  - 106648
+PY  - 2021
+DA  - 2021/10/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2021.106648
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584921001129
+KW  - Code smell detection
+KW  - Classification
+KW  - Ensemble learning
+KW  - Stacking
+KW  - Feature selection
+AB  - Context:
+Code smell detection is the process of identifying code pieces that are poorly designed and implemented. Recently more research has been directed towards machine learning-based approaches for code smells detection. Many classifiers have been explored in the literature, yet, finding an effective model to detect different code smells types has not yet been achieved.
+Objective:
+The main objective of this paper is to empirically investigate the capabilities of stacking heterogeneous ensemble model in code smell detection.
+Methods:
+Gain feature selection technique was applied to select relevant features in code smell detection. Detection performance of 14 individual classifiers was investigated in the context of two class-level and four method-level code smells. Then, three stacking ensembles were built using all individual classifiers as base classifiers, and three different meta-classifiers (LR, SVM and DT).
+Results:
+GP, MLP, DT and SVM(Lin) classifiers were among the best performing classifiers in detecting most of the code smells. On the other hand, SVM(Sig), NB(B), NB(M), and SGD were among the least accurate classifiers for most smell types. The stacking ensemble with LR and SVM meta-classifiers achieved a consistent high detection performance in class-level and method-level code smells compared to all individual models.
+Conclusion:
+This paper concludes that the detection performance of the majority of individual classifiers varied from one code smell type to another. However, the detection performance of the stacking ensemble with LR and SVM meta-classifiers was consistently superior over all individual classifiers in detecting different code smell types.
+ER  - 
+
+TY  - JOUR
+T1  - Deep Weibull hashing with maximum mean discrepancy quantization for image retrieval
+AU  - Feng, Hao
+AU  - Wang, Nian
+AU  - Tang, Jun
+JO  - Neurocomputing
+VL  - 464
+SP  - 95
+EP  - 106
+PY  - 2021
+DA  - 2021/11/13/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2021.08.090
+UR  - https://www.sciencedirect.com/science/article/pii/S092523122101287X
+KW  - Image retrieval
+KW  - Hamming space
+KW  - Hashing
+KW  - Maximum mean discrepancy
+AB  - Hashing has been a promising technology for fast nearest neighbor retrieval in large-scale datasets due to the low storage cost and fast retrieval speed. Most existing deep hashing approaches learn compact hash codes through pair-based deep metric learning such as the triplet loss. However, these methods often consider that the intra-class and inter-class similarity make the same contribution, and consequently it is difficult to assign larger weights for informative samples during the training procedure. Furthermore, only imposing relative distance constraint increases the possibility of being clustered with larger average intra-class distance for similar pairs, which is harmful to learning a high separability Hamming space. To tackle the issues, we put forward deep Weibull hashing with maximum mean discrepancy quantization (DWH), which jointly performs neighborhood structure optimization and error-minimizing quantization to learn high-quality hash codes in a unified framework. Specifically, DWH learns the desired neighborhood structure in conjunction with a flexible pair similarity optimization strategy and a Weibull distribution-based constraint between anchors and their neighbors in Hamming space. More importantly, we design a maximum mean discrepancy quantization objective function to preserve the pairwise similarity when performing binary quantization. Besides, a class-level loss is introduced to mine the semantic structural information of images by using supervision information. The encouraging experimental results on various benchmark datasets demonstrate the efficacy of the proposed DWH.
+ER  - 
+
+TY  - JOUR
+T1  - Digital image forgery detection using passive techniques: A survey
+AU  - Birajdar, Gajanan K.
+AU  - Mankar, Vijay H.
+JO  - Digital Investigation
+VL  - 10
+IS  - 3
+SP  - 226
+EP  - 245
+PY  - 2013
+DA  - 2013/10/01/
+SN  - 1742-2876
+DO  - https://doi.org/10.1016/j.diin.2013.04.007
+UR  - https://www.sciencedirect.com/science/article/pii/S1742287613000364
+KW  - Passive/blind image forgery detection
+KW  - Image forensic
+KW  - Image manipulation detection
+KW  - Image authentication
+KW  - Image tampering detection
+AB  - Today manipulation of digital images has become easy due to powerful computers, advanced photo-editing software packages and high resolution capturing devices. Verifying the integrity of images and detecting traces of tampering without requiring extra prior knowledge of the image content or any embedded watermarks is an important research field. An attempt is made to survey the recent developments in the field of digital image forgery detection and complete bibliography is presented on blind methods for forgery detection. Blind or passive methods do not need any explicit priori information about the image. First, various image forgery detection techniques are classified and then its generalized structure is developed. An overview of passive image authentication is presented and the existing blind forgery detection techniques are reviewed. The present status of image forgery detection technique is discussed along with a recommendation for future research.
+ER  - 
+
+TY  - JOUR
+T1  - Image retrieval using indexed histogram of Void-and-Cluster Block Truncation Coding
+AU  - Guo, Jing-Ming
+AU  - Prasetyo, Heri
+AU  - Lee, Hua
+AU  - Yao, Chen-Chieh
+JO  - Signal Processing
+VL  - 123
+SP  - 143
+EP  - 156
+PY  - 2016
+DA  - 2016/06/01/
+SN  - 0165-1684
+DO  - https://doi.org/10.1016/j.sigpro.2015.11.009
+UR  - https://www.sciencedirect.com/science/article/pii/S0165168415003898
+KW  - Content-based image retrieval
+KW  - Ordered Dither Block Truncation Coding
+KW  - Similarity weight
+KW  - Feature reweighting
+KW  - Relevance feedback
+AB  - This paper presents a simple approach to improve the image retrieval accuracy in the Void-and-Cluster Block Truncation Coding compressed domain. The proposed approach directly derives an image descriptor from the Ordered Dither Block Truncation Coding (ODBTC) data stream without performing the decoding process. The Color Histogram Feature (CHF) is generated from the two ODBTC color quantizer, while the Halftoning Local Derivative Pattern (HLDP) is constructed from the ODBTC bitmap image. The similarity between two images are measured from their CHF and HLDP features. Three schemes are involved to improve the image retrieval accuracy, including the similarity weight optimization, feature reweighting, and user relevance feedback optimization. An evolutionary stochastic algorithm is exploited to optimize the similarity weight and feature weight in the nearest neighbor distance computation, as well as in the query update of relevance feedback optimization. Section 5 shows that the proposed scheme yields a promising result, and thus it can be a very effective candidate in addressing the content-based image retrieval and image classification task.
+ER  - 
+
+TY  - JOUR
+T1  - A benchmark generator framework for evolving variant-rich software
+AU  - Derks, Christoph
+AU  - Strüber, Daniel
+AU  - Berger, Thorsten
+JO  - Journal of Systems and Software
+VL  - 203
+SP  - 111736
+PY  - 2023
+DA  - 2023/09/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2023.111736
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121223001310
+KW  - Generator
+KW  - Variants
+KW  - Product lines
+KW  - Evaluation
+AB  - Software often needs to exist in different variants, which account for varying customer requirements, environments, or non-functional aspects, such as energy consumption. Unfortunately, the number of variants can grow exponentially with the number of features. As such, developing and evolving variant-rich systems is challenging, since they do not only evolve “in time” as single systems, but also “in space” with new variants. Fortunately, many different methods and tools for variant-rich systems have been proposed over the last decades, especially in the field of software product line engineering. However, their level of evaluation varies significantly, threatening their relevance for practitioners and that of future research. Many tools have only been evaluated on ad hoc datasets, minimal examples, or unrealistic and limited evolution scenarios, missing large parts of the actual evolution lifecycle of variant-rich systems. Our long-term goal is to provide benchmarks to increase the maturity of evaluation of methods and tools for evolving variant-rich systems. However, providing manually curated and sufficiently detailed benchmarks that cover the whole evolution lifecycle of variant-rich systems is challenging. We present the framework vpbench, which simulates the evolution of a variant-rich system and thereby generates an evolution enriched with metadata explaining the evolution. The generated benchmarks, i.e., the evolution histories and metadata, can serve as ground truth to check the results of tools applied on it. We formalize the claims we make about the generator and the generated benchmarks as requirements. The design of vpbench comprises modular generators and evolution operators that automatically evolve real codebases. We implement simple and advanced evolution operators—e.g., relying on code transplantation to incorporate features from real projects. We demonstrate how vpbench addresses its claimed requirements, also considering multiple degrees of realism, extensibility and language-independence of the generated benchmarks.
+ER  - 
+
+TY  - JOUR
+T1  - Execution anomaly detection in large-scale systems through console log analysis
+AU  - Bao, Liang
+AU  - Li, Qian
+AU  - Lu, Peiyao
+AU  - Lu, Jie
+AU  - Ruan, Tongxiao
+AU  - Zhang, Ke
+JO  - Journal of Systems and Software
+VL  - 143
+SP  - 172
+EP  - 186
+PY  - 2018
+DA  - 2018/09/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2018.05.016
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121218301031
+KW  - Log analysis
+KW  - Execution anomaly detection
+KW  - Control flow analysis
+KW  - Trace anomaly index
+AB  - Execution anomaly detection is important for development, maintenance and performance tuning in large-scale systems. System console logs are the significant source of troubleshooting and problem diagnosis. However, manually inspecting logs to detect anomalies is unfeasible due to the increasing volume and complexity of log files. Therefore, this is a substantial demand for automatic anomaly detection based on log analysis. In this paper, we propose a general method to mine console logs to detect system problems. We first give some formal definitions of the problem, and then extract the set of log statements in the source code and generate the reachability graph to reveal the reachable relations of log statements. After that, we parse the log files to create log messages by combining information about log statements with information retrieval techniques. These messages are grouped into execution traces according to their execution units. We propose a novel anomaly detection algorithm that considers traces as sequence data and uses a probabilistic suffix tree based method to organize and differentiate significant statistical properties possessed by the sequences. Experiments on a CloudStack testbed and a Hadoop production system show that our method can effectively detect running anomalies in comparison with existing four detection algorithms.
+ER  - 
+
+TY  - JOUR
+T1  - PDATC-NCPMKL: Predicting drug's Anatomical Therapeutic Chemical (ATC) codes based on network consistency projection and multiple kernel learning
+AU  - Chen, Lei
+AU  - Xu, Jing
+AU  - Zhou, Yubin
+JO  - Computers in Biology and Medicine
+VL  - 169
+SP  - 107862
+PY  - 2024
+DA  - 2024/02/01/
+SN  - 0010-4825
+DO  - https://doi.org/10.1016/j.compbiomed.2023.107862
+UR  - https://www.sciencedirect.com/science/article/pii/S0010482523013276
+KW  - Anatomical therapeutic chemical
+KW  - Drug repositioning
+KW  - Network consistency projection
+KW  - Multiple kernel learning
+AB  - The development and discovery of new drugs is time-consuming and needs lots of human and material resources. Therefore, discovery of novel effects of existing drugs is an important alternative way, which can accelerate the process of designing “new” drugs. The anatomical Therapeutic Chemical (ATC) classification system recommended by World Health Organization (WHO) is a basic research area in this regard. A novel ATC code of an existing drug suggests its novel effects. Some computational models have been proposed, which can predict the drug-ATC code associations. However, their performance is not very high. There still exist spaces for improvement. In this study, a new recommendation system (named PDATC-NCPMKL), which incorporated network consistency projection and multi-kernel learning, was designed to identify drug-ATC code associations. For drugs or ATC codes, several kernels were constructed, which were fused by a multiple kernel learning method and an additional kernel integration scheme. To enhance the performance, the drug-ATC code association adjacency matrix was reformulated by a variant of weighted K nearest known neighbors (WKNKN). The reformulated adjacency matrix, drug and ATC code kernels were fed into network consistency projection to generate the association score matrix. The proposed recommendation system was tested on the ATC codes at the second, third and fourth levels in drug ATC classification system using ten-fold cross-validation. The results indicated that all AUROC and AUPR values were close to or exceeded 0.96. Such performance was higher than some existing computational models. Some additional tests were conducted to prove the utility of adjacency matrix reformulation and to analyze the importance of drug and ATC code kernels.
+ER  - 
+
+TY  - JOUR
+T1  - API usage templates via structural generalization
+AU  - Mahmoud, May
+AU  - Walker, Robert J.
+AU  - Denzinger, Jörg
+JO  - Journal of Systems and Software
+VL  - 210
+SP  - 111974
+PY  - 2024
+DA  - 2024/04/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2024.111974
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121224000177
+KW  - API usage
+KW  - Coding templates
+KW  - E-generalization
+AB  - APIs matter in software development, but determining how to use them can be challenging. Developers often refer to a small set of API usage examples, analysing the information there to understand and adapt them to their own context. Generalization over many examples may aid in understanding commonalities and differences, reducing information overload while including greater variety. We propose ASGard, a novel approach that generates API usage templates from examples. Approximating the formal problem of E-generalization, ASGard generalizes all syntactic and some semantic information within the examples to arrive at pseudocode representations that retain the commonality of the usage examples but abstract the varying aspects. We evaluate the templates from our approach and the patterns generated from PAM and MUDetect (two existing tools for API data mining), using a total of 1954 API usage examples across 59 different APIs. We measure the quality of the resulting templates: ASGard’s templates have superior completeness and compression. We perform a user study on ASGard with 12 participants to compare the use of these templates in solving programming tasks, compared to MUDetect. We find that participants solved the programming tasks in significantly less time with ASGard. Participants expressed a general preference for using ASGard templates.
+ER  - 
+
+TY  - JOUR
+T1  - Cognitive complexity as a quantifier of version to version Java-based source code change: An empirical probe
+AU  - Kaur, Loveleen
+AU  - Mishra, Ashutosh
+JO  - Information and Software Technology
+VL  - 106
+SP  - 31
+EP  - 48
+PY  - 2019
+DA  - 2019/02/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2018.09.002
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584918301903
+KW  - Cognitive complexity
+KW  - Software change
+KW  - Software metrics
+KW  - Logistic regression analysis
+KW  - Machine learning
+AB  - Context
+It has been often argued that it is challenging to modify code fragments from existing software that contains files that are difficult to comprehend. Since systematic software maintenance includes an extensive human activity, cognitive complexity is one of the intrinsic factors that could potentially contribute to or impede an efficient software maintenance practice, the empirical validation of which remains vastly unaddressed.
+Objective
+This study conducts an experimental analysis in which the software developer's level of difficulty in comprehending the software: the cognitive complexity, is theoretically computed and empirically evaluated for estimating its relevance to actual software change.
+Method
+For multiple successive releases of two Java-based software projects, where the source code of a previous release has been substantively used in a novel release, we calculate the change results and the values of the cognitive complexity for each of the version's source code Java files. We construct eight datasets and build predictive models using statistical analysis and machine learning techniques.
+Results
+The pragmatic comparative examination of the estimated cognitive complexity against prevailing metrics of software change and software complexity clearly validates the cognitive complexity metric as a noteworthy measure of version to version source code change.
+ER  - 
+
+TY  - JOUR
+T1  - Finding associations between natural and computer languages: A case-study of bilingual LDA applied to the bleeping computer forum posts
+AU  - Yao, Kundi
+AU  - Oliva, Gustavo A.
+AU  - Hassan, Ahmed E.
+AU  - Asaduzzaman, Muhammad
+AU  - Malton, Andrew J.
+AU  - Walenstein, Andrew
+JO  - Journal of Systems and Software
+VL  - 201
+SP  - 111651
+PY  - 2023
+DA  - 2023/07/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2023.111651
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121223000468
+KW  - Technical support
+KW  - Logs
+KW  - LDA
+KW  - Multilingual LDA
+KW  - Topic models
+AB  - In the context of technical support, trails of technical discussions often contain a mixture of natural language (e.g., English) and software log excerpts. Uncovering latent links between certain problems and log excerpts that are often requested during the discussions of those problems enables the construction of a valuable knowledge base. Nevertheless, uncovering such latent links is challenging because English and software logs are two fundamentally different languages. In this paper, we investigate the suitability of multilingual LDA models to address the problem at hand. We study three models, namely: enriched LDA (M+), two-layer LDA (M2L), and off-the-shelf bilingual LDA (Mbi). We use approximately 8K discussion threads from a Bleeping Computer forum as our dataset. We observe that M2L performs the best overall, although it yields a substantially coarser-grained view of the discussed themes in the threads (20 topics, 0.3% of the documents). We also note that M+ outperforms Mbi achieving higher coherence, lower perplexity, and higher cross-lingual coverage ratio. We invite future studies to qualitatively assess the quality of the topics produced by the LDA models, such that the feasibility of employing such models in practice can be better determined.
+ER  - 
+
+TY  - JOUR
+T1  - Decentralized governance in action: A governance framework of digital responsibility in startups
+AU  - Zhao, Yangyang
+AU  - Qiu, Jiajun
+JO  - Journal of Responsible Technology
+VL  - 21
+SP  - 100107
+PY  - 2025
+DA  - 2025/03/01/
+SN  - 2666-6596
+DO  - https://doi.org/10.1016/j.jrt.2025.100107
+UR  - https://www.sciencedirect.com/science/article/pii/S2666659625000034
+KW  - Digital responsibility
+KW  - Decentralized governance
+KW  - DAO
+KW  - Digital technology
+KW  - Startups
+AB  - The rise of digital technologies has fueled the emergence of decentralized governance among startups. However, this trend imposes new challenges in digitally responsible governance, such as technology usage, business accountability, and many other issues, particularly in the absence of clear guidelines. This paper explores two types of digital startups with decentralized governance: digitally transformed (e.g., DAO) and IT-enabled decentralized startups. We adapt the previously described Corporate Digital Responsibility model into a streamlined seven-cluster governance framework that is more directly applicable to these novel organizations. Through a case study, we illustrate the practical value of the conceptual framework and find key points vital for digitally responsible governance by decentralized startups. Our findings lay a conceptual and empirical groundwork for in-depth and cross-disciplinary future inquiries into digital responsibility issues in decentralized settings.
+ER  - 

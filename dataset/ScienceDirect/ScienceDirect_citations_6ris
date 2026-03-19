@@ -1,0 +1,2232 @@
+TY  - JOUR
+T1  - Tutorial and critical analysis of phishing websites methods
+AU  - Mohammad, Rami M.
+AU  - Thabtah, Fadi
+AU  - McCluskey, Lee
+JO  - Computer Science Review
+VL  - 17
+SP  - 1
+EP  - 24
+PY  - 2015
+DA  - 2015/08/01/
+SN  - 1574-0137
+DO  - https://doi.org/10.1016/j.cosrev.2015.04.001
+UR  - https://www.sciencedirect.com/science/article/pii/S1574013715000039
+KW  - Phishing
+KW  - Anti-phishing
+KW  - Data mining
+KW  - Blacklist
+KW  - Whitelist
+AB  - The Internet has become an essential component of our everyday social and financial activities. Internet is not important for individual users only but also for organizations, because organizations that offer online trading can achieve a competitive edge by serving worldwide clients. Internet facilitates reaching customers all over the globe without any market place restrictions and with effective use of e-commerce. As a result, the number of customers who rely on the Internet to perform procurements is increasing dramatically. Hundreds of millions of dollars are transferred through the Internet every day. This amount of money was tempting the fraudsters to carry out their fraudulent operations. Hence, Internet users may be vulnerable to different types of web threats, which may cause financial damages, identity theft, loss of private information, brand reputation damage and loss of customers’ confidence in e-commerce and online banking. Therefore, suitability of the Internet for commercial transactions becomes doubtful. Phishing is considered a form of web threats that is defined as the art of impersonating a website of an honest enterprise aiming to obtain user’s confidential credentials such as usernames, passwords and social security numbers. In this article, the phishing phenomena will be discussed in detail. In addition, we present a survey of the state of the art research on such attack. Moreover, we aim to recognize the up-to-date developments in phishing and its precautionary measures and provide a comprehensive study and evaluation of these researches to realize the gap that is still predominating in this area. This research will mostly focus on the web based phishing detection methods rather than email based detection methods.
+ER  - 
+
+TY  - JOUR
+T1  - Unranked second-order anti-unification
+AU  - Baumgartner, Alexander
+AU  - Kutsia, Temur
+JO  - Information and Computation
+VL  - 255
+SP  - 262
+EP  - 286
+PY  - 2017
+DA  - 2017/08/01/
+T2  - WoLLIC 2014
+SN  - 0890-5401
+DO  - https://doi.org/10.1016/j.ic.2017.01.005
+UR  - https://www.sciencedirect.com/science/article/pii/S0890540117300081
+KW  - Higher-order anti-unification for unranked terms and hedges
+KW  - Anti-unification using context and hedge variables
+KW  - Generalization of forests
+AB  - In this work we study anti-unification for unranked terms and hedges, permitting context and hedge variables. Hedges are sequences of unranked terms. The anti-unification problem of two hedges s˜ and q˜ is concerned with finding their generalization, a hedge g˜ such that both s˜ and q˜ are substitution instances of g˜. Second-order power is gained by using context variables to generalize vertical differences at the input hedges. Hedge variables are used to generalize horizontal differences. An anti-unification algorithm is presented, which computes a generalization of input hedges and records all the differences. The algorithm is parametric by a skeleton computation function. For instance, we can compute a generalization of a skeleton which represents a constrained longest common subforest, or an agreement subhedge/subtree of the input hedges. The computation of the generalization is done in quadratic time.
+ER  - 
+
+TY  - JOUR
+T1  - A flow-based approach for Trickbot banking trojan detection
+AU  - Gezer, Ali
+AU  - Warner, Gary
+AU  - Wilson, Clifford
+AU  - Shrestha, Prakash
+JO  - Computers & Security
+VL  - 84
+SP  - 179
+EP  - 192
+PY  - 2019
+DA  - 2019/07/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2019.03.013
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404818309568
+KW  - Trickbot
+KW  - Banking trojan
+KW  - Machine learning
+KW  - Anomaly traffic detection
+KW  - Dynamic analysis
+KW  - Random Forest
+AB  - Nowadays, online banking is an attractive way of carrying out financial operations such as ecommerce, e-banking, and e-payments without much effort or the need of any physical presence. This increasing popularity in online banking services and payment systems has created motivation for financial attackers to steal customer`s credentials and money. Banking trojans have been a way of committing attacks on these financial institutions for more than a decade, and they have become one of the primary drivers of botnet traffic. However, the stealthy nature of financial botnets requires new techniques and novel systems for detection and analysis in order to prevent losses and to ultimately take the botnets down. TrickBot, which specifically threatens businesses in the financial sector and their customers, has been behind man-in-the-browser attacks since 2016. Its main goal is to steal online banking information from victims when they visit their banking websites. In this study, we utilize machine learning techniques to detect TrickBot malware infections and to identify TrickBot related traffic flows without having to analyze network packet payloads, the IP addresses, port numbers and protocol information. Since command and control server IPs are updated almost daily, identification of TrickBot related traffic flows without looking at specific IP addresses is significant. We adopt behavior-based classification that uses artifacts created by the malware during the dynamic analysis of TrickBot malware samples. We compare the performance results of four different state-of-the-art machine learning algorithms, Random Forest, Sequential Minimal Optimization, Multilayer Perceptron, and Logistic Model to identify TrickBot related flows and detect a TrickBot infection. Then, we optimize the proposed classifier via exploring the best hyperparameter and feature set selection. Looking at network packet identifiers such as packet length, packet and flag counts, and inter-arrival times, the Random Forest classifier identifies TrickBot related flows with 99.9534% accuracy, 91.7% true positive rate.
+ER  - 
+
+TY  - JOUR
+T1  - ReSIde: Reusable service identification from software families
+AU  - Shatnawi, Anas
+AU  - Seriai, Abdelhak
+AU  - Sahraoui, Houari
+AU  - Ziadi, Tewfik
+AU  - Seriai, Abderrahmene
+JO  - Journal of Systems and Software
+VL  - 170
+SP  - 110748
+PY  - 2020
+DA  - 2020/12/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2020.110748
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121220301722
+KW  - Software reuse
+KW  - Service-oriented reengineering
+KW  - Reverse engineering
+KW  - Variability
+KW  - Software families
+KW  - Object-oriented source code
+AB  - The clone-and-own approach becomes a common practice to quickly develop Software Product Variants (SPVs) that meet variability in user requirements. However, managing the reuse and maintenance of the cloned codes is a very hard task. Therefore, we aim to analyze SPVs to identify cloned codes and package them using a modern systematic reuse approach like Service-Oriented Architecture (SOA). The objective is to benefit from all the advantages of SOA when creating new SPVs. The development based on services in SOA supports the software reuse and maintenance better than the development based on individual classes in monolithic object-oriented software. Existing service identification approaches identify services based on the analysis of a single software product. These approaches are not able to analyze multiple SPVs to identify reusable services of cloned codes. Identifying services by analyzing several SPVs allows to increase the reusability of identified services. In this paper, we propose ReSIde (Reusable Service Identification): an automated approach that identifies reusable services from a set of object-oriented SPVs. This is based on analyzing the commonality and the variability between SPVs to identify the implementation of reusable functionalities corresponding to cloned codes that can be packaged as reusable services. To validate ReSIde, we have applied it on three product families of different sizes. The results show that the services identified based on the analysis of multiple product variants using ReSIde are more reusable than services identified based on the analysis of singular ones.
+ER  - 
+
+TY  - JOUR
+T1  - A fuzzy ontology framework in information retrieval using semantic query expansion
+AU  - Jain, Shivani
+AU  - Seeja, K.R.
+AU  - Jindal, Rajni
+JO  - International Journal of Information Management Data Insights
+VL  - 1
+IS  - 1
+SP  - 100009
+PY  - 2021
+DA  - 2021/04/01/
+SN  - 2667-0968
+DO  - https://doi.org/10.1016/j.jjimei.2021.100009
+UR  - https://www.sciencedirect.com/science/article/pii/S2667096821000021
+KW  - Semantic Web
+KW  - Information retrieval
+KW  - Fuzzy-ontology
+KW  - Query-expansion
+KW  - Search engines
+KW  - Information systems development
+AB  - World Wide Web (WWW) constitutes fuzzy information and requires soft computing techniques to deal context of the query. It works on the principle of keyword matching yielding low precision and recall. Semantic web, an extension WWW improves the information retrieval process. Query expansion is utmost importance in information retrieval to retrieve relevant results. To overcome the weaknesses of current web system and to utilize the strengths query expansion a novel framework based on fuzzy ontology is proposed for information retrieval. In the proposed framework, domain specific knowledge is utilized for ontology construction. In framework pre-defined domain ontologies and Global ontology, ConceptNet is used to construct a fuzzy ontology. Based on constructed fuzzy ontology most semantically related words for a query are identified and query is expanded. A fuzzy membership function is defined for different semantic relationships present among the Global ontology ConceptNet. Based on the proposed framework queries are expanded (Semantic query expansion) and evaluated on four popular search engines namely Google, Yahoo, Bing and Exalead. The performance metrics used are Precision, Mean Average Precision (MAP), Mean Reciprocal Rank (MRR), R-precision and Number of documents retrieved. The Web search engines are precision oriented. Based on the proposed framework all the metrics are improved approx. by 10%. Precision before the query expansion lies between 0.75-0.81 whereas after the query expansion lies between 0.85-0.89 on various search engines. The number of documents retrieved is almost improved 1/1000 after the query expansion.
+ER  - 
+
+TY  - JOUR
+T1  - Finding parallel functional pearls: Automatic parallel recursion scheme detection in Haskell functions via anti-unification
+AU  - Barwell, Adam D.
+AU  - Brown, Christopher
+AU  - Hammond, Kevin
+JO  - Future Generation Computer Systems
+VL  - 79
+SP  - 669
+EP  - 686
+PY  - 2018
+DA  - 2018/02/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2017.07.024
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X17315200
+AB  - This paper describes a new technique for identifying potentially parallelisable code structures in functional programs. Higher-order functions enable simple and easily understood abstractions that can be used to implement a variety of common recursion schemes, such as maps and folds over traversable data structures. Many of these recursion schemes have natural parallel implementations in the form of algorithmic skeletons. This paper presents a technique that detects instances of potentially parallelisable recursion schemes in Haskell 98 functions. Unusually, we exploit anti-unification to expose these recursion schemes from source-level definitions whose structures match a recursion scheme, but which are not necessarily written directly in terms of maps, folds, etc. This allows us to automatically introduce parallelism, without requiring the programmer to structure their code a priori in terms of specific higher-order functions. We have implemented our approach in the Haskell refactoring tool, HaRe, and demonstrated its use on a range of common benchmarking examples. Using our technique, we show that recursion schemes can be easily detected, that parallel implementations can be easily introduced, and that we can achieve real parallel speedups (up to 23.79× the sequential performance on 28 physical cores, or 32.93× the sequential performance with hyper-threading enabled).
+ER  - 
+
+TY  - JOUR
+T1  - Open source software ecosystems: A Systematic mapping
+AU  - Franco-Bedoya, Oscar
+AU  - Ameller, David
+AU  - Costal, Dolors
+AU  - Franch, Xavier
+JO  - Information and Software Technology
+VL  - 91
+SP  - 160
+EP  - 185
+PY  - 2017
+DA  - 2017/11/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2017.07.007
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584917304512
+KW  - Software ecosystem
+KW  - Open source software
+KW  - Systematic mapping
+KW  - Literature review
+KW  - OSS
+KW  - SECO
+KW  - OSSECO
+AB  - Context: Open source software (OSS) and software ecosystems (SECOs) are two consolidated research areas in software engineering. OSS influences the way organizations develop, acquire, use and commercialize software. SECOs have emerged as a paradigm to understand dynamics and heterogeneity in collaborative software development. For this reason, SECOs appear as a valid instrument to analyze OSS systems. However, there are few studies that blend both topics together. Objective: The purpose of this study is to evaluate the current state of the art in OSS ecosystems (OSSECOs) research, specifically: (a) what the most relevant definitions related to OSSECOs are; (b) what the particularities of this type of SECO are; and (c) how the knowledge about OSSECO is represented. Method: We conducted a systematic mapping following recommended practices. We applied automatic and manual searches on different sources and used a rigorous method to elicit the keywords from the research questions and selection criteria to retrieve the final papers. As a result, 82 papers were selected and evaluated. Threats to validity were identified and mitigated whenever possible. Results: The analysis allowed us to answer the research questions. Most notably, we did the following: (a) identified 64 terms related to the OSSECO and arranged them into a taxonomy; (b) built a genealogical tree to understand the genesis of the OSSECO term from related definitions; (c) analyzed the available definitions of SECO in the context of OSS; and (d) classified the existing modelling and analysis techniques of OSSECOs. Conclusion: As a summary of the systematic mapping, we conclude that existing research on several topics related to OSSECOs is still scarce (e.g., modelling and analysis techniques, quality models, standard definitions, etc.). This situation calls for further investigation efforts on how organizations and OSS communities actually understand OSSECOs.
+ER  - 
+
+TY  - JOUR
+T1  - Towards semantic comparison of multi-granularity process traces
+AU  - Liu, Qing
+AU  - Zhao, Xiang
+AU  - Taylor, Kerry
+AU  - Lin, Xuemin
+AU  - Squire, Geoffrey
+AU  - Kloppers, Corne
+AU  - Miller, Richard
+JO  - Knowledge-Based Systems
+VL  - 52
+SP  - 91
+EP  - 106
+PY  - 2013
+DA  - 2013/11/01/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2013.07.009
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705113002116
+KW  - Semantics
+KW  - Process trace
+KW  - Multi-granularity
+KW  - Graph similarity
+KW  - Provenance
+AB  - A process trace describes the steps taken in a workflow to generate a particular result. Understanding a process trace is critical to be able to verify data, enable its re-use and to make appropriate decisions. Given many process traces, each with a large amount of very low level information, it is a challenge to make process traces meaningful to different users. It is more challenging to compare two complex process traces generated by heterogeneous systems and having different levels of granularity. In this paper, we present a novel notion of multi-granularity process trace that attempts to capture the conceptual abstraction of large process traces at different levels of granularity by leveraging ontology information. Based on this notion, graph matching based algorithms with semantic filtering are developed to efficiently and effectively compute the similarity between two process traces by considering both structural similarity and semantic similarity. Our experiment using both real world and synthetic datasets demonstrates that our techniques provide a practical approach for process trace similarity measurement.
+ER  - 
+
+TY  - JOUR
+T1  - Designing light stimulation for a pupillary–computer interface using binary code
+AU  - Nakatani, Shintaro
+AU  - Fujioka, Naoyoshi
+AU  - Sato, Ariki
+JO  - IFAC Journal of Systems and Control
+VL  - 27
+SP  - 100246
+PY  - 2024
+DA  - 2024/03/01/
+SN  - 2468-6018
+DO  - https://doi.org/10.1016/j.ifacsc.2024.100246
+UR  - https://www.sciencedirect.com/science/article/pii/S2468601824000075
+KW  - Pupillary light reflex
+KW  - Cyclic code
+KW  - Brain–machine interface
+AB  - As the light reflex of the pupil relies on covert attention, it has been suggested for use as a non-contact, calibration-free human–computer interface. A vital aspect of the widespread adoption of this interface is the elevated information transfer rate. This study involved the design and assessment of binary light stimulation under conditions where the stimulation and discrimination systems operate asynchronously. Binary light stimulation, characterized by uniquely timed light flickering, enables the discrimination system to identify the gazed target through variations in pupil diameter. To enhance the temporal efficiency, a cyclic code was selected for binary coding. Algorithms for selecting optimal codes, determining phase-shift relationships, and designing binary codes with strategic location arrangements were developed. An experimental application of a template-matching-based classification algorithm yielded over 83% accuracy in identifying a gazed target among nine possibilities. The average information transfer rate was 30 bits/min under stable conditions. Additionally, by analyzing the values of the proposed evaluation functions, we can predict combinations prone to misclassification in the target classification. Practically, this research offers a robust method for brain–computer interfaces, potentially benefiting users with severe motor restrictions or in contexts requiring hands-free operation.
+ER  - 
+
+TY  - JOUR
+T1  - Requirement-driven evolution in software product lines: A systematic mapping study
+AU  - Montalvillo, Leticia
+AU  - Díaz, Oscar
+JO  - Journal of Systems and Software
+VL  - 122
+SP  - 110
+EP  - 143
+PY  - 2016
+DA  - 2016/12/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2016.08.053
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121216301510
+KW  - Systematic mapping study
+KW  - Software product lines
+KW  - Evolution
+AB  - CONTEXT. Software Product Lines (SPLs) aim to support the development of a whole family of software products through systematic reuse of shared assets. As SPLs exhibit a long life-span, evolution is an even greater concern than for single-systems. For the purpose of this work, evolution refers to the adaptation of the SPL as a result of changing requirements. Hence, evolution is triggered by requirement changes, and not by bug fixing or refactoring. OBJECTIVE. Research on SPL evolution has not been previously mapped. This work provides a mapping study along Petersen’s and Kichenham’s guidelines, to identify strong areas of knowledge, trends and gaps. RESULTS. We identified 107 relevant contributions. They were classified according to four facets: evolution activity (e.g., identify, analyze and plan, implement), product-derivation approach (e.g., annotation-based, composition-based), research type (e.g., solution, experience, evaluation), and asset type (i.e., variability model, SPL architecture, code assets and products). CONCLUSION. Analyses of the results indicate that “Solution proposals” are the most common type of contribution (31%). Regarding the evolution activity, “Implement change” (43%) and “Analyze and plan change” (37%) are the most covered ones. A finer-grained analysis uncovered some tasks as being underexposed. A detailed description of the 107 papers is also included.
+ER  - 
+
+TY  - JOUR
+T1  - Software design analysis and technical debt management based on design rule theory
+AU  - Cai, Yuanfang
+AU  - Kazman, Rick
+JO  - Information and Software Technology
+VL  - 164
+SP  - 107322
+PY  - 2023
+DA  - 2023/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2023.107322
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584923001775
+KW  - Software architecture
+KW  - Software design
+KW  - Design debt
+KW  - Automated analysis
+KW  - Industrial case studies
+AB  - In this paper we reflect on our decade-long journey of creating, evolving, and evaluating a number of software design concepts and technical debt management technologies. These include: a novel maintainability metric, a new model for representing design information, a suite of design anti-patterns, and a formalized model of design debt. All of these concepts are rooted in options theory, and they all share the objective of helping a software project team quantify and visualize major design principles, and address the very real maintainability challenges faced by their organizations in practice. The evolution of our research has been propelled by our continuous interactions with industrial collaborators. For each concept, technology, and supporting tool, we embarked on an ambitious program of empirical validation—in “the lab”, with industry partners, and with open source projects. We reflect on the successes of this research and on areas where significant challenges remain. In particular, we observe that improved software design education, both for students and professional developers, is the prerequisite for our research and technology to be widely adopted. During this journey, we also observed a number of gaps: between what we offer in research and what practitioners need, between management and development, and between debt detection and debt reduction. Addressing these challenges motivates our research moving forward.
+ER  - 
+
+TY  - JOUR
+T1  - Visual augmentation of source code editors: A systematic mapping study
+AU  - Sulír, Matúš
+AU  - Bačíková, Michaela
+AU  - Chodarev, Sergej
+AU  - Porubän, Jaroslav
+JO  - Journal of Visual Languages & Computing
+VL  - 49
+SP  - 46
+EP  - 59
+PY  - 2018
+DA  - 2018/12/01/
+SN  - 1045-926X
+DO  - https://doi.org/10.1016/j.jvlc.2018.10.001
+UR  - https://www.sciencedirect.com/science/article/pii/S1045926X18301861
+KW  - Source code editor augmentation
+KW  - Integrated development environment (IDE)
+KW  - In situ visualization
+KW  - Systematic review
+KW  - Survey
+AB  - Source code written in textual programming languages is typically edited in integrated development environments (IDEs) or specialized code editors. These tools often display various visual items, such as icons, color highlights or more advanced graphical overlays directly in the main editable source code view. We call such visualizations source code editor augmentation. In this paper, we present a first systematic mapping study of source code editor augmentation tools and approaches. We manually reviewed the metadata of 5553 articles published during the last twenty years in two phases – keyword search and references search. The result is a list of 103 relevant articles and a taxonomy of source code editor augmentation tools with seven dimensions, which we used to categorize the resulting list of the surveyed articles. We also provide the definition of the term source code editor augmentation, along with a brief overview of historical development and augmentations available in current industrial IDEs.
+ER  - 
+
+TY  - JOUR
+T1  - The Robot Operating System: Package reuse and community dynamics
+AU  - Estefo, Pablo
+AU  - Simmonds, Jocelyn
+AU  - Robbes, Romain
+AU  - Fabry, Johan
+JO  - Journal of Systems and Software
+VL  - 151
+SP  - 226
+EP  - 242
+PY  - 2019
+DA  - 2019/05/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2019.02.024
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121219300342
+KW  - Robot Operating System
+KW  - Package management
+KW  - Software ecosystems
+AB  - ROS, the Robot Operating System, offers a core set of software for operating robots that can be extended by creating or using existing packages, making it possible to write robotic software that can be reused on different hardware platforms. With thousands of packages available per stable distribution, encapsulating algorithms, sensor drivers, etc., it is the de facto middleware for robotics. Like any software ecosystem, ROS must evolve in order to keep meeting the requirements of its users. In practice, packages may end up being abandoned between releases: no one may be available to update a package, or newer packages offer similar functionality. As such, we wanted to identify and understand the evolution challenges faced by the ROS ecosystem. In this article, we report our findings after interviewing 19 ROS developers in depth, followed by a focus group (4 participants) and an online survey of 119 ROS community members. We specifically focused on the issues surrounding package reuse and how to contribute to existing packages. To conclude, we discuss the implications of our findings, and propose five recommendations for overcoming the identified issues, with the goal of improving the health of the ROS ecosystem.
+ER  - 
+
+TY  - JOUR
+T1  - Smells in software test code: A survey of knowledge in industry and academia
+AU  - Garousi, Vahid
+AU  - Küçük, Barış
+JO  - Journal of Systems and Software
+VL  - 138
+SP  - 52
+EP  - 81
+PY  - 2018
+DA  - 2018/04/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2017.12.013
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121217303060
+KW  - Software testing
+KW  - Automated testing
+KW  - Test automation
+KW  - Test scripts
+KW  - Test smells
+KW  - Test anti-patterns
+KW  - Multivocal literature mapping
+KW  - Survey
+KW  - Systematic mapping
+AB  - As a type of anti-pattern, test smells are defined as poorly designed tests and their presence may negatively affect the quality of test suites and production code. Test smells are the subject of active discussions among practitioners and researchers, and various guidelines to handle smells are constantly offered for smell prevention, smell detection, and smell correction. Since there is a vast grey literature as well as a large body of research studies in this domain, it is not practical for practitioners and researchers to locate and synthesize such a large literature. Motivated by the above need and to find out what we, as the community, know about smells in test code, we conducted a ‘multivocal’ literature mapping (classification) on both the scientific literature and also practitioners’ grey literature. By surveying all the sources on test smells in both industry (120 sources) and academia (46 sources), 166 sources in total, our review presents the largest catalogue of test smells, along with the summary of guidelines/techniques and the tools to deal with those smells. This article aims to benefit the readers (both practitioners and researchers) by serving as an “index” to the vast body of knowledge in this important area, and by helping them develop high-quality test scripts, and minimize occurrences of test smells and their negative consequences in large test automation projects.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 4 - Source code analysis and instrumentation
+AU  - Cardoso, João M.P.
+AU  - Coutinho, José Gabriel F.
+AU  - Diniz, Pedro C.
+A2  - Cardoso, João M.P.
+A2  - Coutinho, José Gabriel F.
+A2  - Diniz, Pedro C.
+BT  - Embedded Computing for High Performance
+PB  - Morgan Kaufmann
+CY  - Boston
+SP  - 99
+EP  - 135
+PY  - 2017
+DA  - 2017/01/01/
+SN  - 978-0-12-804189-5
+DO  - https://doi.org/10.1016/B978-0-12-804189-5.00004-1
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128041895000041
+KW  - Instrumentation
+KW  - Profiling
+KW  - Software metrics
+KW  - Code analysis
+KW  - Data dependences
+AB  - This chapter describes source code analysis and instrumentation techniques to uncover runtime data later used to decide about the most suitable compilation and/or execution strategy. We describe program metrics derived by static analysis and runtime profiling. This chapter introduces data dependence analysis and graph-based representations to capture both static and dynamic program information. Finally, we highlight the importance of customized profiling and present LARA examples that capture customized profiling strategies to extract complex code metrics.
+ER  - 
+
+TY  - JOUR
+T1  - A systematic literature review of techniques and metrics to reduce the cost of mutation testing
+AU  - Pizzoleto, Alessandro Viola
+AU  - Ferrari, Fabiano Cutigi
+AU  - Offutt, Jeff
+AU  - Fernandes, Leo
+AU  - Ribeiro, Márcio
+JO  - Journal of Systems and Software
+VL  - 157
+SP  - 110388
+PY  - 2019
+DA  - 2019/11/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2019.07.100
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121219301554
+KW  - Mutation analysis
+KW  - Mutation testing
+KW  - Cost reduction
+KW  - Systematic review
+AB  - Historically, researchers have proposed and applied many techniques to reduce the cost of mutation testing. It has become difficult to find all techniques and to understand the cost-benefit tradeoffs among them, which is critical to transitioning this technology to practice. This paper extends a prior workshop paper to summarize and analyze the current knowledge about reducing the cost of mutation testing through a systematic literature review. We selected 175 peer-reviewed studies, from which 153 present either original or updated contributions. Our analysis resulted in six main goals for cost reduction and 21 techniques. In the last decade, a growing number of studies explored techniques such as selective mutation, evolutionary algorithms, control-flow analysis, and higher-order mutation. Furthermore, we characterized 18 metrics, with particular interest in the number of mutants to be executed, test cases required, equivalent mutants generated and detected, and mutant execution speedup. We found that cost reduction for mutation is increasingly becoming interdisciplinary, often combining multiple techniques. Additionally, measurements vary even for studies that use the same techniques. Researchers can use our results to find more detailed information about particular techniques, and to design comparable and reproducible experiments.
+ER  - 
+
+TY  - JOUR
+T1  - Context-awareness in the software domain—A semantic web enabled modeling approach
+AU  - Erfani, Mostafa
+AU  - Zandi, Mohammadnaser
+AU  - Rilling, Juergen
+AU  - Keivanloo, Iman
+JO  - Journal of Systems and Software
+VL  - 121
+SP  - 345
+EP  - 357
+PY  - 2016
+DA  - 2016/11/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2016.02.023
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121216000558
+KW  - Context-awareness
+KW  - Meta-modeling
+KW  - Semantic Web
+AB  - Recent years have witnessed rapid advances in the use of contextual information in ubiquitous and ambient computing. Such information improves situated cognition and awareness as well as stakeholders’ usage experience. While domains such as Web 3.0 – the next generation of the web – have made context-awareness a main requirement of their solution space, the software engineering domain still lacks the same rate of adoption. In our research, we introduce an ontology based context-aware meta-model that takes advantage of Semantic Web technologies to capture and formalize context information. Providing such formal context representation allows us to make context information an integrated and reusable part of the software engineering domain. We present several case studies related to the software evolution domain to illustrate the benefit of sharing and reusing context for various software engineering tasks, such as mentor recommendation, code search, and result ranking.
+ER  - 
+
+TY  - JOUR
+T1  - Statistical quantization for similarity search
+AU  - Wang, Qi
+AU  - Zhu, Guokang
+AU  - Yuan, Yuan
+JO  - Computer Vision and Image Understanding
+VL  - 124
+SP  - 22
+EP  - 30
+PY  - 2014
+DA  - 2014/07/01/
+T2  - Large Scale Multimedia Semantic Indexing
+SN  - 1077-3142
+DO  - https://doi.org/10.1016/j.cviu.2014.03.002
+UR  - https://www.sciencedirect.com/science/article/pii/S1077314214000538
+KW  - Machine learning
+KW  - Computer vision
+KW  - Similarity search
+KW  - Hashing
+KW  - Quantization
+KW  - Binary code
+AB  - Approximate nearest neighbor search has attracted much attention recently, which allows for fast query with a predictable sacrifice in search quality. Among the related works, k-means quantizers are possibly the most adaptive methods, and have shown the superiority on search accuracy than the others. However, a common problem shared by the traditional quantizers is that during the out-of-sample extension process, the naive strategy considers only the similarities in Euclidean space without taking into account the statistical and geometrical properties of the data. To cope with this problem, in this paper a novel approach is proposed by formulating a generalized likelihood ratio analysis. In particular, the proposed method takes a physically meaningful discrimination on the affiliations of the new samples with respect to the obtained Voronoi cells. This discrimination essentially imposes the measure of statistical consistency on out-of-sample extension. The experimental studies on two large data sets show that the proposed method is more effective than the benchmark algorithms.
+ER  - 
+
+TY  - JOUR
+T1  - Profiling and classifying the behavior of malicious codes
+AU  - Alazab, Mamoun
+JO  - Journal of Systems and Software
+VL  - 100
+SP  - 91
+EP  - 102
+PY  - 2015
+DA  - 2015/02/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2014.10.031
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121214002283
+KW  - Cybercrime
+KW  - Malware
+KW  - Profiling
+AB  - Malware is a major security threat confronting computer systems and networks and has increased in scale and impact from the early days of ICT. Traditional protection mechanisms are largely incapable of dealing with the diversity and volume of malware variants which is evident today. This paper examines the evolution of malware including the nature of its activity and variants, and the implication of this for computer security industry practices. As a first step to address this challenge, I propose a framework to extract features statically and dynamically from malware that reflect the behavior of its code such as the Windows Application Programming Interface (API) calls. Similarity based mining and machine learning methods have been employed to profile and classify malware behaviors. This method is based on the sequences of API sequence calls and frequency of appearance. Experimental analysis results using large datasets show that the proposed method is effective in identifying known malware variants, and also classifies malware with high accuracy and low false alarm rates. This encouraging result indicates that classification is a viable approach for similarity detection to help detect malware. This work advances the detection of zero-day malware and offers researchers another method for understanding impact.
+ER  - 
+
+TY  - JOUR
+T1  - Towards an asynchronous aggregation-capable watermark for end-to-end protection of big data streams
+AU  - Soltani Panah, Arezou
+AU  - van Schyndel, Ron
+AU  - Sellis, Timos
+JO  - Future Generation Computer Systems
+VL  - 72
+SP  - 288
+EP  - 304
+PY  - 2017
+DA  - 2017/07/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2016.09.001
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X16302965
+KW  - Tamper proofing methods
+KW  - Sensor networks
+KW  - Data aggregation
+KW  - Asynchronous data streams
+KW  - Digital watermarking
+KW  - Pseudorandom sequences
+AB  - We consider how an untrusted data aggregator can be assessed over multiple data streams. The aggregator could be the sink node in a sensor network where all the sensory data are gathered, or a smart-meter responsible for computing power measurements of a group of households, or any other entity that is basically in charge of answering aggregation queries such as average or summation in a data streaming environment. In these applications, important decisions are made based on the aggregated results and therefore, it is vitally important to investigate the authenticity and integrity of aggregated values. One possible approach for solving this problem is marking the data before sending it out to the aggregators (i.e. marked at the point of origin) such that the existence of those marks could be verified subsequently after the aggregation process. Our goal is to produce hidden marks that remain detectable after the aggregation and thereby not only the trustworthiness of every individual data source, but also the trustworthiness of the aggregators could be verified. This problem is referred to secure data aggregation that has been investigated by means of digital watermarking and steganography techniques in recent years. Data synchronization is a serious problem which was not addressed in the current schemes, though. Therefore, in this paper, a new watermarking construction is proposed that provides ‘synchronization marks’ in the aggregated data stream and helps protect the data itself at the end-points. Our method works at the data layer so standard transport layer security methods can be used to protect the transport of data if it is required. Finally, a set of experiments are conducted using synthesized and real sensory data as a proof of concept.
+ER  - 
+
+TY  - JOUR
+T1  - An effective fault localization approach based on PageRank and mutation analysis
+AU  - Yan, Yue
+AU  - Jiang, Shujuan
+AU  - Zhang, Yanmei
+AU  - Zhang, Cheng
+JO  - Journal of Systems and Software
+VL  - 204
+SP  - 111799
+PY  - 2023
+DA  - 2023/10/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2023.111799
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121223001942
+KW  - Software fault localization
+KW  - Mutation-based fault localization
+KW  - PageRank algorithm
+KW  - Mutation analysis
+AB  - Mutation-based fault localization (MBFL) is a popular method based on mutation testing. MBFL applies a variety of operators to generate mutants and calculates the statement’s suspiciousness by counting the execution results of the test cases on the mutants. However, the tie problem of MBFL creates obstacles to accurate fault localization. The tie problem refers to that many statements have the same suspiciousness. To solve the tie problem, we propose a fault localization approach based on the PageRank algorithm and mutation analysis (PRMA). We first apply the PageRank algorithm to calculate the faultiness scores of the statements. Then, we weight the suspicious value of the statements with faultiness scores to solve the tie problem. Finally, the weighted suspicious values are sorted in descending order to generate a list, which is provided to developers for fault localization. To evaluate our approach, we conduct experiments on the real fault benchmark Defects4J and the artificial fault dataset Siemens. We compare PRMA with the traditional MBFL techniques (Metallaxis and MUSE) and recently proposed MBFL methods (MCBFL-hybrid-avg, SMFL and SMBFL). The experimental results show that our approach outperforms above comparison methods and improves the effect of fault localization in both quantity and accuracy.
+ER  - 
+
+TY  - JOUR
+T1  - Business process model refactoring applying IBUPROFEN. An industrial evaluation
+AU  - Pérez-Castillo, Ricardo
+AU  - Fernández-Ropero, María
+AU  - Piattini, Mario
+JO  - Journal of Systems and Software
+VL  - 147
+SP  - 86
+EP  - 103
+PY  - 2019
+DA  - 2019/01/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2018.10.012
+UR  - https://www.sciencedirect.com/science/article/pii/S016412121830222X
+KW  - Business process model
+KW  - Refactoring
+KW  - Understandability
+KW  - Modifiability
+KW  - Case study
+AB  - Business process models are recognized as being important assets for companies, since appropriate management of them provides companies with a competitive advantage. Quality assurance of business process models has become a critical issue, especially when companies carry out reverse engineering techniques to retrieve their business process models. Thus, companies have to deal with several quality faults, such as unmeaningful elements, fine-grained granularity or incompleteness, which seriously affect understandability and modifiability of business process models. The most widely-used method to reduce these faults is refactoring. Although several refactoring operators exist in the literature, there are no refactoring techniques specially developed for business process models obtained by process mining and other reverse engineering techniques. Therefore, this paper presents the use of IBUPROFEN, a business process model refactoring technique for those models obtained by reverse engineering. IBUPROFEN is applied in an in-depth case study with a real-life information system belonging to a European bank company. The goal of this industrial evaluation is to prove that the refactoring operators improve the understandability and modifiability of the business process model after being refactored. In addition, the scalability of the technique is assessed to demonstrate the feasibility of its application.
+ER  - 
+
+TY  - CHAP
+T1  - Why provenance matters
+AU  - Godfrey, M.W.
+A2  - Menzies, Tim
+A2  - Williams, Laurie
+A2  - Zimmermann, Thomas
+BT  - Perspectives on Data Science for Software Engineering
+PB  - Morgan Kaufmann
+CY  - Boston
+SP  - 227
+EP  - 231
+PY  - 2016
+DA  - 2016/01/01/
+SN  - 978-0-12-804206-9
+DO  - https://doi.org/10.1016/B978-0-12-804206-9.00041-6
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128042069000416
+KW  - Provenance
+KW  - Key entities
+KW  - Defining and scoping the entities of interest
+KW  - Artifact linkage and ground truth
+KW  - Scalable matching algorithms
+AB  - We are increasingly seeking to extract more and more information from our software development artifacts to infer high-level understanding of our products and the processes that create them. However, this begs many questions about the artifacts, their inter-relatedness, their histories, and the quality of the information that can be extracted. That is, the provenance of the artifacts must be studied to be able to answer these kinds of questions; this chapter explores the notion of software artifact provenance.
+ER  - 
+
+TY  - JOUR
+T1  - Exploring security and trust mechanisms in online social networks: An extensive review
+AU  - Jethava, Gordhan
+AU  - Rao, Udai Pratap
+JO  - Computers & Security
+VL  - 140
+SP  - 103790
+PY  - 2024
+DA  - 2024/05/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2024.103790
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404824000919
+KW  - Online social networks (OSNs)
+KW  - Security and trust
+KW  - Security threats and solutions
+KW  - Trust models
+KW  - An extensive review
+AB  - The rise of Online Social Networks (OSNs) continues to surge in today's modern era. Millions of users are attracted and joined various OSNs and use them to perform various activities. People share a massive amount of personal information on OSNs, which has resulted in OSNs becoming a large pool of sensitive data. As OSNs contain a large amount of users' information, they attract malicious users as well. Malicious users exploit profile cloning, Sybil attacks, and other threats to target and misuse sensitive user information. Besides security threats, trust among participants is also a primary concern because many participants may be unknown to each other. Thus, security and trust play a vital role in secure and trustworthy social networking. Current research addresses OSN security and privacy, yet gaps persist in exploring emerging threats (Profile cloning, Sybil attacks) and their countermeasures, along with the crucial aspect of trust management. This paper discusses various security threats and current defense solutions against them. We mainly explore the two most immerging security threats: Profile cloning and Sybil attacks. Besides security threats and their solutions, we also discuss trust management in online social networks. We conduct a comprehensive review of various trust evaluation methods and present our discoveries from the extensive literature survey. Additionally, we provide an overview of potential avenues for future research in this field.
+ER  - 
+
+TY  - JOUR
+T1  - Characterizing tactics, techniques, and procedures in the macOS threat landscape
+AU  - Lastanao Miró, Daniel
+AU  - Carrillo-Mondéjar, Javier
+AU  - Rodríguez, Ricarddo J.
+JO  - Computers & Security
+VL  - 162
+SP  - 104806
+PY  - 2026
+DA  - 2026/03/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2025.104806
+UR  - https://www.sciencedirect.com/science/article/pii/S016740482500495X
+KW  - macOS malware
+KW  - MITRE ATT&CK Framework
+KW  - Malware behavior
+KW  - Static and dynamic analysis
+AB  - As macOS systems increasingly become malware targets, understanding the tactics, techniques, and procedures (TTPs) used by adversaries is essential to improving defense strategies. This paper provides a systematic and detailed analysis of macOS malware using the MITRE ATT&CK framework, focusing on TTPs at key stages of the malware attack cycle. Leveraging a comprehensive dataset of 57,636 macOS malware samples collected between November 2006 and October 2024, we employ both static and dynamic analysis techniques to uncover patterns in adversary behavior. Our analysis, primarily based on static analysis techniques, offers a broad representation of macOS malware and highlights common characteristics across samples. While we only partially explore dynamic behaviors, we identify recurring patterns that align with specific TTPs in the MITRE ATT&CK framework, such as persistence and defense evasion. This mapping contributes to a more structured understanding of macOS threats and can help inform future detection and mitigation efforts.
+ER  - 
+
+TY  - JOUR
+T1  - Facilitating the co-evolution of semantic descriptions in standards and models
+AU  - Makedonski, Philip
+AU  - Grabowski, Jens
+JO  - Information and Software Technology
+VL  - 143
+SP  - 106763
+PY  - 2022
+DA  - 2022/03/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2021.106763
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584921002093
+KW  - Modelling
+KW  - Standards
+KW  - Maintenance
+KW  - Traceability
+KW  - Semantics
+KW  - Duplication
+AB  - Context:
+Standardised specifications for sophisticated technologies are subdivided in multiple documents maintained by different working groups, typically accompanied by models and other formalised artefacts. As the specifications and the models evolve, ensuring their consistency at scale becomes challenging.
+Objective:
+While previous work developed a methodology for facilitating the co-evolution of models and standards, based on the Network Function Virtualisation (NFV) Information Model (IM) and models extracted from the related standardised specifications, the methodology focused on structural aspects only. This article refines the methodology, enabling the alignment of semantic descriptions of information elements and attributes, both across specifications and across information elements.
+Method:
+To enable the alignment of semantic descriptions, we extend the methodology by using statistical and visual analyses of terms used in the specifications. The underlying meta-model for the information extracted from the specifications is extended to accommodate the capturing of additional semantic information.
+Results:
+We report on our experiences with the application of a prototypical implementation of the methodology during the continued alignment and maintenance of the IM and the related standardised specifications. More than 400 potential inconsistencies were identified, leading to more than 100 contributions, some of which addressed multiple findings. Feedback from the working group provided insights on how to refine the methodology further.
+Conclusions:
+Models shall play a more central role and be better integrated throughout the specification development and implementation processes, helping to ensure and maintain consistency among specifications. Our experiences may provide useful insights into ongoing and future initiatives where similar challenges are faced.
+ER  - 
+
+TY  - JOUR
+T1  - Security threats, detection, and countermeasures for physical layer in cognitive radio networks: A survey
+AU  - Salahdine, Fatima
+AU  - Kaabouch, Naima
+JO  - Physical Communication
+VL  - 39
+SP  - 101001
+PY  - 2020
+DA  - 2020/04/01/
+SN  - 1874-4907
+DO  - https://doi.org/10.1016/j.phycom.2020.101001
+UR  - https://www.sciencedirect.com/science/article/pii/S1874490719302174
+KW  - Cyber security
+KW  - Physical layer
+KW  - Cognitive radio networks
+KW  - Dynamic spectrum access
+KW  - Primary user emulation
+KW  - Belief manipulation
+KW  - Spectrum sensing data falsification
+KW  - Objective function
+KW  - Malicious traffic injection
+KW  - Eavesdropping
+KW  - Jamming attacks
+AB  - Cyber-security threats and issues have been exponentially increasing over the last two decades, including in cognitive radio networks. These attacks and vulnerabilities negatively impact the normal functioning of these networks. Investigating these vulnerabilities and their countermeasures is a necessary step toward securing the cognitive radio based networks. Although there have numerous survey papers on cognitive radio security, a few papers related to the security issues over the physical layer which has a primordial role in establishing radio communications. Thus, an up to date overview of the ongoing research about the threats, detection, and countermeasures techniques over the physical layer is necessary. In this paper, different attacks targeting the physical layer are described and analyzed. Detection methods and countermeasures corresponding to each attack are also discussed and compared. Challenges and future directions are presented as well.
+ER  - 
+
+TY  - JOUR
+T1  - Code smell severity classification using machine learning techniques
+AU  - Arcelli Fontana, Francesca
+AU  - Zanoni, Marco
+JO  - Knowledge-Based Systems
+VL  - 128
+SP  - 43
+EP  - 58
+PY  - 2017
+DA  - 2017/07/15/
+SN  - 0950-7051
+DO  - https://doi.org/10.1016/j.knosys.2017.04.014
+UR  - https://www.sciencedirect.com/science/article/pii/S0950705117301880
+KW  - Code smells detection
+KW  - Machine learning
+KW  - Code smell severity
+KW  - Ordinal classification
+KW  - Refactoring prioritization
+AB  - Several code smells detection tools have been developed providing different results, because smells can be subjectively interpreted and hence detected in different ways. Machine learning techniques have been used for different topics in software engineering, e.g., design pattern detection, code smell detection, bug prediction, recommending systems. In this paper, we focus our attention on the classification of code smell severity through the use of machine learning techniques in different experiments. The severity of code smells is an important factor to take into consideration when reporting code smell detection results, since it allows the prioritization of refactoring efforts. In fact, code smells with high severity can be particularly large and complex, and create larger issues to the maintainability of software a system. In our experiments, we apply several machine learning models, spanning from multinomial classification to regression, plus a method to apply binary classifiers for ordinal classification. In fact, we model code smell severity as an ordinal variable. We take the baseline models from previous work, where we applied binary classification models for code smell detection with good results. We report and compare the performance of the models according to their accuracy and four different performance measures used for the evaluation of ordinal classification techniques. From our results, while the accuracy of the classification of severity is not high as in the binary classification of absence or presence of code smells, the ranking correlation of the actual and predicted severity for the best models reaches 0.88–0.96, measured through Spearman’s ρ.
+ER  - 
+
+TY  - JOUR
+T1  - Simplifying process model abstraction: Techniques for generating model names
+AU  - Leopold, Henrik
+AU  - Mendling, Jan
+AU  - Reijers, Hajo A.
+AU  - La Rosa, Marcello
+JO  - Information Systems
+VL  - 39
+SP  - 134
+EP  - 151
+PY  - 2014
+DA  - 2014/01/01/
+SN  - 0306-4379
+DO  - https://doi.org/10.1016/j.is.2013.06.007
+UR  - https://www.sciencedirect.com/science/article/pii/S0306437913001026
+KW  - Business process model
+KW  - Model name
+KW  - Process model repository
+KW  - Refactoring
+KW  - Model abstraction
+AB  - The increased adoption of business process management approaches, tools, and practices has led organizations to accumulate large collections of business process models. These collections can easily include from a hundred to a thousand models, especially in the context of multinational corporations or as a result of organizational mergers and acquisitions. A concrete problem is thus how to maintain these large repositories in such a way that their complexity does not hamper their practical usefulness as a means to describe and communicate business operations. This paper proposes a technique to automatically infer suitable names for business process models and fragments thereof. This technique is useful for model abstraction scenarios, as for instance when user-specific views of a repository are required, or as part of a refactoring initiative aimed to simplify the repository's complexity. The technique is grounded in an adaptation of the theory of meaning to the realm of business process models. We implemented the technique in a prototype tool and conducted an extensive evaluation using three process model collections from practice and a case study involving process modelers with different experience.
+ER  - 
+
+TY  - JOUR
+T1  - A survey of software architectural change detection and categorization techniques
+AU  - Mondal, Amit Kumar
+AU  - Schneider, Kevin A.
+AU  - Roy, Banani
+AU  - Roy, Chanchal K.
+JO  - Journal of Systems and Software
+VL  - 194
+SP  - 111505
+PY  - 2022
+DA  - 2022/12/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2022.111505
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121222001819
+KW  - Software architecture
+KW  - Change detection
+KW  - Classification
+KW  - Design review
+KW  - Abstraction
+AB  - Software architecture is defined as the structural construction, design decisions implementation, evolution and knowledge sharing mechanisms of a system. Software architecture documentation help architects with decision making, guide developers during implementation, and preserve architectural decisions so that future caretakers are able to better understand an architect’s solution. Many modern-day software development teams are focusing more on architectural consistency of software design to better cope with the cost-time-efforts, continuous integration, software glitches, security backdoors, regulatory inspections, human values, and so on. Therefore, in order to better reflect the software design challenges, the development teams review the architectural design either on a regular basis or after completing certain milestones or releases. However, many studies have focused on architectural change detection and classification as the essential steps for reviewing design, discovering architectural tactics and knowledge, analyzing software stability, tracing and auditing software development history, recovering design decisions, generating design summary, and so on. In this paper, we survey state-of-the-art architectural change detection and categorization techniques and identify future research directions. To the best of our knowledge, our survey is the first comprehensive report on this area. However, in this survey, we compare available techniques using various quality attributes relevant to software architecture for different implementation levels and types. Moreover, our analysis shows that there is a lack of lightweight techniques (in terms of human intervention, algorithmic complexity, and frequency of usage) feasible to process hundreds and thousands of change revisions of a project. We also realize that rigorous focuses are required for capturing the design decision associativity of the architectural change detection techniques for practical use in the design review process. However, our survey on architectural change classification shows that existing automatic change classification techniques are not promising enough to use for real-world scenarios and reliable post analysis of causes of architectural change is not possible without manual intervention. There is also a lack of empirical data to construct an architectural change taxonomy, and further exploration in this direction would add much value to architectural change management.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 3 - Abstraction Smells
+AU  - Suryanarayana, Girish
+AU  - Samarthyam, Ganesh
+AU  - Sharma, Tushar
+A2  - Suryanarayana, Girish
+A2  - Samarthyam, Ganesh
+A2  - Sharma, Tushar
+BT  - Refactoring for Software Design Smells
+PB  - Morgan Kaufmann
+CY  - Boston
+SP  - 21
+EP  - 60
+PY  - 2015
+DA  - 2015/01/01/
+SN  - 978-0-12-801397-7
+DO  - https://doi.org/10.1016/B978-0-12-801397-7.00003-5
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128013977000035
+KW  - Abstraction principle
+KW  - Duplicate Abstraction
+KW  - Enabling techniques for abstraction
+KW  - Imperative Abstraction
+KW  - Incomplete Abstraction
+KW  - Missing Abstraction
+KW  - Multifaceted Abstraction
+KW  - Unnecessary Abstraction
+KW  - Unutilized Abstraction
+AB  - Abstraction is a powerful principle that provides a means for simple yet effective communication and problem solving. This chapter introduces the principle of abstraction and key enabling techniques (i.e., provide a crisp conceptual boundary and a unique identity, map domain entities, ensure coherence and completeness, assign single and meaningful responsibility, and avoid duplication) that enable the effective application of the principle of abstraction in software design. It also provides a detailed description of the following design smells that result from the violation of the principle of abstraction: Missing Abstraction, Imperative Abstraction, Incomplete Abstraction, Multifaceted Abstraction, Unnecessary Abstraction, Unutilized Abstraction, and Duplicate Abstraction.
+ER  - 
+
+TY  - JOUR
+T1  - Visualizations for the evolution of Variant-Rich Systems: A systematic mapping study
+AU  - Medeiros, Raul
+AU  - Martinez, Jabier
+AU  - Díaz, Oscar
+AU  - Falleri, Jean-Rémy
+JO  - Information and Software Technology
+VL  - 154
+SP  - 107084
+PY  - 2023
+DA  - 2023/02/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2022.107084
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584922001938
+KW  - Variant-rich systems
+KW  - Software product lines
+KW  - Visualization
+KW  - Evolution
+KW  - Maintenance
+KW  - Mapping study
+AB  - Context:
+Variant-Rich Systems (VRSs), such as Software Product Lines or variants created through clone & own, aim at reusing existing assets. The long lifespan of families of variants, and the scale of both the code base and the workforce make VRS maintenance and evolution a challenge. Visualization tools are a needed companion.
+Objective:
+We aim at mapping the current state of visualization interventions in the area of VRS evolution. We tackle evolution in both functionality and architecture. Three research questions are posed: What sort of analysis is being conducted to assess VRS evolution? (Analysis perspective); What sort of visualizations are displayed? (Visualization perspective); What is the research maturity of the reported interventions? (Maturity perspective).
+Methods:
+We performed a systematic mapping study including automated search in digital libraries, expert knowledge, and snowballing.
+Results:
+The study reports on 41 visualization approaches to cope with VRS evolution. Analysis wise, feature identification and location is the most popular scenario, followed by variant integration towards a Software Product Line. As for visualization, nodelink diagram visualization is predominant while researchers have come up with a wealth of ingenious visualization approaches. Finally, maturity wise, almost half of the studies are solution proposals. Most of the studies provide proof-of-concept, some of them also include publicly available tools, yet very few face proof-of-value.
+Conclusions:
+This study introduces a comparison framework where to frame future studies. It also points out distinct research gaps worth investigating as well as shortcomings in the evidence about relevance and contextual considerations (e.g., scalability).
+ER  - 
+
+TY  - JOUR
+T1  - Static analysis of android apps: A systematic literature review
+AU  - Li, Li
+AU  - Bissyandé, Tegawendé F.
+AU  - Papadakis, Mike
+AU  - Rasthofer, Siegfried
+AU  - Bartel, Alexandre
+AU  - Octeau, Damien
+AU  - Klein, Jacques
+AU  - Traon, Le
+JO  - Information and Software Technology
+VL  - 88
+SP  - 67
+EP  - 95
+PY  - 2017
+DA  - 2017/08/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2017.04.001
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584917302987
+AB  - Context
+Static analysis exploits techniques that parse program source code or bytecode, often traversing program paths to check some program properties. Static analysis approaches have been proposed for different tasks, including for assessing the security of Android apps, detecting app clones, automating test cases generation, or for uncovering non-functional issues related to performance or energy. The literature thus has proposed a large body of works, each of which attempts to tackle one or more of the several challenges that program analyzers face when dealing with Android apps.
+Objective
+We aim to provide a clear view of the state-of-the-art works that statically analyze Android apps, from which we highlight the trends of static analysis approaches, pinpoint where the focus has been put, and enumerate the key aspects where future researches are still needed.
+Method
+We have performed a systematic literature review (SLR) which involves studying 124 research papers published in software engineering, programming languages and security venues in the last 5 years (January 2011–December 2015). This review is performed mainly in five dimensions: problems targeted by the approach, fundamental techniques used by authors, static analysis sensitivities considered, android characteristics taken into account and the scale of evaluation performed.
+Results
+Our in-depth examination has led to several key findings: 1) Static analysis is largely performed to uncover security and privacy issues; 2) The Soot framework and the Jimple intermediate representation are the most adopted basic support tool and format, respectively; 3) Taint analysis remains the most applied technique in research approaches; 4) Most approaches support several analysis sensitivities, but very few approaches consider path-sensitivity; 5) There is no single work that has been proposed to tackle all challenges of static analysis that are related to Android programming; and 6) Only a small portion of state-of-the-art works have made their artifacts publicly available.
+Conclusion
+The research community is still facing a number of challenges for building approaches that are aware altogether of implicit-Flows, dynamic code loading features, reflective calls, native code and multi-threading, in order to implement sound and highly precise static analyzers.
+ER  - 
+
+TY  - JOUR
+T1  - Improving the network scalability of Erlang
+AU  - Chechina, Natalia
+AU  - Li, Huiqing
+AU  - Ghaffari, Amir
+AU  - Thompson, Simon
+AU  - Trinder, Phil
+JO  - Journal of Parallel and Distributed Computing
+VL  - 90-91
+SP  - 22
+EP  - 34
+PY  - 2016
+DA  - 2016/04/01/
+SN  - 0743-7315
+DO  - https://doi.org/10.1016/j.jpdc.2016.01.002
+UR  - https://www.sciencedirect.com/science/article/pii/S0743731516000034
+KW  - Distributed system
+KW  - Erlang
+KW  - Actor model
+KW  - Operational semantics
+KW  - Validation
+KW  - Conformance
+KW  - QuickCheck
+KW  - Testing
+AB  - As the number of cores grows in commodity architectures so does the likelihood of failures. A distributed actor model potentially facilitates the development of reliable and scalable software on these architectures. Key components include lightweight processes which ‘share nothing’ and hence can fail independently. Erlang is not only increasingly widely used, but the underlying actor model has been a beacon for programming language design, influencing for example Scala, Clojure and Cloud Haskell. While the Erlang distributed actor model is inherently scalable, we demonstrate that it is limited by some pragmatic factors. We address two network scalability issues here: globally registered process names must be updated on every node (virtual machine) in the system, and any Erlang nodes that communicate maintain an active connection. That is, there is a fully connected O(n2) network of n nodes. We present the design, implementation, and initial evaluation of a conservative extension of Erlang — Scalable Distributed (SD) Erlang. SD Erlang partitions the global namespace and connection network using s_groups. An s_group is a set of nodes with its own process namespace and with a fully connected network within the s_group, but only individual connections outside it. As a node may belong to more than one s_group it is possible to construct arbitrary connection topologies like trees or rings. We present an operational semantics for the s_group functions, and outline the validation of conformance between the implementation and the semantics using the QuickCheck automatic testing tool. Our preliminary evaluation in comparison with distributed Erlang shows that SD Erlang dramatically improves network scalability even if the number of global operations is tiny (0.01%). Moreover, even in the absence of global operations the reduced connection maintenance overheads mean that SD Erlang scales better beyond 80 nodes (1920 cores).
+ER  - 
+
+TY  - JOUR
+T1  - Source code metrics: A systematic mapping study
+AU  - Nuñez-Varela, Alberto S.
+AU  - Pérez-Gonzalez, Héctor G.
+AU  - Martínez-Perez, Francisco E.
+AU  - Soubervielle-Montalvo, Carlos
+JO  - Journal of Systems and Software
+VL  - 128
+SP  - 164
+EP  - 197
+PY  - 2017
+DA  - 2017/06/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2017.03.044
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121217300663
+KW  - Source code metrics
+KW  - Software metrics
+KW  - Object-oriented metrics
+KW  - Aspect-oriented metrics
+KW  - Feature-oriented metrics
+KW  - Systematic mapping study
+AB  - Context
+Source code metrics are essential components in the software measurement process. They are extracted from the source code of the software, and their values allow us to reach conclusions about the quality attributes measured by the metrics.
+Objectives
+This paper aims to collect source code metrics related studies, review them, and perform an analysis, while providing an overview on the current state of source code metrics and their current trends.
+Method
+A systematic mapping study was conducted. A total of 226 studies, published between the years 2010 and 2015, were selected and analyzed.
+Results
+Almost 300 source code metrics were found. Object oriented programming is the most commonly studied paradigm with the Chidamber and Kemerer metrics, lines of code, McCabe's cyclomatic complexity, and number of methods and attributes being the most used metrics. Research on aspect and feature oriented programming is growing, especially for the current interest in programming concerns and software product lines.
+Conclusions
+Object oriented metrics have gained much attention, but there is a current need for more studies on aspect and feature oriented metrics. Software fault prediction, complexity and quality assessment are recurrent topics, while concerns, big scale software and software product lines represent current trends.
+ER  - 
+
+TY  - JOUR
+T1  - Exploring the frequency and change proneness of dynamic feature pattern instances in PHP applications
+AU  - Kyriakakis, Panos
+AU  - Chatzigeorgiou, Alexander
+AU  - Ampatzoglou, Apostolos
+AU  - Xinogalos, Stelios
+JO  - Science of Computer Programming
+VL  - 171
+SP  - 1
+EP  - 20
+PY  - 2019
+DA  - 2019/02/15/
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2018.10.004
+UR  - https://www.sciencedirect.com/science/article/pii/S0167642318304106
+KW  - PHP
+KW  - Software maintenance
+KW  - Method invocation
+KW  - Object instantiation
+KW  - Change proneness
+AB  - Although numerous technologies are available for developing web applications, PHP holds the lions' share of web content today. PHP offers several features that enable developers to easily produce dynamically extendible code, forming an entire ecosystem of standard as well as more ‘exotic’ opportunities that can be exploited. One reason that drives developers to rely on the dynamic features of a scripting language is to enable effortless functionality extensions. The aim of this work is twofold: initially, we (a) provide an overview of all possible dynamically extendible code patterns (i.e., either through method invocation, or object instantiation) and (b) investigate their frequency by mining the code base of ten milestone PHP projects to identify the subset of patterns that developers actually use. Next, in order to investigate whether the expected flexibility of these patterns stands in practice, we examine if code chunks that instantiate them are more stable than other parts of the code. In particular, we study whether methods that employ dynamic invocation and instantiation patterns are less change prone than the other methods. The findings imply that although a small subset of all the theoretically feasible patterns is actually put to use, the code that is developed upon such patterns is less change prone.
+ER  - 
+
+TY  - JOUR
+T1  - Indexing and mining large-scale neuron databases using maximum inner product search
+AU  - Li, Zhongyu
+AU  - Fang, Ruogu
+AU  - Shen, Fumin
+AU  - Katouzian, Amin
+AU  - Zhang, Shaoting
+JO  - Pattern Recognition
+VL  - 63
+SP  - 680
+EP  - 688
+PY  - 2017
+DA  - 2017/03/01/
+SN  - 0031-3203
+DO  - https://doi.org/10.1016/j.patcog.2016.09.041
+UR  - https://www.sciencedirect.com/science/article/pii/S0031320316302989
+KW  - Neuron morphology
+KW  - Large-scale retrieval
+KW  - Binary coding
+AB  - Morphological retrieval is an effective approach to explore large-scale neuronal databases, as the morphology is correlated with neuronal types, regions, functions, etc. In this paper, we focus on the neuron identification and analysis via morphological retrieval. In our proposed framework, multiple features are extracted to represent 3D neuron data. Because each feature reflects different levels of similarity between neurons, we group features into different hierarchies to compute the similarity matrix. Then, compact binary codes are generated from hierarchical features for efficient similarity search. Since neuronal cells usually have tree-topology structure, it is hard to distinguish different types of neurons simply via traditional binary coding or hashing methods based on Euclidean distance metric and/or linear hyperplanes. Therefore, we employ an asymmetric binary coding strategy based on the maximum inner product search (MIPS), which not only makes it easier to learn the binary coding functions, but also preserves the non-linear characteristics of the neuron morphological data. We evaluate the proposed method on more than 17,000 neurons, by validating the retrieved neurons with associated cell types and brain regions. Experimental results show the superiority of our approach in neuron morphological retrieval compared with other state-of-the-art methods. Moreover, we demonstrate its potential use cases in the identification and analysis of neuron characteristics from large neuron databases.
+ER  - 
+
+TY  - JOUR
+T1  - Recovering software product line architecture of a family of object-oriented product variants
+AU  - Shatnawi, Anas
+AU  - Seriai, Abdelhak-Djamel
+AU  - Sahraoui, Houari
+JO  - Journal of Systems and Software
+VL  - 131
+SP  - 325
+EP  - 346
+PY  - 2017
+DA  - 2017/09/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2016.07.039
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121216301327
+KW  - Software reuse
+KW  - Software architecture recovery
+KW  - Software product line
+KW  - Object-oriented product variants
+KW  - Software component
+KW  - Formal concept analysis
+AB  - Software Product Line Engineering (SPLE) aims at applying a pre-planned systematic reuse of large-grained software artifacts to increase the software productivity and reduce the development cost. The idea of SPLE is to analyze the business domain of a family of products to identify the common and the variable parts between the products. However, it is common for companies to develop, in an ad-hoc manner (e.g. clone and own), a set of products that share common services and differ in terms of others. Thus, many recent research contributions are proposed to re-engineer existing product variants to a software product line. These contributions are mostly focused on managing the variability at the requirement level. Very few contributions address the variability at the architectural level despite its major importance. Starting from this observation, we propose an approach to reverse engineer the architecture of a set of product variants. Our goal is to identify the variability and dependencies among architectural-element variants. Our work relies on formal concept analysis to analyze the variability. To validate the proposed approach, we evaluated on two families of open-source product variants; Mobile Media and Health Watcher. The results of precision and recall metrics of the recovered architectural variability and dependencies are 81%, 91%, 67% and 100%, respectively.
+ER  - 
+
+TY  - JOUR
+T1  - Scalable Autograder and LMS Integration
+AU  - Danutama, Karol
+AU  - Liem, Inggriani
+JO  - Procedia Technology
+VL  - 11
+SP  - 388
+EP  - 395
+PY  - 2013
+DA  - 2013/01/01/
+T2  - 4th International Conference on Electrical Engineering and Informatics, ICEEI 2013
+SN  - 2212-0173
+DO  - https://doi.org/10.1016/j.protcy.2013.12.207
+UR  - https://www.sciencedirect.com/science/article/pii/S2212017313003617
+KW  - programming course
+KW  - large course size
+KW  - automatic grading
+KW  - LMS
+KW  - Dispatcher
+AB  - Autograder has been proven to be an effective and efficient judge in programming contests. The result can be delivered immediately. As an example, in International Olympiad in Informatics and ACM Inter-Collegiate Programming Contest, the autograder is used for judging complex programs for large numbers of contestants. Having experience with autograder in contests, we aim to use it in large programming course so that the student can have immediate result and feedback. In a large class, we have to manage hundreds of students where each student submits many small exercises regularly. Manual grading will be time consuming. However, the nature of a course is different from contest. In this research, we integrate an autograder and an existing Learning Management System (LMS) with the objective of taking the benefits from both applications. A dispatcher is designed and implemented to bridge the LMS and the autograder. LMS is used by the teachers to manage classes, scores, questions and other administrative tasks. Autograder enriches LMS functionality in order to grade programs automatically. Other than automatic grading functionality, the system must be robust, scalable and secure, that come from a large course size with an abundant amount of program submissions. The system is tested with various testing methodologies to prove the requirements are satisfied.
+ER  - 
+
+TY  - JOUR
+T1  - An architecture for resilient intrusion detection in ad-hoc networks
+AU  - Qurashi, Mohammed Al
+AU  - Angelopoulos, Constantinos Marios
+AU  - Katos, Vasilios
+JO  - Journal of Information Security and Applications
+VL  - 53
+SP  - 102530
+PY  - 2020
+DA  - 2020/08/01/
+SN  - 2214-2126
+DO  - https://doi.org/10.1016/j.jisa.2020.102530
+UR  - https://www.sciencedirect.com/science/article/pii/S2214212619311160
+KW  - IDS
+KW  - IoT
+KW  - Wireless sensor networks
+KW  - RPL Protocol
+KW  - Sinkhole attack
+AB  - We study efficient and lightweight Intrusion Detection Systems (IDS) for ad-hoc networks via the prism of IPv6-enabled Wireless Sensor Actuator Networks. These networks consist of highly constrained devices able to communicate wirelessly in an ad-hoc fashion, thus following the architecture of ad-hoc networks. Current state-of-the-art (IDS) has been developed taking into consideration the architecture of conventional computer networks, and as such they do not efficiently address the paradigm of ad-hoc networks, that is highly relevant in emergent networks, such as the Internet of Things (IoT). In this context, the network properties of resilience and redundancy have not been studied yet. In this work, we firstly identify a trade-off between the communication overhead and energy consumption of an IDS (as captured by the number of active IDS agents in the network) and the performance of the system in terms of successfully identifying attacks. In order to fine tune this trade-off, we model such networks as Random Geometric Graphs; a rigorous approach that allows us to capture underlying structural properties of the network. We then introduce a novel IDS architectural approach that consists of a central IDS agent a set of distributed IDS agents deployed uniformly at random over the network area. These nodes are able to efficiently detect attacks at the networking layer in a collaborative manner by monitoring locally available network information provided by IoT routing protocols such as RPL. Our detailed experimental evaluation demonstrates significant performance gains in terms of communication overhead and energy consumption while maintaining high detection rates. We also show that the performance of our IDS in ad-hoc networks does not rely on the size of the network but on fundamental underling network properties, such as the network topology and the average degree of the nodes. Conducted experiments show that our proposed IDS architecture is resilient against frequent topology changs due to nodes failures.
+ER  - 
+
+TY  - JOUR
+T1  - Diversification and obfuscation techniques for software security: A systematic literature review
+AU  - Hosseinzadeh, Shohreh
+AU  - Rauti, Sampsa
+AU  - Laurén, Samuel
+AU  - Mäkelä, Jari-Matti
+AU  - Holvitie, Johannes
+AU  - Hyrynsalmi, Sami
+AU  - Leppänen, Ville
+JO  - Information and Software Technology
+VL  - 104
+SP  - 72
+EP  - 93
+PY  - 2018
+DA  - 2018/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2018.07.007
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584918301484
+KW  - Diversification
+KW  - Obfuscation
+KW  - Software security
+KW  - Systematic literature review
+AB  - Context: Diversification and obfuscation are promising techniques for securing software and protecting computers from harmful malware. The goal of these techniques is not removing the security holes, but making it difficult for the attacker to exploit security vulnerabilities and perform successful attacks. Objective: There is an increasing body of research on the use of diversification and obfuscation techniques for improving software security; however, the overall view is scattered and the terminology is unstructured. Therefore, a coherent review gives a clear statement of state-of-the-art, normalizes the ongoing discussion and provides baselines for future research. Method: In this paper, systematic literature review is used as the method of the study to select the studies that discuss diversification/obfuscation techniques for improving software security. We present the process of data collection, analysis of data, and report the results. Results: As the result of the systematic search, we collected 357 articles relevant to the topic of our interest, published between the years 1993 and 2017. We studied the collected articles, analyzed the extracted data from them, presented classification of the data, and enlightened the research gaps. Conclusion: The two techniques have been extensively used for various security purposes and impeding various types of security attacks. There exist many different techniques to obfuscate/diversify programs, each of which targets different parts of the programs and is applied at different phases of software development life-cycle. Moreover, we pinpoint the research gaps in this field, for instance that there are still various execution environments that could benefit from these two techniques, including cloud computing, Internet of Things (IoT), and trusted computing. We also present some potential ideas on applying the techniques on the discussed environments.
+ER  - 
+
+TY  - JOUR
+T1  - Custom static analysis to enhance insight into the usage of in-house libraries
+AU  - van de Laar, Piërre
+AU  - Corvino, Rosilde
+AU  - Mooij, Arjan J.
+AU  - van Wezep, Hans
+AU  - Rosmalen, Raymond
+JO  - Journal of Systems and Software
+VL  - 212
+SP  - 112028
+PY  - 2024
+DA  - 2024/06/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2024.112028
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121224000712
+KW  - Customizable static analysis
+KW  - Knowledge extraction and retrieval
+KW  - Reverse engineering
+KW  - Program comprehension
+KW  - Code regularity
+KW  - Industrial case study
+AB  - For software maintenance and evolution, insight into the codebase is crucial. One way to enhance insight is the application of static analysis to extract and visualize program-specific relations from the code itself, such as call graphs and inheritance trees. Yet, software often contains in-house libraries: unique, domain-specific libraries whose usage is typically scattered throughout the codebase. To provide sufficient insight into the usage of those libraries, the static analysis must be customized with domain-specific information. In this paper, we propose a method to enhance insight into the usage of in-house libraries by producing custom overviews. Furthermore, we describe three exploratory case studies targeting industrial C++ and Ada codebases, in which the method was developed, evolved, and validated. The method prescribes how to create custom overviews using static analysis iteratively, starting from a user-provided, initial specification of proper library usage using code patterns. As a safeguard, the method includes cross-checks to detect code fragments that deviate from proper library usage. Whenever such a deviating library usage is found, the code owners determine whether that deviating library usage should be added to the specification of proper library usage or the code fragment should be made compliant. The latter alternative makes both the codebase more regular and keeps the custom static analysis simpler. The method creates custom overviews that reveal opportunities to improve the usage of the in-house libraries, e.g., the removal of domain-specific redundant code which cannot be detected using generic tools, such as compilers and linters. We observed that industrial codebases are regular enough to create custom overviews using static analysis in the three exploratory case studies. Furthermore, we observed that the cross-checks, which detect deviating library usage, ensure the validity and completeness of the custom overviews. We conclude that producing custom overviews for in-house libraries using the method is valuable and feasible.
+ER  - 
+
+TY  - JOUR
+T1  - FSpH: Fitted spectral hashing for efficient similarity search
+AU  - Zhang, Yong-Dong
+AU  - Wang, Yu
+AU  - Tang, Sheng
+AU  - Hoi, Steven C.H.
+AU  - Li, Jin-Tao
+JO  - Computer Vision and Image Understanding
+VL  - 124
+SP  - 3
+EP  - 11
+PY  - 2014
+DA  - 2014/07/01/
+T2  - Large Scale Multimedia Semantic Indexing
+SN  - 1077-3142
+DO  - https://doi.org/10.1016/j.cviu.2014.01.011
+UR  - https://www.sciencedirect.com/science/article/pii/S1077314214000241
+KW  - Spectral hashing
+KW  - Sigmoid function
+KW  - Fourier function
+AB  - Spectral hashing (SpH) is an efficient and simple binary hashing method, which assumes that data are sampled from a multidimensional uniform distribution. However, this assumption is too restrictive in practice. In this paper we propose an improved method, fitted spectral hashing (FSpH), to relax this distribution assumption. Our work is based on the fact that one-dimensional data of any distribution could be mapped to a uniform distribution without changing the local neighbor relations among data items. We have found that this mapping on each PCA direction has certain regular pattern, and could be fitted well by S-curve function (Sigmoid function). With more parameters Fourier function also fits data well. Thus with Sigmoid function and Fourier function, we propose two binary hashing methods: SFSpH and FFSpH. Experiments show that our methods are efficient and outperform state-of-the-art methods.
+ER  - 
+
+TY  - JOUR
+T1  - Astor: Exploring the design space of generate-and-validate program repair beyond GenProg
+AU  - Martinez, Matias
+AU  - Monperrus, Martin
+JO  - Journal of Systems and Software
+VL  - 151
+SP  - 65
+EP  - 80
+PY  - 2019
+DA  - 2019/05/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2019.01.069
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121219300159
+KW  - Software Maintenance
+KW  - Automated Program Repair
+KW  - Software Testing
+KW  - Evaluation Frameworks
+KW  - Software Bugs
+KW  - Defects
+AB  - This article contributes to defining the design space of program repair. Repair approaches can be loosely characterized according to the main design philosophy, in particular “generate- and-validate” and synthesis-based approaches. Each of those repair approaches is a point in the design space of program repair. Our goal is to facilitate the design, development and evaluation of repair approaches by providing a framework that: a) contains components commonly present in most approaches, b) provides built-in implementations of existing repair approaches. This paper presents a Java framework named Astor that focuses on the design space of generate-and-validate repair approaches. The key novelty of Astor is to provides explicit extension points to explore the design space of program repair. Thanks to those extension points, researchers can both reuse existing program repair components and implement new ones. Astor includes 6 unique implementations of repair approaches in Java, including GenProg for Java called jGenProg. Researchers have already defined new approaches over Astor. The implementations of program repair approaches built already available in Astor are capable of repairing, in total, 98 real bugs from 5 large Java programs. Astor code is publicly available on Github: https://github.com/SpoonLabs/astor.
+ER  - 
+
+TY  - JOUR
+T1  - PostFinder: Mining Stack Overflow posts to support software developers
+AU  - Rubei, Riccardo
+AU  - Di Sipio, Claudio
+AU  - Nguyen, Phuong T.
+AU  - Di Rocco, Juri
+AU  - Di Ruscio, Davide
+JO  - Information and Software Technology
+VL  - 127
+SP  - 106367
+PY  - 2020
+DA  - 2020/11/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2020.106367
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584920301361
+KW  - Recommender systems
+KW  - Mining Stack Overflow posts
+KW  - Indexing posts
+AB  - Context – During the development of complex software systems, programmers look for external resources to understand better how to use specific APIs and to get advice related to their current tasks. Stack Overflow provides developers with a broader insight into API usage as well as useful code examples. Given the circumstances, tools and techniques for mining Stack Overflow are highly desirable. Objective – In this paper, we introduce PostFinder, an approach that analyzes the project under development to extract suitable context, and allows developers to retrieve messages from Stack Overflow being relevant to the API function calls that have already been invoked. Method – PostFinder augments posts with additional data to make them more exposed to queries. On the client side, it boosts the context code with various factors to construct a query containing information needed for matching against the stored indexes. Multiple facets of the data available are used to optimize the search process, with the ultimate aim of recommending highly relevant SO posts. Results – The approach has been validated utilizing a user study involving a group of 12 developers to evaluate 500 posts for 50 contexts. Experimental results indicate the suitability of PostFinder to recommend relevant Stack Overflow posts and concurrently show that the tool outperforms a well-established baseline. Conclusions – We conclude that PostFinder can be deployed to assist developers in selecting relevant Stack Overflow posts while they are programming as well as to replace the module for searching posts in a code-to-code search engine.
+ER  - 
+
+TY  - JOUR
+T1  - ReenRepair: Automatic and semantic equivalent repair of reentrancy in smart contracts
+AU  - Huang, Ruiyao
+AU  - Shen, Qingni
+AU  - Wang, Yuchen
+AU  - Wu, Yiqi
+AU  - Wu, Zhonghai
+AU  - Luo, Xiapu
+AU  - Ruan, Anbang
+JO  - Journal of Systems and Software
+VL  - 216
+SP  - 112107
+PY  - 2024
+DA  - 2024/10/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2024.112107
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121224001523
+KW  - Smart contracts
+KW  - Reentrancy
+KW  - Program repair
+KW  - Template-based repair
+KW  - Semantics
+AB  - Reentrancy, the most notorious vulnerability in smart contracts, has attracted extensive attention. To eliminate reentrancy before deploying contracts, there is a need to locate and repair the contracts. However, existing tools suffer from false positive localization, original semantics destruction, and high gas overhead. In this work, we propose a template-based gas-optimized reentrancy repair method with semantic maintenance. We avoid false positive locations from verifying the attack’s effectiveness, using connectivity and read–write dependencies. We design the semantic equivalence check algorithm based on the def-use chain. We optimize the lock and reordering templates for reentrancy repair and add semantic maintenance operations. We implement our tool, ReenRepair, and compare it with two state-of-the-art detection tools and two repair tools. The results show that ReenRepair yields good location precision, the highest repair rate, and the lowest gas overhead. All semantic changes caused by lock and 89.66% of semantic changes caused by reordering are successfully maintained.
+ER  - 
+
+TY  - JOUR
+T1  - Applying short text topic models to instant messaging communication of software developers
+AU  - Silva, Camila Costa
+AU  - Galster, Matthias
+AU  - Gilson, Fabian
+JO  - Journal of Systems and Software
+VL  - 216
+SP  - 112111
+PY  - 2024
+DA  - 2024/10/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2024.112111
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121224001560
+KW  - Short text topic modeling
+KW  - Instant messaging
+KW  - Topic coherence
+KW  - Word intrusion
+KW  - Topic intrusion
+KW  - Topic naming
+AB  - When modeling topics from chat messages of developer instant messaging communication, individual chat messages are short text documents. Our study aims at understanding how short text topic models perform with conversations from developer instant messaging. We applied four models to nine Gitter chat rooms (with sizes ranging from ≈100 to ≈160,000 messages). To assess the quality of topics and identify the best performing models, we compared topics based on four metrics for topic coherence. Furthermore, for a subset of Gitter chat rooms we used two human-based assessments: intrusion tasks with 18 experts analyzing 40 topics each, and topic naming (assigning a name to a topic that summarizes its main concept) with eight additional experts naming 60 topics each. Models performed differently in terms of coherence metrics and human assessment depending on the corpus (small, medium or large chat room). Our findings offer recommendations for the selection and use of short text topic models with developer chat messages based on characteristics of models and their performance with different sizes of corpora, and based on different strategies to assess topic quality.
+ER  - 
+
+TY  - JOUR
+T1  - Mining API usage scenarios from stack overflow
+AU  - Uddin, Gias
+AU  - Khomh, Foutse
+AU  - Roy, Chanchal K
+JO  - Information and Software Technology
+VL  - 122
+SP  - 106277
+PY  - 2020
+DA  - 2020/06/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2020.106277
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584920300276
+KW  - API
+KW  - Mining
+KW  - Usage
+KW  - Documentation
+AB  - Context
+APIs play a central role in software development. The seminal research of Carroll et al. [15] on minimal manual and subsequent studies by Shull et al. [79] showed that developers prefer task-based API documentation instead of traditional hierarchical official documentation (e.g., Javadoc). The Q&A format in Stack Overflow offers developers an interface to ask and answer questions related to their development tasks.
+Objective
+With a view to produce API documentation, we study automated techniques to mine API usage scenarios from Stack Overflow.
+Method
+We propose a framework to mine API usage scenarios from Stack Overflow. Each task consists of a code example, the task description, and the reactions of developers towards the code example. First, we present an algorithm to automatically link a code example in a forum post to an API mentioned in the textual contents of the forum post. Second, we generate a natural language description of the task by summarizing the discussions around the code example. Third, we automatically associate developers reactions (i.e., positive and negative opinions) towards the code example to offer information about code quality.
+Results
+We evaluate the algorithms using three benchmarks. We compared the algorithms against seven baselines. Our algorithms outperformed each baseline. We developed an online tool by automatically mining API usage scenarios from Stack Overflow. A user study of 31 software developers shows that the participants preferred the mined usage scenarios in Opiner over API official documentation. The tool is available online at: http://opiner.polymtl.ca/.
+Conclusion
+With a view to produce API documentation, we propose a framework to automatically mine API usage scenarios from Stack Overflow, supported by three novel algorithms. We evaluated the algorithms against a total of eight state of the art baselines. We implement and deploy the framework in our proof-of-concept online tool, Opiner.
+ER  - 
+
+TY  - JOUR
+T1  - How developers perceive smells in source code: A replicated study
+AU  - Taibi, Davide
+AU  - Janes, Andrea
+AU  - Lenarduzzi, Valentina
+JO  - Information and Software Technology
+VL  - 92
+SP  - 223
+EP  - 235
+PY  - 2017
+DA  - 2017/12/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2017.08.008
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584916304128
+KW  - Software maintenance
+KW  - Code smells
+KW  - Bad smells
+KW  - Antipatterns
+KW  - Refactoring
+AB  - Context. In recent years, smells, also referred to as bad smells, have gained popularity among developers. However, it is still not clear how harmful they are perceived from the developers’ point of view. Many developers talk about them, but only few know what they really are, and even fewer really take care of them in their source code. Objective. The goal of this work is to understand the perceived criticality of code smells both in theory, when reading their description, and in practice. Method. We executed an empirical study as a differentiated external replication of two previous studies. The studies were conducted as surveys involving only highly experienced developers (63 in the first study and 41 in the second one). First the perceived criticality was analyzed by proposing the description of the smells, then different pieces of code infected by the smells were proposed, and finally their ability to identify the smells in the analyzed code was tested. Results. According to our knowledge, this is the largest study so far investigating the perception of code smells with professional software developers. The results show that developers are very concerned about code smells in theory, nearly always considering them as harmful or very harmful (17 out of 23 smells). However, when they were asked to analyze an infected piece of code, only few infected classes were considered harmful and even fewer were considered harmful because of the smell. Conclusions. The results confirm our initial hypotheses that code smells are perceived as more critical in theory but not as critical in practice.
+ER  - 
+
+TY  - JOUR
+T1  - Tool or Toy: Are SCA tools ready for challenging scenarios?
+AU  - Shu, Congyan
+AU  - Chen, Wentao
+AU  - Fan, Guisheng
+AU  - Yu, Huiqun
+AU  - Huang, Zijie
+AU  - Liang, Yuguo
+JO  - Computers & Security
+VL  - 158
+SP  - 104624
+PY  - 2025
+DA  - 2025/11/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2025.104624
+UR  - https://www.sciencedirect.com/science/article/pii/S016740482500313X
+KW  - Software Composition Analysis (SCA)
+KW  - Open source software governance
+KW  - Supply chain security
+KW  - Tool evaluation model
+KW  - Dependency detection
+KW  - Vulnerability identification
+KW  - License recognition
+AB  - The widespread adoption of open-source software (OSS) has introduced new security challenges to the software supply chain. While existing studies confirm the basic capabilities of Software Composition Analysis (SCA) tools, such as vulnerability detection and dependency resolution. They often focus on single ecosystems or detection aspects. This limited scope overlooks real-world complexities, including multi-language ecosystems, source and binary dependencies, and adversarial threats. Without a comprehensive evaluation, SCA tools may perform well in controlled settings but struggle in more complex scenarios. To address this gap, this study proposes a evaluation framework centered on the core functionalities of SCA tools: dependency detection, vulnerability identification, and license inspection. It covers three key dimensions including multi-language ecosystems compatibility, build forms, and attack defense. Using standardized datasets and quantitative metrics, such as precision, recall, F1-score and standard deviation, we evaluate four representative SCA tools, including both open-source and commercial options. Results reveal significant limitations in binary dependencies, language coverage, and license consistency. SCA tools also face challenges in balancing precision, coverage and robustness. The study highlights systemic shortcomings in current SCA tools, revealing that many perform like limited-use toys under real-world conditions. It offers data-driven recommendations to guide the evolution of these tools into practical, reliable solutions for supply chain security governance.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 7 - Tools and Techniques for Analyzing Product and Process Data
+AU  - Spinellis, Diomidis
+A2  - Bird, Christian
+A2  - Menzies, Tim
+A2  - Zimmermann, Thomas
+BT  - The Art and Science of Analyzing Software Data
+PB  - Morgan Kaufmann
+CY  - Boston
+SP  - 161
+EP  - 212
+PY  - 2015
+DA  - 2015/01/01/
+SN  - 978-0-12-411519-4
+DO  - https://doi.org/10.1016/B978-0-12-411519-4.00007-0
+UR  - https://www.sciencedirect.com/science/article/pii/B9780124115194000070
+KW  - Repository mining
+KW  - Source code analysis
+KW  - Binary code analysis
+KW  - Visualization
+KW  - Unix toolkit
+AB  - The analysis of data from software products and their development process is tempting, but often non-trivial. A flexible, extensible, scalable, and efficient way for performing this analysis is through the use of line-oriented textual data streams, which are the lowest useful common denominator for many software analysis tasks. Using this technique, Unix tool-chest programs are combined into a pipeline that forms the pattern: fetching, selecting, processing, and summarizing. Product artifacts that can be handled in this way include source code (using heuristics, lexical analysis, or full-blown parsing and semantic analysis) as well as compiled code, which spans assembly code, machine code, byte code, and libraries. On the process front, data that can be analyzed includes configuration management metadata, time series snapshots, and checked repositories. The resulting data can then be visualized as graphs, diagrams, charts, and maps.
+ER  - 
+
+TY  - JOUR
+T1  - A medical image retrieval method based on texture block coding tree
+AU  - Li, Wenbo
+AU  - Pan, Haiwei
+AU  - Li, Pengyuan
+AU  - Xie, Xiaoqin
+AU  - Zhang, Zhiqiang
+JO  - Signal Processing: Image Communication
+VL  - 59
+SP  - 131
+EP  - 139
+PY  - 2017
+DA  - 2017/11/01/
+SN  - 0923-5965
+DO  - https://doi.org/10.1016/j.image.2017.06.013
+UR  - https://www.sciencedirect.com/science/article/pii/S0923596517301200
+KW  - Content-based image retrieval (CBIR)
+KW  - Texture block coding
+KW  - Image processing
+KW  - Medical image
+AB  - Content-based medical image retrieval (CBMIR) has been widely studied for computer aided diagnosis. Accurate and comprehensive retrieval results are effective to facilitate diagnosis and treatment. Texture is one of the most important features used in CBMIR. Most of existing methods utilize the distances between matching point pairs for texture similarity measurement. However, the distance based similarity measurements are of low tolerance to slight texture shifts, which result in an excessive sensitivity. Furthermore, with the increase of the number of texture points, their time complexity is in explosive growth. In this paper, a new medical image retrieval model is presented based on an iterative texture block coding tree. The corresponding methods for coarse-grained and fine-grained similarity matching are also proposed. Moreover, a multi-level index structure is designed to enhance the retrieval efficiency. Experimental results show that, our methods are of high efficiency and appropriate tolerance on slight shifts, and achieve a relative better retrieval performance in comparison of other existing methods.
+ER  - 
+
+TY  - JOUR
+T1  - Service-oriented decomposition and verification of hybrid system models using feature models and contracts
+AU  - Liebrenz, Timm
+AU  - Herber, Paula
+AU  - Glesner, Sabine
+JO  - Science of Computer Programming
+VL  - 211
+SP  - 102694
+PY  - 2021
+DA  - 2021/11/01/
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2021.102694
+UR  - https://www.sciencedirect.com/science/article/pii/S0167642321000873
+KW  - Hybrid systems
+KW  - Compositional verification
+KW  - Theorem proving
+KW  - Model-driven development
+AB  - The design of fault-free hybrid control systems, which combine discrete and continuous behavior, is a challenging task. Their hybrid behavior and further factors make their design and verification challenging: These systems can consist of multiple interacting services, and commonly used design languages, like MATLAB/Simulink do not directly allow for the verification of hybrid behavior. Furthermore, services can be reused in new system designs and sometimes require changes in their structure to fit to the new context. By providing hybrid contracts, which formally define the interface behavior of hybrid system services in differential dynamic logic (dL), and providing a decomposition technique, we enable compositional verification of Simulink models with interacting services. This enables us to use the interactive theorem prover KeYmaera X to prove the correctness of hybrid control systems modeled in Simulink. With the inclusion of feature modeling in the design process and the creation of hybrid contracts, we are able to capture a wider range of behavior, while still enabling the use of formal interface description in the verification. We demonstrate the applicability of our approach with a temperature control system and an automotive industrial case study.
+ER  - 
+
+TY  - JOUR
+T1  - Decoding Cybervetting Through the Lens of Information Management:
+AU  - Albishri, Norah
+AU  - Chotia, Varun
+AU  - Galgotia, Aradhana
+AU  - Sahore, Nidhi
+AU  - Felicián, Pap Martin
+JO  - Journal of Global Information Management
+VL  - 33
+IS  - 1
+PY  - 2025
+DA  - 2025/01/16/
+SN  - 1062-7375
+DO  - https://doi.org/10.4018/JGIM.387413
+UR  - https://www.sciencedirect.com/science/article/pii/S1062737525000721
+KW  - Cybervetting
+KW  - Talent Acquisition
+KW  - Personnel Selection
+KW  - Thematic Analysis
+AB  - ABSTRACT
+Cybervetting practices are witnessing an exponential increase in its application across industries, however, the scholarly literature on the concept is limited. The present qualitative study seeks to synthesize the definition and concept of cybervetting in the talent acquisition landscape. There is limited holistic understanding about the cybervetting process model and its various stages followed by organizations. Further, the study seeks to identify from recruiters the kind of information extracted from the Internet and social media platforms and the consequent positive and negative cues inferred to assess the suitability of job seekers. To address these issues, a longitudinal qualitative study was undertaken, involving two waves of data collection from recruiters (HR professionals) to understand these dynamics.
+ER  - 
+
+TY  - JOUR
+T1  - State of the practice for mesh generation and mesh processing software
+AU  - Spencer Smith, W.
+AU  - Adam Lazzarato, D.
+AU  - Carette, Jacques
+JO  - Advances in Engineering Software
+VL  - 100
+SP  - 53
+EP  - 71
+PY  - 2016
+DA  - 2016/10/01/
+SN  - 0965-9978
+DO  - https://doi.org/10.1016/j.advengsoft.2016.06.008
+UR  - https://www.sciencedirect.com/science/article/pii/S0965997816301296
+KW  - Mesh generation
+KW  - Scientific computing
+KW  - Software engineering
+KW  - Software quality
+KW  - Analytic hierarchy process
+AB  - We analyze the state of development practices for Mesh Generation and Mesh Processing (MGMP) software by comparing 27 MGMP projects. The analysis employs a reproducible method based on a grading template of 56 questions covering 13 software qualities. The software is ranked using the Analytic Hierarchy Process (AHP), a multicriteria decision making method appropriate for cases with a mix of qualitative and quantitative factors. The results reveal concerns regarding the maintainability, usability, reusability and performance of some MGMP software. Five recommendations are presented as feedback to the MGMP community: (i) Use an issue tracker for bug management and support requests. (ii) Document performance measures. (iii) Increase the use of libraries to promote software re-use to avoid “re-inventing the wheel.” (iv) Improve reproducibility by recording the set up details for the development and testing environments. (v) Improve confidence in correctness through requirements specification, formal specification languages, and automated testing.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 6 - Hierarchy Smells
+AU  - Suryanarayana, Girish
+AU  - Samarthyam, Ganesh
+AU  - Sharma, Tushar
+A2  - Suryanarayana, Girish
+A2  - Samarthyam, Ganesh
+A2  - Sharma, Tushar
+BT  - Refactoring for Software Design Smells
+PB  - Morgan Kaufmann
+CY  - Boston
+SP  - 123
+EP  - 192
+PY  - 2015
+DA  - 2015/01/01/
+SN  - 978-0-12-801397-7
+DO  - https://doi.org/10.1016/B978-0-12-801397-7.00006-0
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128013977000060
+KW  - Broken Hierarchy
+KW  - Cyclic Hierarchy
+KW  - Deep Hierarchy
+KW  - Enabling techniques for hierarchy
+KW  - Hierarchy principle
+KW  - Missing Hierarchy
+KW  - Multipath Hierarchy
+KW  - Rebellious Hierarchy
+KW  - Speculative Hierarchy
+KW  - Unfactored Hierarchy
+KW  - Unnecessary Hierarchy
+KW  - Wide Hierarchy
+AB  - A hierarchical organization of entities offers a powerful means to deal with complex relationships among real-world entities; it helps one to order the entities, deal with similarities and differences, and think in terms of generalizations and specializations. This chapter discusses the principle of hierarchy and key enabling techniques (i.e., apply meaningful classification, apply meaningful generalization, ensure substitutability, avoid redundant paths, and ensure proper ordering) that allow us to apply the principle of hierarchy in software design. This is followed by a detailed description of the following design smells that result from the violation of the principle of hierarchy: Missing Hierarchy, Unnecessary Hierarchy, Unfactored Hierarchy, Wide Hierarchy, Speculative Hierarchy, Deep Hierarchy, Rebellious Hierarchy, Broken Hierarchy, Multipath Hierarchy, and Cyclic Hierarchy.
+ER  - 
+
+TY  - JOUR
+T1  - Three decades of software reference architectures: A systematic mapping study
+AU  - Garcés, Lina
+AU  - Martínez-Fernández, Silverio
+AU  - Oliveira, Lucas
+AU  - Valle, Pedro
+AU  - Ayala, Claudia
+AU  - Franch, Xavier
+AU  - Nakagawa, Elisa Yumi
+JO  - Journal of Systems and Software
+VL  - 179
+SP  - 111004
+PY  - 2021
+DA  - 2021/09/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2021.111004
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121221001011
+KW  - Software architecture
+KW  - Reference architecture
+KW  - Systematic mapping
+KW  - Secondary study
+AB  - Software reference architectures have played an essential role in software systems development due to the possibility of knowledge reuse. Although increasingly adopted by industry, these architectures are not yet completely understood. This work presents a panorama on existing software reference architectures, characterizing them according to their context, goals, perspectives, application domains, design approaches, and maturity, as well as the industry involvement for their construction. For this, we planned and conducted a systematic mapping study. During last decade, the number of reference architectures in very diverse application domains has increased, resulting from efforts of industry, academia, and through their collaborations. Academic reference architectures are oriented to facilitate the reuse of architectural and domain knowledge. The industry has focused on architectures for standardization with certain maturity level. However, the great amount of architectures studied in this work have been designed without following a systematic process, and they lack the maturity to be used in real software projects. Further investigations can be oriented to gathering empirical evidences, from different sources than academic data libraries, that allow to understand how references architectures have been constructed, utilized, and maintained during the whole software life-cycle.
+ER  - 
+
+TY  - JOUR
+T1  - BRAM-based function reuse for multi-core architectures in FPGAs
+AU  - Becker, Pedro H. Exenberger
+AU  - Sartor, Anderson L.
+AU  - Brandalero, Marcelo
+AU  - Schneider Beck, Antonio C.
+JO  - Microprocessors and Microsystems
+VL  - 63
+SP  - 237
+EP  - 248
+PY  - 2018
+DA  - 2018/11/01/
+SN  - 0141-9331
+DO  - https://doi.org/10.1016/j.micpro.2018.09.007
+UR  - https://www.sciencedirect.com/science/article/pii/S014193311830156X
+KW  - Function-reuse
+KW  - Soft-processors
+KW  - Multi-core architectures
+KW  - FPGA
+AB  - Modern processors contain several specific hardware modules and multiple cores to ensure performance for a wide range of applications. In this context, FPGAs are frequently used as the implementation platform, since they offer architecture customization and fast time-to-market. However, many of them may not have the needed resources to implement all the necessary features, because of costs or complexity of the system to be implemented. When some needed functionalities do not fit in the target, they must be mapped into the much slower software domain. In this work, we exploit the fact these designs usually underuse their available BRAMs and propose a low-cost hardware-based function reuse mechanism for FPGAs, recovering some of the performance lost from the software part of applications that could not be implemented in hardware logic, with minimal impact on LUT usage. This is achieved by saving the inputs and outputs of the most frequently executed functions in a BRAM-based reuse table, so the next function executions with the same arguments can be skipped. This mechanism supports both precise and approximate modes and is evaluated with a 4-issue VLIW processor implemented in HDL, also considering a multi-core environment. Precise reuse, in single and multi-core scenarios, is assessed by running applications that use a software library to emulate floating point operations. Approximate reuse is evaluated over a single-core image-processing application that tolerates a certain level of error. Our scheme achieves 1.39 ×  geomean speedup in the precise single-core, while the multi-core case demonstrates application improvements from 1.25 ×  to 1.9 ×  when we start sharing the reuse table. In the approximate scenario, we achieve 1.52 ×  speedup with less than 10% error.
+ER  - 
+
+TY  - JOUR
+T1  - An empirical study of problems and evaluation of IoT malware classification label sources
+AU  - Lei, Tianwei
+AU  - Xue, Jingfeng
+AU  - Wang, Yong
+AU  - Baker, Thar
+AU  - Niu, Zequn
+JO  - Journal of King Saud University - Computer and Information Sciences
+VL  - 36
+IS  - 1
+SP  - 101898
+PY  - 2024
+DA  - 2024/01/01/
+SN  - 1319-1578
+DO  - https://doi.org/10.1016/j.jksuci.2023.101898
+UR  - https://www.sciencedirect.com/science/article/pii/S1319157823004524
+KW  - Malware classification
+KW  - Malware label
+KW  - IoT malware analysis
+KW  - Anti-Virus engine label
+KW  - Label tool
+AB  - With the proliferation of malware on IoT devices, research on IoT malicious code has also become more mature. Most studies use learning models to detect or classify malware. Therefore, ensuring high-quality labels for malware samples is crucial to maintaining research accuracy. Researchers typically submit malware samples to Anti-Virus (AV) engines to obtain labels, but different engines have varying rules for detecting maliciousness and variants. This study aims to improve future IoT malware research accuracy by investigating label quality. We address three label-related issues, including Anti-Virus detection technology, naming rules, and label expiration. Additionally, we examine multiple sources of malware labels, including 63 studies on IoT, Windows, and Android malware, as well as commonly used tools such as AVClass and Anti-Virus engines. To evaluate and recommend label sources, we construct classification models using an IoT malware dataset obtained from VirusShare, which is labeled with common tools and Anti-Virus engines and classified based on ELF features. For family classification, we investigate four methods and tools, and for variant hierarchy classification, we compare label overlaps with sample clustering from 12 Anti-Virus engines. Based on our findings, we recommend AVClass for obtaining labels for IoT family classification. For small-scale malware families at the variant level, we recommend using the labels from Ad-Aware, BitDefender, and Emsisoft engines. For large-scale malware families, we advise employing labels from Jiangmin, NANO-Antivirus, and Avira engines, serving as a valuable guide for future IoT malware research.
+ER  - 
+
+TY  - JOUR
+T1  - A taxonomy of IoT firmware security and principal firmware analysis techniques
+AU  - Nadir, Ibrahim
+AU  - Mahmood, Haroon
+AU  - Asadullah, Ghalib
+JO  - International Journal of Critical Infrastructure Protection
+VL  - 38
+SP  - 100552
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 1874-5482
+DO  - https://doi.org/10.1016/j.ijcip.2022.100552
+UR  - https://www.sciencedirect.com/science/article/pii/S1874548222000373
+KW  - IoT
+KW  - IoT security
+KW  - IoT firmware
+KW  - Firmware analysis
+KW  - Firmware security
+KW  - Firmware reverse-engineering
+AB  - Internet of Things (IoT) has come a long way since its inception. However, the standardization process in IoT systems for a secure IoT solution is still in its early days. Numerous quality review articles have been contributed by researchers on existing frameworks, architectures, as well as the threats to IoT on different layers. However, most of the existing work neglects the security aspects of firmware in the IoT ecosystem. As such, there is a lack of comprehensive survey on IoT firmware security that highlights critical reasons for firmware insecurity in IoT, lists vulnerabilities, and perform an in-depth review of the principal analysis techniques. This article aims to fill that gap by delivering, to the best of our knowledge, the first comprehensive review article of the firmware (in)security of IoT devices. Starting by highlighting the importance of firmware security, this research work recognizes critical reasons behind the insecurity of firmware by discussing technical, commercial, standardization, and researching aspects. In particular, the scope, evolution, and internals of IoT firmware along with their security implications are discussed. Furthermore, a taxonomic classification of IoT firmware vulnerabilities has been presented. We also discuss complications that hinder the detection of firmware vulnerabilities before doing a detailed analysis of existing vulnerability assessment tools and techniques. A comparative analysis of the principal analysis techniques is provided in terms of the vulnerabilities they discover, the methodology they employ, and the platform and/or architectures they support. Towards the end, some key research issues have been identified to encourage and facilitate research in the firmware security domain of IoT. Finally, some recommendations have been provided for the IoT device vendors, developers, and integrators.
+ER  - 
+
+TY  - JOUR
+T1  - Improving custom-tailored variability mining using outlier and cluster detection
+AU  - Wille, David
+AU  - Babur, Önder
+AU  - Cleophas, Loek
+AU  - Seidl, Christoph
+AU  - van den Brand, Mark
+AU  - Schaefer, Ina
+JO  - Science of Computer Programming
+VL  - 163
+SP  - 62
+EP  - 84
+PY  - 2018
+DA  - 2018/10/01/
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2018.04.002
+UR  - https://www.sciencedirect.com/science/article/pii/S0167642318301382
+KW  - Variability mining
+KW  - Block-based language
+KW  - Outlier and cluster detection
+KW  - Conceptual framework
+KW  - Clone-and-own
+AB  - To satisfy demand for customized software solutions, companies commonly use so-called clone-and-own approaches to reuse functionality by copying existing realization artifacts and modifying them to create new product variants. Lacking clear documentation about the variability relations (i.e., the common and varying parts), the resulting variants have to be developed, maintained and evolved in isolation. In previous work, we introduced a semi-automatic mining algorithm allowing custom-tailored identification of distinct variability relations for block-based model variants (e.g., MATLAB/Simulink models or statecharts) using user-adjustable metrics. However, variants completely unrelated with other variants (i.e., outliers) can negatively influence the usefulness of the generated variability relations for developers maintaining the variants (e.g., erroneous relations might be identified). In addition, splitting the compared models into smaller sets (i.e., clusters) can be sensible to provide developers separate view points on different variable system features. In further previous work, we proposed statistical clustering capable of identifying such outliers and clusters. The contribution of this paper is twofold. First, we present guidelines and a generic implementation that both ease adaptation of our variability mining algorithm for new languages. Second, we integrate our clustering approach as a preprocessing step to the mining. This allows users to remove outliers prior to executing variability mining on suggested clusters. Using models from two industrial case studies, we show feasibility of the approach and discuss how our clustering can support our variability mining in identifying sensible variability information.
+ER  - 
+
+TY  - JOUR
+T1  - Debugging and maintaining pragmatically reused test suites
+AU  - Makady, Soha
+AU  - Walker, Robert J.
+JO  - Information and Software Technology
+VL  - 102
+SP  - 6
+EP  - 29
+PY  - 2018
+DA  - 2018/10/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2018.05.001
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584917302872
+KW  - Pragmatic software reuse
+KW  - Test suite reuse
+KW  - Error detection
+KW  - Error repair
+KW  - Debugging
+KW  - Maintenance
+KW  - Semi-automatic
+KW  - Lightweight tool
+AB  - Context
+Pragmatic software reuse is a common activity in industry, involving the reuse of software artifacts not designed to anticipate that reuse.
+Objective
+There are two key issues in such tasks that have not been previously explored. (1) Subtle bugs can be inserted due to mistakes on the part of a developer performing the pragmatic reuse. The reused code, integrated in the target system, should be (re-)validated there. But it is not clear what validation strategies would be employed by professional developers, and which of these strategies would be most effective to detect and to repair these inserted bugs. (2) Although semi-automated reuse of the associated test suite has been previously proposed as a strategy to detect such inserted bugs, it is unknown if the reused test suite would be maintainable in practice and how its maintenance characteristics would compare against alternative strategies.
+Method
+We present two empirical studies with industrial developers to address these open issues.
+Results
+We find that industrial developers use a few strategies including test suite reuse, but that test suite reuse is more reliably effective at discovering and repairing bugs inserted during pragmatic reuse. We also find that, in general, semi-automatically reused test suites are slightly more maintainable than manually reused test suites, in pragmatic reuse scenarios; specific situations can vary wildly however. Participants suggested specific extensions to tool support for semi-automated reuse of test suites.
+Conclusions
+While various validation strategies are employed by industrial developers in the context of pragmatic reuse, none is as reliable and effective as test case reuse at discovering and repairing bugs inserted during pragmatic reuse. Despite the fact that semi-automatically reused test cases contain non-trivial adaptive code, their maintainability is equivalent to or exceeds that of manually reused test suites. The approach could be improved, however, by adopting the suggestions of our participants to increase usability.
+ER  - 
+
+TY  - JOUR
+T1  - What happened to my application? Helping end users comprehend evolution through variation management
+AU  - Kuttal, Sandeep Kaur
+AU  - Sarma, Anita
+AU  - Rothermel, Gregg
+AU  - Wang, Zhendong
+JO  - Information and Software Technology
+VL  - 103
+SP  - 55
+EP  - 74
+PY  - 2018
+DA  - 2018/11/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2018.06.008
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584918301198
+KW  - End-user programming
+KW  - End-user software engineering
+KW  - App inventor
+KW  - Variation management
+AB  - Context: Millions of end users are creating software applications. These end users typically do not have clear requirements in mind; instead, they debug their programs into existence and reuse their own or other persons’ code. These behaviors often result in the creation of numerous variants of programs. Current end-user programming environments do not provide support for managing such variants. Objective: We wish to understand the variant creation behavior of end user programmers. Based on this understanding we wish to develop an automated system to help end user programmers efficiently manage variants. Method: We conducted an on-line survey to understand when and how end-user programmers create program variants and how they manage them. Our 124 survey respondents were recruited via email from among non-computer science majors who had taken at least one course in the computer science department at our university; the respondents were involved in the Engineering, Sciences, Arts, and Management fields. Based on the results of this survey we identified a set of design requirements for providing variation management support for end users. We implemented variation management support in App Inventor – a drag and drop programming environment for creating mobile applications. Our support, AppInventorHelper, is meant to help end-user programmers visualize the provenance of and relationships among variants. We conducted a think-aloud study with 10 participants to evaluate the usability of AppInventorHelper. The participants were selected on a first-come, first-served basis from those who responded to our recruitment email sent to list-servers. They were all end users majoring in electrical engineering, mechanical engineering, or physics. None had formal training in software engineering methods, but all had some experience with visual programming languages. Results: Our (user study) results indicate that AppInventorHelper can help end users navigate through variants and find variants that could be utilized cost-effectively as examples or actual code upon which to build new applications. For example, in one of our empirical studies end users explored variants of a paint application in order to find a variant that could easily be extended to incorporate a new feature. Conclusions: Our survey results show that end users do indeed reuse program variants and suggest that understanding the differences between variants is important. Further, end users prefer running code and looking at outputs, accessing source code and meta information such as filenames, referring to the creation and update dates of programs, and having information on the authors of code. When selecting variants users prefer to look at their major features such as correctness, similarity and authorship information. End users rely primarily on memory to track changes. They seldom make use of online or configuration management tools. Hence, integrated domain-specific variation management tools like AppInventorHelper can significantly help improve users’ interactions with the system. A key contribution of our work is a set of design requirements for end-user programming environments that facilitate the management and understanding of the provenance of program variants.
+ER  - 
+
+TY  - JOUR
+T1  - Feature-oriented contract composition
+AU  - Thüm, Thomas
+AU  - Knüppel, Alexander
+AU  - Krüger, Stefan
+AU  - Bolle, Stefanie
+AU  - Schaefer, Ina
+JO  - Journal of Systems and Software
+VL  - 152
+SP  - 83
+EP  - 107
+PY  - 2019
+DA  - 2019/06/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2019.01.044
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121219300044
+KW  - Feature-oriented programming
+KW  - Software product lines
+KW  - Design by contract
+KW  - Deductive verification
+KW  - Formal methods
+AB  - A software product line comprises a set of products that share a common code base, but vary in specific characteristics called features. Ideally, features of a product line are developed in isolation and composed subsequently. Product lines are increasingly used for safety–critical software, for which quality assurance becomes indispensable. While the verification of product lines gained considerable interest in research over the last decade, the subject of how to specify product lines is only covered rudimentarily. A challenge to overcome is composition; similar to inheritance in object-oriented programming, features of a product line may refine other features along with their specifications. To investigate how refinement and composition of specifications can be established, we derive a notion of feature-oriented contracts comprising preconditions, postconditions, and framing conditions of a method. We discuss six mechanisms to perform contract composition between original and refining contracts. Moreover, we identify and discuss desired properties for contract composition and evaluate which properties are established by which mechanism. Our three main insights are that (a) contract refinement is seldom but crucial, (b) the Liskov principle does not apply to features, and (c) it is sufficient to accommodate techniques from object-orientation in the contract-composition mechanisms for handling frame refinements.
+ER  - 
+
+TY  - JOUR
+T1  - A survey of android application and malware hardening
+AU  - Sihag, Vikas
+AU  - Vardhan, Manu
+AU  - Singh, Pradeep
+JO  - Computer Science Review
+VL  - 39
+SP  - 100365
+PY  - 2021
+DA  - 2021/02/01/
+SN  - 1574-0137
+DO  - https://doi.org/10.1016/j.cosrev.2021.100365
+UR  - https://www.sciencedirect.com/science/article/pii/S1574013721000058
+KW  - Android
+KW  - Malware analysis
+KW  - Code obfuscation
+KW  - Evasion techniques
+AB  - In the age of increasing mobile and smart connectivity, malware poses an ever evolving threat to individuals, societies and nations. Anti-malware companies are often the first and only line of defense for mobile users. Driven by economic benefits, quantity and complexity of Android malware are increasing, thus making them difficult to detect. Malware authors employ multiple techniques (e.g. code obfuscation, packaging and encryption) to evade static analysis (signature based) and dynamic analysis (behavior based) detection methods. In this article, we present an overview of Android and its state of the art security services. We then present an exhaustive and analytic taxonomy of Android malware hardening techniques available in the literature. Furthermore, we review and analyze the code obfuscation and preventive techniques used by malware to evade detection. Hardening mechanisms are also popular amongst application developers to fortify against reverse engineering. Based on our in-depth survey, we highlight the issues related to them and manifest future directions. We believe the need to examine the effectiveness and efficiency of hardening techniques and their combination.
+ER  - 
+
+TY  - JOUR
+T1  - Efficiently detecting structural design pattern instances based on ordered sequences
+AU  - Yu, Dongjin
+AU  - Zhang, Ping
+AU  - Yang, Jiazha
+AU  - Chen, Zhenli
+AU  - Liu, Chengfei
+AU  - Chen, Jie
+JO  - Journal of Systems and Software
+VL  - 142
+SP  - 35
+EP  - 56
+PY  - 2018
+DA  - 2018/08/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2018.04.015
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121218300670
+KW  - Design pattern
+KW  - Structural design pattern
+KW  - Design pattern discovering
+KW  - Directed sub-graph isomorphism
+KW  - Ordered sequence
+AB  - In software engineering, a design pattern is a general reusable solution to a commonly occurring problem within a given context in software design. Design patterns reveal much about the high-level abstract designs of software systems. Accurately discovering design pattern instances in software systems helps developers and maintainers to understand the original design and implementation, and to facilitate the re-development, upgrade and maintenance. In recent years, numerous approaches have been proposed to discover design pattern instances from system source code. Among them, many transform the source code and design patterns into graphs, and then discover the isomorphic sub-graphs of design patterns from the graph of software system. However, as testing sub-graph isomorphism is an NP-complete problem, those approaches usually fail to achieve satisfactory efficiency. On the other hand, a real time response of detecting pattern instance is in fact essential. To address this problem, we propose a novel efficient approach to detect structural design pattern instances based on directed sub-graph isomorphism. In particular, we put forward a well-designed search order, or Ordered Sequences, by which the candidate pattern instances can be rapidly detected. Because the Ordered Sequences guide the search process in such an order that the most representative classes are discovered first, a large number of irrelevant classes can be filtered out at early stage, which greatly reduces the search space. We employ our approach on four well-known open-source systems. The results of extensive experiments for discovering instances of all GoF structural design patterns verify that our approach obtains 100% recall and the high precision. In addition, the experiment conducted on two other large scale open-source projects indicates that our approach runs significantly faster than the compared approach.
+ER  - 
+
+TY  - JOUR
+T1  - Visualizing Schemes and Logics among Sentences in Paragraph
+AU  - Kushiro, Noriyuki
+AU  - Ogata, Yusuke
+AU  - Aoyama, Yusuke
+JO  - Procedia Computer Science
+VL  - 192
+SP  - 3030
+EP  - 3039
+PY  - 2021
+DA  - 2021/01/01/
+T2  - Knowledge-Based and Intelligent Information & Engineering Systems: Proceedings of the 25th International Conference KES2021
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2021.09.075
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050921018123
+KW  - Visualization of logical scheme of paragraph
+KW  - Support tools for test case design on natural language processing technology
+AB  - Authors have been developing algorithms to extract sentences including logical relation of “implication” from specification documents, and have generated executable test program for validating software modules with model checking techniques for years, so as to decrease manufacturing costs in times of system testing. The sentences including the relation “implication” are the key for test case design, because these are regarded as statements of reasonings in the system specifications. The reasoning requires premises, constraints and design rationales, to reinforce reasoning process. The premises, constraints and design rationales are utilized to define test parameters and their range of value in the context of test case design. The sentences corresponding to premises, constraints and design rationales are very likely to be deployed in the same paragraph, where the sentence involving “implication” is included. We tried to visualize logical relations among sentences in a paragraph by focusing the key sentence including the relation “implication (→)” to help test engineers grasp logical scheme of the paragraph at a glance with natural language processing technique. The algorithms and tools for formalizing sentences in natural language and visualizing logical relations among them were developed in the study and applied to visualizing logical scheme for 747 summaries in the technical papers for the validation.
+ER  - 
+
+TY  - JOUR
+T1  - A root privilege management scheme with revocable authorization for Android devices
+AU  - Tan, Yu-an
+AU  - Xue, Yuan
+AU  - Liang, Chen
+AU  - Zheng, Jun
+AU  - Zhang, Quanxin
+AU  - Zheng, Jiamin
+AU  - Li, Yuanzhang
+JO  - Journal of Network and Computer Applications
+VL  - 107
+SP  - 69
+EP  - 82
+PY  - 2018
+DA  - 2018/04/01/
+SN  - 1084-8045
+DO  - https://doi.org/10.1016/j.jnca.2018.01.011
+UR  - https://www.sciencedirect.com/science/article/pii/S1084804518300250
+KW  - Mobile cloud computing
+KW  - Android security
+KW  - Root privilege management
+KW  - Revocable authorization
+AB  - As a critical part in mobile cloud computing, the vulnerability of Android devices can directly affect the security of the mobile cloud. The unsecured Android can be potentially exploited by malwares to obtain the root privilege. Root privilege misuse is the critical issue for Android security, which breaks the integrity of Android security and rises the risk of permission escalation from malwares. The existing solutions still fail to balance the trade-off between the users desires on using root privilege and the Android security, which lays risks in leading to the root privilege misuse. To address this issue, a root privilege management scheme named Root Privilege Manager (RPM) is proposed, which adopts the root privilege access control to guarantee the exclusive root access opportunity of the authenticated apps. RPM verifies the authorization and integrity of root requesting apps based on the extracted authorization files during app installation, and then root access management controls the granting of root privilege based on the authenticated results. In this way, the end users are free from the embarrassment of appropriate decision-making while confront root access management. The prototype of RPM is implemented to evaluate its effectiveness, efficiency and performance. The experiments show RPM can effectively control the granting of root privilege and the time consumption in root access management is increased by 0.21%–0.94% respectively compared with the user management.
+ER  - 
+
+TY  - JOUR
+T1  - A survey of DeFi security: Challenges and opportunities
+AU  - Li, Wenkai
+AU  - Bu, Jiuyang
+AU  - Li, Xiaoqi
+AU  - Peng, Hongli
+AU  - Niu, Yuanzheng
+AU  - Zhang, Yuqing
+JO  - Journal of King Saud University - Computer and Information Sciences
+VL  - 34
+IS  - 10, Part B
+SP  - 10378
+EP  - 10404
+PY  - 2022
+DA  - 2022/11/01/
+SN  - 1319-1578
+DO  - https://doi.org/10.1016/j.jksuci.2022.10.028
+UR  - https://www.sciencedirect.com/science/article/pii/S1319157822003792
+KW  - Blockchain
+KW  - Cryptocurrency
+KW  - Decentralized finance
+KW  - Smart contract
+AB  - DeFi, or Decentralized Finance, is based on a distributed ledger called blockchain technology. Using blockchain, DeFi may customize the execution of predetermined operations between parties. The DeFi system use blockchain technology to execute user transactions, such as lending and exchanging. The total value locked in DeFi decreased from $200 billion in April 2022 to $80 billion in July 2022, indicating that security in this area remained problematic. In this paper, we address the deficiency in DeFi security studies. To our best knowledge, our paper is the first to make a systematic analysis of DeFi security. First, we summarize the DeFi-related vulnerabilities in each blockchain layer. Additionally, application-level vulnerabilities are also analyzed. Then we classify and analyze real-world DeFi attacks based on the principles that correlate to the vulnerabilities. In addition, we collect optimization strategies from the data, network, consensus, smart contract, and application layers. And then, we describe the weaknesses and technical approaches they address. On the basis of this comprehensive analysis, we summarize several challenges and possible future directions in DeFi to offer ideas for further research.
+ER  - 
+
+TY  - JOUR
+T1  - A domain-specific language for model mutation and its application to the automated generation of exercises
+AU  - Gómez-Abajo, Pablo
+AU  - Guerra, Esther
+AU  - Lara, Juan de
+JO  - Computer Languages, Systems & Structures
+VL  - 49
+SP  - 152
+EP  - 173
+PY  - 2017
+DA  - 2017/09/01/
+SN  - 1477-8424
+DO  - https://doi.org/10.1016/j.cl.2016.11.001
+UR  - https://www.sciencedirect.com/science/article/pii/S147784241630094X
+KW  - Model-Driven Engineering
+KW  - Domain-Specific Languages
+KW  - Model mutation
+KW  - Education
+KW  - Automatic exercise generation and correction
+AB  - Model-Driven Engineering (MDE) is a software engineering paradigm that uses models as main assets in all development phases. While many languages for model manipulation exist (e.g., for model transformation or code generation), there is a lack of frameworks to define and apply model mutations. A model mutant is a variation of an original model, created by the application of specific model mutation operations. Model mutation has many applications, for instance, in the areas of model transformation testing, model-based testing or education. In this paper, we present a domain-specific language called Wodel for the specification and generation of model mutants. Wodel is domain-independent, as it can be used to generate mutants of models conformant to arbitrary meta-models. Its development environment is extensible, permitting the incorporation of post-processors for different applications. In particular, we describe Wodel-Edu, a post-processing extension directed to the automated generation of exercises for particular domains and their automated correction. We show the application of Wodel-Edu to the generation of exercises for deterministic automata, and report on an evaluation of the quality of the generated exercises, obtaining overall good results.
+ER  - 
+
+TY  - JOUR
+T1  - Translation from layout-based to visual android test scripts: An empirical evaluation
+AU  - Coppola, Riccardo
+AU  - Ardito, Luca
+AU  - Torchiano, Marco
+AU  - Alégroth, Emil
+JO  - Journal of Systems and Software
+VL  - 171
+SP  - 110845
+PY  - 2021
+DA  - 2021/01/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2020.110845
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121220302351
+KW  - GUI testing
+KW  - Mobile testing
+KW  - Empirical software engineering
+KW  - Software validation
+AB  - Mobile GUI tests can be classified as layout-based – i.e. using GUI properties as locators – or Visual – i.e. using widgets’ screen captures as locators –. Visual test scripts require significant maintenance efforts to be kept aligned with the tested application as it evolves or it is ported to different devices. This work aims to conceptualize a translation-based approach to automatically derive Visual tests from existing layout-based counterparts or repair them when graphical changes occur, and to develop a tool that implements and validates the approach. We present TOGGLE, a tool that translates Espresso layout-based tests for Android apps to Visual tests that conform to either SikuliX, EyeAutomate, or a combination of the two tools’ syntax. An experiment is conducted to measure the precision of the translation approach, which is evaluated on maintenance tasks triggered by graphical changes due to device diversity. Our results demonstrate the feasibility of a translation-based approach, show that script portability to different devices is improved (from 32% to 93%), and indicate that translation can repair up to 90% of Visual locators in failing tests. GUI test translation mitigates challenges with Visual tests like maintenance effort and portability, enabling their wider use in industrial practice.
+ER  - 
+
+TY  - JOUR
+T1  - Grammar Zoo: A corpus of experimental grammarware
+AU  - Zaytsev, Vadim
+JO  - Science of Computer Programming
+VL  - 98
+SP  - 28
+EP  - 51
+PY  - 2015
+DA  - 2015/02/01/
+T2  - Fifth issue of Experimental Software and Toolkits (EST): A special issue on Academics Modelling with Eclipse (ACME2012)
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2014.07.010
+UR  - https://www.sciencedirect.com/science/article/pii/S0167642314003347
+KW  - Grammarware engineering
+KW  - Grammar recovery
+KW  - Experimental infrastructure
+KW  - Curated corpus
+AB  - In this paper we describe composition of a corpus of grammars in a broad sense in order to enable reuse of knowledge accumulated in the field of grammarware engineering. The Grammar Zoo displays the results of grammar hunting for big grammars of mainstream languages, as well as collecting grammars of smaller DSLs and extracting grammatical knowledge from other places. It is already operational and publicly supplies its users with grammars that have been recovered from different sources of grammar knowledge, varying from official language standards to community-created wiki pages. We summarise recent achievements in the discipline of grammarware engineering, that made the creation of such a corpus possible. We also describe in detail the technology that is used to build and extend such a corpus. The current contents of the Grammar Zoo are listed, as well as some possible future uses for them.
+ER  - 
+
+TY  - JOUR
+T1  - Efficient refactoring scheduling based on partial order reduction
+AU  - Morales, Rodrigo
+AU  - Chicano, Francisco
+AU  - Khomh, Foutse
+AU  - Antoniol, Giuliano
+JO  - Journal of Systems and Software
+VL  - 145
+SP  - 25
+EP  - 51
+PY  - 2018
+DA  - 2018/11/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2018.07.076
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121218301523
+KW  - Software refactoring
+KW  - Refactoring schedule
+KW  - Anti-patterns
+KW  - Design quality
+KW  - Ant colony optimization
+KW  - Genetic algorithm
+AB  - Anti-patterns are poor solutions to design problems that make software systems hard to understand and to extend. Components involved in anti-patterns are reported to be consistently related to high changes and faults rates. Developers are advised to perform refactoring to remove anti-patterns, and consequently improve software design quality and reliability. However, since the number of anti-patterns in a system can be very large, the process of manual refactoring can be overwhelming. To assist a software engineer who has to perform this task, we propose a novel approach RePOR (Refactoring approach based on Partial Order Reduction). We perform a case study with five open source systems to assess the performance of RePOR against two well-known metaheuristics (Genetic Algorithm, and Ant Colony Optimization), one conflict-aware refactoring approach and, a new approach based on sampling (Sway). Results show that RePOR can correct a median of 73% of anti-patterns (10% more than existing approaches) with a significant reduction in effort (measured by the number of refactorings applied) ranging from 69% to 85%, and a reduction of execution time ranging between 50% and 87%, in comparison to existing approaches.
+ER  - 
+
+TY  - JOUR
+T1  - COVID-19 anti-vaccine misinformation discourse on Twitter: Influential roles of polarization and the 2020 US presidential election
+AU  - Xiao, Wei
+JO  - Telematics and Informatics Reports
+VL  - 15
+SP  - 100162
+PY  - 2024
+DA  - 2024/09/01/
+SN  - 2772-5030
+DO  - https://doi.org/10.1016/j.teler.2024.100162
+UR  - https://www.sciencedirect.com/science/article/pii/S2772503024000483
+KW  - Political communication
+KW  - Social media
+KW  - Disinformation
+AB  - This study investigated the politicization of COVID-19 vaccination on Twitter in the context of the 2020 U.S. Presidential Election. I analyzed 2,100 English tweets related to COVID-19 antivaccine misinformation from October 28th, 2020, to November 3rd, 2020 (one week before Election Day). Those tweets clustered into 12 topics. The result indicated that conspiracy theories about population control have raised concerns and become prevalent in perpetuating anti-vaccine beliefs. It also reflects the rise of a new trend in anti-vaccine topics. The study highlights the influence of partisan reasoning on vaccination decision-making in the context of a public health crisis caused by COVID-19, and the difficulty in correcting partisan-driven conspiracy theories and misinformation.
+ER  - 
+
+TY  - JOUR
+T1  - A survey of many-objective optimisation in search-based software engineering
+AU  - Ramírez, Aurora
+AU  - Romero, José Raúl
+AU  - Ventura, Sebastián
+JO  - Journal of Systems and Software
+VL  - 149
+SP  - 382
+EP  - 395
+PY  - 2019
+DA  - 2019/03/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2018.12.015
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121218302759
+KW  - Search-based software engineering
+KW  - Many-objective optimisation
+KW  - Multi-objective optimisation
+KW  - Evolutionary algorithms
+KW  - Literature survey
+AB  - Search-based software engineering (SBSE) is changing the way traditional software engineering (SE) activities are carried out by reformulating them as optimisation problems. The natural evolution of SBSE is bringing new challenges, such as the need of a large number of objectives to formally represent the many decision criteria involved in the resolution of SE tasks. This suggests that SBSE is moving towards many-objective optimisation, an emerging area that provides advanced techniques to cope with high-dimensional optimisation problems. To analyse this phenomenon, this paper surveys relevant SBSE literature focused on the resolution of many-objective problems. From the gathered knowledge, current limitations regarding problem formulation, algorithm selection, experimental design and industrial applicability are discussed. Through the analysis of observed trends, this survey provides a historical perspective and future lines of research concerning the adoption of many-objective optimisation within SBSE.
+ER  - 
+
+TY  - JOUR
+T1  - Comparing reuse practices in two large software-producing companies
+AU  - Bauer, Veronika
+AU  - Vetro', Antonio
+JO  - Journal of Systems and Software
+VL  - 117
+SP  - 545
+EP  - 582
+PY  - 2016
+DA  - 2016/07/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2016.03.067
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121216300176
+KW  - Software reuse
+KW  - Survey research
+KW  - Technology transfer
+KW  - Empirical
+KW  - Software engineering
+AB  - Context
+Reuse can improve productivity and maintainability in software development. Research has proposed a wide range of methods and techniques. Are these successfully adopted in practice?
+Objective
+We propose a preliminary answer by integrating two in-depth empirical studies on software reuse at two large software-producing companies.
+Method
+We compare and interpret the study results with a focus on reuse practices, effects, and context.
+Results
+Both companies perform pragmatic reuse of code produced within the company, not leveraging other available artefacts. Reusable entities are retrieved from a central repository, if present. Otherwise, direct communication with trusted colleagues is crucial for access. Reuse processes remain implicit and reflect the development style. In a homogeneous infrastructure-supported context, participants strongly agreed on higher development pace and less maintenance effort as reuse benefits. In a heterogeneous context with fragmented infrastructure, these benefits did not materialize. Neither case reports statistically significant evidence of negative side effects of reuse nor inhibitors. In both cases, a lack of reuse led to duplicate implementations.
+Conclusion
+Technological advances have improved the way reuse concepts can be applied in practice. Homogeneity in development process and tool support seem necessary preconditions. Developing and adopting adequate reuse strategies in heterogeneous contexts remains challenging.
+ER  - 
+
+TY  - JOUR
+T1  - A large scale study on how developers discuss code smells and anti-pattern in Stack Exchange sites
+AU  - Tahir, Amjed
+AU  - Dietrich, Jens
+AU  - Counsell, Steve
+AU  - Licorish, Sherlock
+AU  - Yamashita, Aiko
+JO  - Information and Software Technology
+VL  - 125
+SP  - 106333
+PY  - 2020
+DA  - 2020/09/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2020.106333
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584920300926
+KW  - Code smells
+KW  - Anti-patterns
+KW  - Mining software repositories
+KW  - Stack exchange
+AB  - Context: In this paper, we investigate how developers discuss code smells and anti-patterns across three technical Stack Exchange sites. Understanding developers perceptions of these issues is important to inform and align future research efforts and direct tools vendors to design tailored tools that best suit developers. Method: we mined three Stack Exchange sites and used quantitative and qualitative methods to analyse more than 4000 posts that discuss code smells and anti-patterns.Results: results showed that developers often asked their peers to smell their code, thus utilising those sites as an informal, crowd-based code smell/anti-pattern detector. The majority of questions (556) asked were focused on smells like Duplicated Code, Spaghetti Code, God and Data Classes. In terms of languages, most of discussions centred around popular languages such as C# (772 posts), JavaScript (720) and Java (699), however greater support is available for Java compared to other languages (especially modern languages such as Swift and Kotlin). We also found that developers often discuss the downsides of implementing specific design patterns and ‘flag’ them as potential anti-patterns to be avoided. Some well-defined smells and anti-patterns are discussed as potentially being acceptable practice in certain scenarios. In general, developers actively seek to consider trade-offs to decide whether to use a design pattern, an anti-pattern or not.Conclusion: our results suggest that there is a need for: 1) more context and domain sensitive evaluations of code smells and anti-patterns, 2) better guidelines for making trade-offs when applying design patterns or eliminating smells/anti-patterns in industry, and 3) a unified, constantly updated, catalog of smells and anti-patterns. We conjecture that the crowd-based detection approach considers contextual factors and thus tend to be more trusted by developers than automated detection tools.
+ER  - 
+
+TY  - JOUR
+T1  - SaaS: A situational awareness and analysis system for massive android malware detection
+AU  - Zhang, Yaocheng
+AU  - Ren, Wei
+AU  - Zhu, Tianqing
+AU  - Ren, Yi
+JO  - Future Generation Computer Systems
+VL  - 95
+SP  - 548
+EP  - 559
+PY  - 2019
+DA  - 2019/06/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2018.12.028
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X18309427
+KW  - N-GRAM
+KW  - Machine learning
+KW  - Fuzzy hash
+KW  - GLCM
+KW  - Cloud
+AB  - A large amount of mobile applications (Apps) are uploaded, distributed and updated in various Android markets, e.g., Google Play and Huawei AppGallery every day. One of the ongoing challenges is to detect malicious Apps (also known as malware) among those massive newcomers accurately and efficiently in the daily security management of Android App markets. Customers rely on those detection results in the selection of Apps upon downloading, and undetected malware may result in great damages. In this paper, we propose a cloud-based malware detection system called SaaS by leveraging and marrying multiple approaches from diverse domains such as natural language processing (n-gram), image processing (GLCM), cryptography (fuzzy hash), machine learning (random forest) and complex networks. We firstly extract n-gram features and GLCM features from an App’s smali code and DEX file, respectively. We next feed those features into training data set, to create a machine learning detect model. The model is further enhanced by fuzzy hash to detect whether inspected App is repackaged or not. Extensive experiments (involving 1495 samples) demonstrates that the detecting accuracy is more than 98.5%, and support a large-scale detecting and monitoring. Besides, our proposed system can be deployed as a service in clouds and customers can access cloud services on demand.
+ER  - 
+
+TY  - JOUR
+T1  - Going deeper into copy-move forgery detection: Exploring image telltales via multi-scale analysis and voting processes
+AU  - Silva, Ewerton
+AU  - Carvalho, Tiago
+AU  - Ferreira, Anselmo
+AU  - Rocha, Anderson
+JO  - Journal of Visual Communication and Image Representation
+VL  - 29
+SP  - 16
+EP  - 32
+PY  - 2015
+DA  - 2015/05/01/
+SN  - 1047-3203
+DO  - https://doi.org/10.1016/j.jvcir.2015.01.016
+UR  - https://www.sciencedirect.com/science/article/pii/S1047320315000231
+KW  - Copy-move forgery detection
+KW  - Interest points
+KW  - Speed-up Robust Features
+KW  - Keypoints clustering
+KW  - Multi-scale analysis
+KW  - Scale-space
+KW  - Voting processes
+KW  - Realistic dataset
+AB  - This work presents a new approach toward copy-move forgery detection based on multi-scale analysis and voting processes of a digital image. Given a suspicious image, we extract interest points robust to scale and rotation finding possible correspondences among them. We cluster correspondent points into regions based on geometric constraints. Thereafter, we construct a multi-scale image representation and for each scale, we examine the generated groups using a descriptor strongly robust to rotation, scaling and partially robust to compression, which decreases the search space of duplicated regions and yields a detection map. The final decision is based on a voting process among all detection maps. We validate the method using various datasets comprising original and realistic image clonings. We compare the proposed method to 15 others from the literature and report promising results.
+ER  - 
+
+TY  - JOUR
+T1  - Laplacian regularized locality-constrained coding for image classification
+AU  - Min, Huaqing
+AU  - Liang, Mingjie
+AU  - Luo, Ronghua
+AU  - Zhu, Jinhui
+JO  - Neurocomputing
+VL  - 171
+SP  - 1486
+EP  - 1495
+PY  - 2016
+DA  - 2016/01/01/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2015.07.084
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231215010929
+KW  - Image classification
+KW  - Feature coding
+KW  - Locality-constrained
+KW  - Laplacian regularization
+AB  - Feature coding, which encodes local features extracted from an image with a codebook and generates a set of codes for efficient image representation, has shown very promising results in image classification. Vector quantization is the most simple but widely used method for feature coding. However, it suffers from large quantization errors and leads to dissimilar codes for similar features. To alleviate these problems, we propose Laplacian Regularized Locality-constrained Coding (LapLLC), wherein a locality constraint is used to favor nearby bases for encoding, and Laplacian regularization is integrated to preserve the code consistency of similar features. By incorporating a set of template features, the objective function used by LapLLC can be decomposed, and each feature is encoded by solving a linear system. Additionally, k nearest neighbor technique is employed to construct a much smaller linear system, so that fast approximated coding can be achieved. Therefore, LapLLC provides a novel way for efficient feature coding. Our experiments on a variety of image classification tasks demonstrated the effectiveness of this proposed approach.
+ER  - 
+
+TY  - JOUR
+T1  - CHOP: Bypassing runtime bounds checking through convex hull Optimization
+AU  - Chen, Yurong
+AU  - Xue, Hongfa
+AU  - Lan, Tian
+AU  - Venkataramani, Guru
+JO  - Computers & Security
+VL  - 90
+SP  - 101708
+PY  - 2020
+DA  - 2020/03/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2019.101708
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404819302457
+KW  - Memory safety
+KW  - Convex hull
+KW  - Bounds check
+KW  - Runtime optimization
+KW  - LLVM
+AB  - Unsafe memory accesses in programs written using popular programming languages like C/C++ have been among the leading causes for software vulnerability. Prior memory safety checkers such as SoftBound enforce memory spatial safety by checking if every access to array elements are within the corresponding array bounds. However, it often results in high execution time overhead due to the cost of executing the instructions associated with bounds checking. To mitigate this problem, redundant bounds check elimination techniques are needed. In this paper, we propose CHOP, a Convex Hull Optimization based framework, for bypassing redundant memory bounds checking via profile-guided inferences. In contrast to existing check elimination techniques that are limited by static code analysis, our solution leverages a model-based inference to identify redundant bounds checking based on runtime data from past program executions. For a given function, it rapidly derives and updates a knowledge base containing sufficient conditions for identifying redundant array bounds checking. We evaluate CHOP on real-world applications and benchmark (such as SPEC) and the experimental results show that on average 80.12% of dynamic bounds check instructions can be avoided, resulting in improved performance up to 95.80% over SoftBound.
+ER  - 
+
+TY  - JOUR
+T1  - Automated discovery of structured process models from event logs: The discover-and-structure approach
+AU  - Augusto, Adriano
+AU  - Conforti, Raffaele
+AU  - Dumas, Marlon
+AU  - La Rosa, Marcello
+AU  - Bruno, Giorgio
+JO  - Data & Knowledge Engineering
+VL  - 117
+SP  - 373
+EP  - 392
+PY  - 2018
+DA  - 2018/09/01/
+SN  - 0169-023X
+DO  - https://doi.org/10.1016/j.datak.2018.04.007
+UR  - https://www.sciencedirect.com/science/article/pii/S0169023X18301708
+KW  - Automated process discovery
+KW  - Process mining
+KW  - Structured process model
+AB  - This article tackles the problem of discovering a process model from an event log recording the execution of tasks in a business process. Previous approaches to this reverse-engineering problem strike different tradeoffs between the accuracy of the discovered models and their structural complexity. With respect to the latter property, empirical studies have demonstrated that block-structured process models are generally more understandable and less error-prone than unstructured ones. Accordingly, several methods for automated process model discovery generate block-structured models only. These methods however intertwine the objective of producing accurate models with that of ensuring their structuredness, and often sacrifice the former in favour of the latter. In this paper we propose an alternative approach that separates these concerns. Instead of directly discovering a structured process model, we first apply a well-known heuristic that discovers accurate but oftentimes unstructured (and even unsound) process models, and then we transform the resulting process model into a structured (and sound) one. An experimental evaluation on synthetic and real-life event logs shows that this discover-and-structure approach consistently outperforms previous approaches with respect to a range of accuracy and complexity measures.
+ER  - 
+
+TY  - JOUR
+T1  - A modular order-sorted equational generalization algorithm
+AU  - Alpuente, María
+AU  - Escobar, Santiago
+AU  - Espert, Javier
+AU  - Meseguer, José
+JO  - Information and Computation
+VL  - 235
+SP  - 98
+EP  - 136
+PY  - 2014
+DA  - 2014/04/01/
+T2  - Special issue on Functional and (Constraint) Logic Programming
+SN  - 0890-5401
+DO  - https://doi.org/10.1016/j.ic.2014.01.006
+UR  - https://www.sciencedirect.com/science/article/pii/S0890540114000078
+AB  - Generalization, also called anti-unification, is the dual of unification. Given terms t and t′, a generalizer is a term t″ of which t and t′ are substitution instances. The dual of a most general unifier (mgu) is that of least general generalizer (lgg). In this work, we extend the known untyped generalization algorithm to, first, an order-sorted typed setting with sorts, subsorts, and subtype polymorphism; second, we extend it to work modulo equational theories, where function symbols can obey any combination of associativity, commutativity, and identity axioms (including the empty set of such axioms); and third, to the combination of both, which results in a modular, order-sorted equational generalization algorithm. Unlike the untyped case, there is in general no single lgg in our framework, due to order-sortedness or to the equational axioms. Instead, there is a finite, minimal and complete set of lggs, so that any other generalizer has at least one of them as an instance. Our generalization algorithms are expressed by means of inference systems for which we give proofs of correctness. This opens up new applications to partial evaluation, program synthesis, and theorem proving for typed equational reasoning systems and typed rule-based languages such as ASF+SDF, Elan, OBJ, Cafe-OBJ, and Maude.
+ER  - 
+
+TY  - JOUR
+T1  - Characterizing cryptocurrency exchange scams
+AU  - Xia, Pengcheng
+AU  - Wang, Haoyu
+AU  - Zhang, Bowen
+AU  - Ji, Ru
+AU  - Gao, Bingyu
+AU  - Wu, Lei
+AU  - Luo, Xiapu
+AU  - Xu, Guoai
+JO  - Computers & Security
+VL  - 98
+SP  - 101993
+PY  - 2020
+DA  - 2020/11/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2020.101993
+UR  - https://www.sciencedirect.com/science/article/pii/S0167404820302662
+KW  - Cryptocurrency
+KW  - Scam
+KW  - Exchange
+KW  - Domain typosquatting
+KW  - Fake app
+KW  - Trust-trading
+AB  - As the indispensable trading platforms of the ecosystem, hundreds of cryptocurrency exchanges are emerging to facilitate the trading of digital assets. While, it also attracts the attention of attackers. A number of scam attacks were reported targeting cryptocurrency exchanges, leading to a huge amount of financial loss. However, no previous work in the research community has systematically studied this problem. This paper makes the first effort to identify and characterize the cryptocurrency exchange scams. First, over 1500 scam domains and over 300 fake apps are identified, by collecting existing reports and using typosquatting generation techniques. Then, by investigating the relationship between the scam domains and fake apps, this paper identifies 94 scam domain families and 30 fake app families. By further characterizing the impacts of such scams, it is revealed that these scams have incurred financial loss of 520k US dollars at least. It is further observed that the fake apps have been sneaked to major app markets (including Google Play) to infect unsuspicious users. The findings in this paper demonstrate the urgency to identify and prevent cryptocurrency exchange scams. To facilitate future research, all the identified scam domains and fake apps have been publicly released to the research community.
+ER  - 
+
+TY  - JOUR
+T1  - A two-factor authentication system using Radio Frequency Identification and watermarking technology
+AU  - Ting, S.L.
+AU  - Tsang, Albert H.C.
+JO  - Computers in Industry
+VL  - 64
+IS  - 3
+SP  - 268
+EP  - 279
+PY  - 2013
+DA  - 2013/04/01/
+SN  - 0166-3615
+DO  - https://doi.org/10.1016/j.compind.2012.11.002
+UR  - https://www.sciencedirect.com/science/article/pii/S0166361512001935
+KW  - Anti-counterfeiting
+KW  - Counterfeit
+KW  - Product authentication
+KW  - Radio Frequency Identification (RFID)
+KW  - Watermarking
+AB  - Counterfeiting has been growing at an alarming rate worldwide. The increasing number of counterfeit products has penetrated into various industries, especially the luxury goods industry. Numerous anti-counterfeit and product authentication technologies are available to combat this problem. At present, the verification principle in product authentication mainly relies on optical detection and security feature identification which require human experts or machines to determine the product's genuineness. As a result, the current approach to product authentication presents formidable challenges to customers in determining the product's authenticity. Attempted to address the challenges, this paper proposes a Watermark-RFID based Self-validation System (WARDS) that provides a self-validation and two-factor authentication approach through integration of Radio Frequency Identification (RFID) and watermark technology by means of a mobile platform. The system architecture and a framework for development of WARDS are presented. Critical issues at different stages of constructing WARDS in organizations are identified. Furthermore, the capability, benefits and advantages of using the proposed system in combating counterfeiting problems are illustrated in the findings of a trial implementation presented in this paper.
+ER  - 
+
+TY  - JOUR
+T1  - A decision model for programming language ecosystem selection: Seven industry case studies
+AU  - Farshidi, Siamak
+AU  - Jansen, Slinger
+AU  - Deldar, Mahdi
+JO  - Information and Software Technology
+VL  - 139
+SP  - 106640
+PY  - 2021
+DA  - 2021/11/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2021.106640
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584921001051
+KW  - Programming language ecosystem selection
+KW  - Decision model
+KW  - Industry case study
+KW  - Software production
+KW  - Multi-criteria decision-making
+KW  - Decision support system
+AB  - Context:
+Software development is a continuous decision-making process that mainly relies on the software engineer’s experience and intuition. One of the essential decisions in the early stages of the process is selecting the best fitting programming language ecosystem based on the project requirements. A significant number of criteria, such as developer availability and consistent documentation, in addition to the number of available options in the market, lead to a challenging decision-making process. As the selection of programming language ecosystems depends on the application to be developed and its environment, a decision model is required to analyze the selection problem using systematic identification and evaluation of potential alternatives for a development project.
+Method:
+Recently, we introduced a framework to build decision models for technology selection problems in software production. Furthermore, we designed and implemented a decision support system that uses such decision models to support software engineers with their decision-making problems. This study presents a decision model based on the framework for the programming language ecosystem selection problem.
+Results:
+The decision model has been evaluated through seven real-world case studies at seven software development companies. The case study participants declared that the approach provides significantly more insight into the programming language ecosystem selection process and decreases the decision-making process’s time and cost.
+Conclusion:
+With the decision model, software engineers can more rapidly evaluate and select programming language ecosystems. Having the knowledge in the decision model readily available supports software engineers in making more efficient and effective decisions that meet their requirements and priorities. Furthermore, such reusable knowledge can be employed by other researchers to develop new concepts and solutions for future challenges.
+ER  - 
+
+TY  - JOUR
+T1  - Testing concolic execution through consistency checks
+AU  - Coppa, Emilio
+AU  - Izzillo, Alessio
+JO  - Journal of Systems and Software
+VL  - 211
+SP  - 112001
+PY  - 2024
+DA  - 2024/05/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2024.112001
+UR  - https://www.sciencedirect.com/science/article/pii/S016412122400044X
+KW  - Symbolic execution
+KW  - Testing
+KW  - Concolic execution
+AB  - Symbolic execution is a well-known software testing technique that evaluates how a program runs when considering a symbolic input, i.e., an input that can initially assume any concrete value admissible for its data type. The dynamic twist of this technique is dubbed concolic execution and has been demonstrated to be a practical technique for testing even complex real-world programs. Unfortunately, developing concolic engines is hard. Indeed, an engine has to correctly instrument the program to build accurate symbolic expressions, which represent the program computation. Furthermore, to reason over such expressions, it has to interact with an SMT solver. Hence, several implementation bugs may emerge within the different layers of an engine. In this article, we consider the problem of testing concolic engines. In particular, we propose several testing strategies whose main intuition is to exploit the concrete state kept by the executor to identify inconsistencies within the symbolic state. We integrated our strategies into three state-of-the-art concolic executors (SymCC, SymQEMU, and Fuzzolic, respectively) and then performed several experiments to show that our ideas can find bugs in these frameworks. Overall, our approach was able to discover more than 12 bugs across these engines.
+ER  - 
+
+TY  - JOUR
+T1  - Software sustainability: Research and practice from a software architecture viewpoint
+AU  - Venters, Colin C.
+AU  - Capilla, Rafael
+AU  - Betz, Stefanie
+AU  - Penzenstadler, Birgit
+AU  - Crick, Tom
+AU  - Crouch, Steve
+AU  - Nakagawa, Elisa Yumi
+AU  - Becker, Christoph
+AU  - Carrillo, Carlos
+JO  - Journal of Systems and Software
+VL  - 138
+SP  - 174
+EP  - 188
+PY  - 2018
+DA  - 2018/04/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2017.12.026
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121217303072
+KW  - Software architecture
+KW  - Software sustainability
+KW  - Longevity
+KW  - Evolution
+AB  - Context
+Modern societies are highly dependent on complex, large-scale, software-intensive systems that increasingly operate within an environment of continuous availability, which is challenging to maintain and evolve in response to the inevitable changes in stakeholder goals and requirements of the system. Software architectures are the foundation of any software system and provide a mechanism for reasoning about core software quality requirements. Their sustainability – the capacity to endure in changing environments – is a critical concern for software architecture research and practice.
+Problem
+Accidental software complexity accrues both naturally and gradually over time as part of the overall software design and development process. From a software architecture perspective, this allows several issues to overlap including, but not limited to: the accumulation of technical debt design decisions of individual components and systems leading to coupling and cohesion issues; the application of tacit architectural knowledge resulting in unsystematic and undocumented design decisions; architectural knowledge vaporisation of design choices and the continued ability of the organization to understand the architecture of its systems; sustainability debt and the broader cumulative effects of flawed architectural design choices over time resulting in code smells, architectural brittleness, erosion, and drift, which ultimately lead to decay and software death. Sustainable software architectures are required to evolve over the entire lifecycle of the system from initial design inception to end-of-life to achieve efficient and effective maintenance and evolutionary change.
+Method
+This article outlines general principles and perspectives on sustainability with regards to software systems to provide a context and terminology for framing the discourse on software architectures and sustainability. Focusing on the capacity of software architectures and architectural design choices to endure over time, it highlights some of the recent research trends and approaches with regards to explicitly addressing sustainability in the context of software architectures.
+Contribution
+The principal aim of this article is to provide a foundation and roadmap of emerging research themes in the area of sustainable software architectures highlighting recent trends, and open issues and research challenges.
+ER  - 
+
+TY  - JOUR
+T1  - Automatic method change suggestion to complement multi-entity edits
+AU  - Jiang, Zijian
+AU  - Wang, Ye
+AU  - Zhong, Hao
+AU  - Meng, Na
+JO  - Journal of Systems and Software
+VL  - 159
+SP  - 110441
+PY  - 2020
+DA  - 2020/01/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2019.110441
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121219302158
+KW  - Multi-entity edit
+KW  - Common field access
+KW  - Common method invocation
+KW  - Change suggestion
+AB  - When maintaining software, developers sometimes change multiple program entities (i.e., classes, methods, and fields) to fulfill one maintenance task. We call such complex changes multi-entity edits. Consistently and completely applying multi-entity edits can be challenging, because (1) the changes scatter in different entities and (2) the incorrectly edited code may not trigger any compilation or runtime error. This paper introduces CMSuggester, an approach to suggest complementary changes for multi-entity edits. Given a multi-entity edit that (i) adds a new field or method and (ii) modifies one or more methods to access the field or invoke the method, CMSuggester suggests other methods to co-change for the new field access or method invocation. The design of CMSuggester is motivated by our preliminary study, which reveals that co-changed methods usually access existing fields or invoke existing methods in common. Our evaluation shows that based on common field accesses, CMSuggester recommended method changes in 463 of 685 tasks with 70% suggestion accuracy; based on common method invocations, CMSuggester handled 557 of 692 tasks with 70% accuracy. Compared with prior work ROSE, TARMAQ, and Transitive Association Rules (TAR), CMSuggester recommended more method changes with higher accuracy. Our research can help developers correctly apply multi-entity edits.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 5 - Source code transformations and optimizations
+AU  - Cardoso, João M.P.
+AU  - Coutinho, José Gabriel F.
+AU  - Diniz, Pedro C.
+A2  - Cardoso, João M.P.
+A2  - Coutinho, José Gabriel F.
+A2  - Diniz, Pedro C.
+BT  - Embedded Computing for High Performance
+PB  - Morgan Kaufmann
+CY  - Boston
+SP  - 137
+EP  - 183
+PY  - 2017
+DA  - 2017/01/01/
+SN  - 978-0-12-804189-5
+DO  - https://doi.org/10.1016/B978-0-12-804189-5.00005-3
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128041895000053
+KW  - Code transformations
+KW  - Code optimizations
+KW  - Loop transformations
+KW  - Code refactoring
+AB  - Describes relevant code transformations and optimizations, and how they can be used in real-life codes. We include descriptions of the various high-level code transformations and their main benefits and goals. We emphasize on the use of loop and function-based transformations for performance improvement using several illustrative examples. We include code specialization as one of the most important sources of performance improvements. In addition, the chapter describes some of the most representative transformations regarding data structures. Our goal in this chapter is to provide a comprehensive catalog of code transformations and to serve as a reference for readers and developers needing to know and apply code transformations. Finally, we include a set of LARA strategies to exemplify possible uses of LARA regarding the main topics of this chapter.
+ER  - 
+
+TY  - JOUR
+T1  - Knowledge discovery in software teams by means of evolutionary visual software analytics
+AU  - González-Torres, Antonio
+AU  - García-Peñalvo, Francisco J.
+AU  - Therón-Sánchez, Roberto
+AU  - Colomo-Palacios, Ricardo
+JO  - Science of Computer Programming
+VL  - 121
+SP  - 55
+EP  - 74
+PY  - 2016
+DA  - 2016/06/01/
+T2  - Special Issue on Knowledge-based Software Engineering
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2015.09.005
+UR  - https://www.sciencedirect.com/science/article/pii/S0167642315002658
+KW  - Visual Analytics
+KW  - Software Evolution
+KW  - Software Evolution Visualization
+KW  - Visual Software Analytics
+KW  - Evolutionary Visual Software Analytics
+AB  - The day-to-day management of human resources that occurs during the development and maintenance process of software systems is a responsibility of project leads and managers, who usually perform such a task empirically. Moreover, rotation and distributed software development affect the establishment of long-term relationships between project managers and software projects, as well as between project managers and companies. It is also common for project leads and managers to face decision-making on human resources without the necessary prior knowledge. In this context, the application of visual analytics to software evolution supports software project leads and managers using analysis methods and a shared knowledge space for decision-making by means of visualization and interaction techniques. This approach offers the possibility of determining which programmer has led a project or contributed more to the development and maintenance of a software system in terms of revisions. Moreover, this approach helps to elucidate both the software items1 that have been changed in common by a group of programmers and who has changed what software items. With this information, software project leads and managers can make decisions regarding task assignment to developers and staff substitutions due to unexpected situations or staff turnover. Consequently, this research is aimed at supporting software practitioners in tasks related to human resources management through the application of Visual Analytics to Software Evolution.
+ER  - 
+
+TY  - JOUR
+T1  - Scripting DNA: Identifying the JavaScript programmer
+AU  - Wisse, Wilco
+AU  - Veenman, Cor
+JO  - Digital Investigation
+VL  - 15
+SP  - 61
+EP  - 71
+PY  - 2015
+DA  - 2015/12/01/
+T2  - Special Issue: Big Data and Intelligent Data Analysis
+SN  - 1742-2876
+DO  - https://doi.org/10.1016/j.diin.2015.09.001
+UR  - https://www.sciencedirect.com/science/article/pii/S1742287615000973
+KW  - Authorship identification
+KW  - Authorship verification
+KW  - Source code
+KW  - JavaScript
+KW  - Abstract Syntax Tree
+KW  - Syntactic features
+AB  - The attribution of authorship is required in diverse applications, ranging from ancient novels (Shakespeare's work, Federalist papers) for historical interest to recent novels for linguistic research or even out of curiosity (Robert Galbraith alias J.K.Rowling). For this problem extensive research has resulted in effective general purpose methods. Also, for other types of text the original author needs to be discovered. Especially, we are interested in methods to identify JavaScript programmers, which can be used to reveal the offender who produced malicious software on a website. So far, for this hardly studied problem, mainly general purpose methods from natural language authorship attribution have been applied. Moreover, no suitable reference dataset is available to allow for method evaluation and method development in a supervised machine learning approach. In this work we first obtain a reference dataset of substantial size and quality. Further, we propose to extract structural features from the Abstract Syntax Tree (AST) to describe the coding style of an author. In the experiments, we show that the specifically designed features indeed improve the authorship attribution of scripting code to programmers, especially in addition to character n-gram features.
+ER  - 
+
+TY  - JOUR
+T1  - Cross lifecycle variability analysis: Utilizing requirements and testing artifacts
+AU  - Steinberger, Michal
+AU  - Reinhartz-Berger, Iris
+AU  - Tomer, Amir
+JO  - Journal of Systems and Software
+VL  - 143
+SP  - 208
+EP  - 230
+PY  - 2018
+DA  - 2018/09/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2018.04.062
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121218300864
+KW  - Variability analysis
+KW  - Ontology
+KW  - Software reuse
+KW  - Software product lines
+KW  - Application lifecycle management
+AB  - Variability analysis is an essential activity that supports increasing and systemizing reuse across similar software products. Current studies use different types of artifacts for analyzing variability, most notably are architecture or design, requirements, and code. While architecture, design, and code help understand and model the differences in solutions and realizations, requirements enable capturing differences in a higher level of abstraction through the intended use of the software products or their behavior. However, analyzing variability based on requirements may result in inaccurate outcomes, due to the informal and incomplete nature of requirements. To tackle this deficiency, we call for augmenting requirements-based variability analysis with other behavior-related cross-lifecycle artifacts. Particularly, we extend an approach that compares and analyzes software behaviors based on requirements taking into account both ontological and semantic considerations. Using test cases and their relations to requirements, our extension, named SOVA R-TC, extract software behaviors more comprehensively, including their preconditions, post-conditions, and expected results. The outputs of SOVA R-TC are feature diagrams, which group similar behaviors and present variability of software products in a tree structure. Empirically evaluating outcomes of SOVA R-TC, they seem to be perceived as significantly better than outcomes generated based on requirements only.
+ER  - 
+
+TY  - JOUR
+T1  - Test flakiness’ causes, detection, impact and responses: A multivocal review
+AU  - Tahir, Amjed
+AU  - Rasheed, Shawn
+AU  - Dietrich, Jens
+AU  - Hashemi, Negar
+AU  - Zhang, Lu
+JO  - Journal of Systems and Software
+VL  - 206
+SP  - 111837
+PY  - 2023
+DA  - 2023/12/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2023.111837
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121223002327
+KW  - Flaky tests
+KW  - Non-deterministic tests
+KW  - Test bugs
+KW  - Software testing
+KW  - Multivocal review
+AB  - Flaky tests (tests with non-deterministic outcomes) pose a major challenge for software testing. They are known to cause significant issues, such as reducing the effectiveness and efficiency of testing and delaying software releases. In recent years, there has been an increased interest in flaky tests, with research focusing on different aspects of flakiness, such as identifying causes, detection methods and mitigation strategies. Test flakiness has also become a key discussion point for practitioners (in blog posts, technical magazines, etc.) as the impact of flaky tests is felt across the industry. This paper presents a multivocal review that investigates how flaky tests, as a topic, have been addressed in both research and practice. Out of 560 articles we reviewed, we identified and analysed a total of 200 articles that are focused on flaky tests (composed of 109 academic and 91 grey literature articles/posts) and structured the body of relevant research and knowledge using four different dimensions: causes, detection, impact and responses. For each of those dimensions, we provide categorization and classify existing research, discussions, methods and tools With this, we provide a comprehensive and current snapshot of existing thinking on test flakiness, covering both academic views and industrial practices, and identify limitations and opportunities for future research.
+ER  - 
+
+TY  - JOUR
+T1  - API recommendation for the development of Android App features based on the knowledge mined from App stores
+AU  - Gao, Shanquan
+AU  - Liu, Lei
+AU  - Liu, Yuzhou
+AU  - Liu, Huaxiao
+AU  - Wang, Yihui
+JO  - Science of Computer Programming
+VL  - 202
+SP  - 102556
+PY  - 2021
+DA  - 2021/02/01/
+SN  - 0167-6423
+DO  - https://doi.org/10.1016/j.scico.2020.102556
+UR  - https://www.sciencedirect.com/science/article/pii/S0167642320301647
+KW  - API recommendation
+KW  - App store mining
+KW  - UI analysis
+KW  - Reusable knowledge
+KW  - Feature extraction
+AB  - To improve the efficiency, developers tend to use APIs to avoid reinventing wheels in the development of Apps. However, there are thousands of APIs for various purposes, so it is difficult for developers to identify suitable APIs according to the functionalities to be realized. App stores manage millions of products, which embody the experience and wisdom of developers, and they provide valuable data resource for solving this problem. By summarizing the API usage for the same or similar functionalities in Apps, reusable knowledge can be mined for the API recommendation. In this paper, we utilize the data resource in App stores and provide an API recommendation method for the development of Android Apps. Firstly, by using UI elements as the bridge, we establish mapping relationships between functionalities and APIs. Secondly, we build a framework to describe functionalities of Apps in the same category, and utilize relationships between functionalities and APIs to construct the API knowledge for each node in the framework. Thirdly, we identify nodes according to queried features and show the API knowledge to developers by giving recommendation lists. We conducted experiments based on Google Play, and the result shows that our method has a good recommendation performance.
+ER  - 

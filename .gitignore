@@ -1,0 +1,37 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Variables de entorno (nunca subir claves API)
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# PDFs descargados (mucho peso; replicar con download_pdfs.py o renombrar_pdfs.py)
+dataset/pdfs_descargados/*.pdf
+
+# Metadatos Windows / archivos temporales
+*Zone.Identifier
+*.zip
